@@ -1,0 +1,62 @@
+# cspell:ignore autorun srgb
+
+################################################################################
+# GitLab CI for the APEX SaaS sub-theme on drupal.org.
+#
+# apex_saas is its own d.o. project, so it has its own pipeline.
+#
+#   - `_STYLELINT_EXTRA: --config-basedir`. This theme ships a
+#     .stylelintrc.json, so the job leaves STYLELINT_CONFIG empty and stylelint
+#     discovers ours; its `extends: stylelint-config-standard` cannot be
+#     resolved from a d.o. checkout (stylelint looks only in the config's own
+#     directory, the cwd and global node_modules), and without this flag the
+#     job dies with exit 78 (ConfigurationError) before reading a file. The
+#     config is shipped because core's own .stylelintrc.json contradicts the
+#     project: `layer-name-pattern` rejects the `@layer apex.*` ladder,
+#     `unit-allowed-list` has no print units for the `@media print` block, and
+#     `value-keyword-case` demands `color-mix(in sRGB` where APEX uses `srgb`.
+#   - No `_CSPELL_IGNORE_PATHS`: the only vendored assets are the font files,
+#     which cspell does not read.
+#   - SKIP_TWIG_CS_FIXER stays at the upstream default: that job needs
+#     core/.twig-cs-fixer.php, which exists only in Drupal 11.5+, and
+#     CORE_STABLE is 11.4.5.
+#
+# Two switches per core variant: `OPT_IN_TEST_*` decides whether a job is
+# created, `_AUTORUN_*` whether it runs. The DA template defaults every
+# `_AUTORUN_` except CURRENT to 'none', so opting in alone gives a green
+# pipeline with no coverage of the `^11.3 || ^12` range. Both are set.
+################################################################################
+
+include:
+  - project: $_GITLAB_TEMPLATES_REPO
+    ref: $_GITLAB_TEMPLATES_REF
+    file:
+      - '/includes/include.drupalci.main.yml'
+      - '/includes/include.drupalci.variables.yml'
+      - '/includes/include.drupalci.workflows.yml'
+
+variables:
+  OPT_IN_TEST_PREVIOUS_MINOR: 1
+  _AUTORUN_PREVIOUS_MINOR: 'all'
+  OPT_IN_TEST_NEXT_MINOR: 1
+  _AUTORUN_NEXT_MINOR: 'all'
+  OPT_IN_TEST_NEXT_MAJOR: 1
+  _AUTORUN_NEXT_MAJOR: 'all'
+  OPT_IN_TEST_MAX_PHP: 1
+  _AUTORUN_MAX_PHP: 'all'
+  _PHPUNIT_CONCURRENT: '1'
+  SKIP_TWIG_CS_FIXER: '1'
+  # Required: without it stylelint cannot load this project's config (exit 78).
+  _STYLELINT_EXTRA: '--config-basedir $CI_PROJECT_DIR/$_WEB_ROOT/core'
+
+  # Failure policy. Every upstream lint job ends `allow_failure: true`, so a
+  # red job would still yield a green pipeline.
+  #
+  # Binding: phpcs and phpstan. Advisory: stylelint, eslint and cspell have
+  # not yet run against drupal.org's toolchain for this theme; tighten each to
+  # '0' as its first green pipeline lands.
+  #
+  # Needs checking against the first real pipeline: whether the d.o. phpcs job
+  # fails on warnings.
+  _PHPCS_ALLOW_FAILURE: '0'
+  _PHPSTAN_ALLOW_FAILURE: '0'
