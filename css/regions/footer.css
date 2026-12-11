@@ -41,4 +41,31 @@
   .hx-sc-social-links .apex-social__link {
     min-block-size: calc(var(--apex-px32) + var(--apex-px8));
   }
+
+  /* The footer menus: Product, Developers and Company side by side in three columns that line up with the row above, one under another on narrow screens, as in the mockup. */
+  .apex-region--nav-footer:has(> [id^="block-apex-saas-footer-"]) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: var(--apex-container-gap);
+  }
+
+  /* Footer menu headings: the same heading style as the columns above. */
+  :where([id^="block-apex-saas-footer-"]) h2 {
+    margin: 0 0 var(--apex-px14);
+    letter-spacing: -0.025em;
+    font-family: var(--apex-font-heading, inherit);
+    font-size: var(--apex-text-lg);
+    font-weight: var(--apex-font-semibold);
+  }
+
+  /* Footer menus: one link per line, 40px lines, the icon before its words, as in the mockup. */
+  :where([id^="block-apex-saas-footer-"]) .apex-menu__menubar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  :where([id^="block-apex-saas-footer-"]) .apex-menu__link {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px8));
+  }
 }
