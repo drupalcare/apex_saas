@@ -1,0 +1,15 @@
+/**
+ * @file
+ * APEX SaaS: the main menu, layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/saas/v001/home.html.
+ * Verdicts (CSS-10): SUB; the spacing uses the variables apex_menu reads (CSS-94);
+ * no APEX setting gives the label weight.
+ */
+
+@layer apex.subtheme {
+  /* Labels between medium and semibold (550 drawn; semibold, the nearest weight token). */
+  .hx-sc-main-menu .apex-menu__link {
+    font-weight: var(--apex-font-semibold);
+  }
+}

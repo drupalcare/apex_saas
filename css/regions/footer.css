@@ -1,0 +1,44 @@
+/**
+ * @file
+ * APEX SaaS: the footer columns (headings, menus, social links), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/saas/v001/home.html.
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * Verdicts (CSS-10): SUB, SaaS's own look; APEX has no setting for the footer
+ * heading style or a menu shown as a column. The column widths are the APEX setting
+ * layout__footer_3col, written by mockup-to-spec.py. Contact lines drawn with icons
+ * are Paragraphs Bundles icons whose size is a field, never CSS (the icon list
+ * in Paragraphs Bundles replaces them).
+ */
+
+@layer apex.subtheme {
+  /* Column headings: the heading font at the APEX lg text size (20px at desktop) semibold and slightly tight (mockup 22.4px), 14px above the lines, as in the mockup. */
+  :where(.hx-sc-footer-block-block-footer-first-one, .hx-sc-footer-block-block-footer-second-one, .hx-sc-social-links) h2 {
+    margin: 0 0 var(--apex-px14);
+    letter-spacing: -0.025em;
+    font-family: var(--apex-font-heading, inherit);
+    font-size: var(--apex-text-lg);
+    font-weight: var(--apex-font-semibold);
+  }
+
+  /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
+  .hx-sc-social-links .apex-social__list {
+    justify-content: flex-start;
+    gap: 0;
+  }
+
+  .hx-sc-social-links .apex-social__icon {
+    inline-size: calc(var(--apex-px20) + var(--apex-px2));
+    block-size: calc(var(--apex-px20) + var(--apex-px2));
+  }
+
+  /* Social links: one per line, 40px lines, as in the mockup. */
+  .hx-sc-social-links .apex-social__list {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hx-sc-social-links .apex-social__link {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px8));
+  }
+}

@@ -1,0 +1,31 @@
+/**
+ * @file
+ * APEX SaaS: the header region (logo and site name), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/saas/v001/home.html.
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * Verdicts (CSS-10): SUB, SaaS's own look; APEX has no setting for the logo
+ * size or the branding gap. The fonts and the site name size are APEX settings,
+ * written by mockup-to-spec.py.
+ */
+
+@layer apex.subtheme {
+  /* Logo 44px high (mockup 45px), 12px before the name, as in the mockup. */
+  .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
+    inline-size: auto;
+    block-size: calc(var(--apex-px32) + var(--apex-px12));
+  }
+
+  .hx-sc-site-logo .apex-branding__wrapper {
+    align-items: center;
+    gap: var(--apex-px12);
+  }
+
+  /* The site name: the heading font (APEX's site-name list holds display faces only), bold and slightly tight, no heading margin in the bar. */
+  .hx-sc-site-logo .site-name {
+    margin: 0;
+    letter-spacing: -0.03em;
+    font-family: var(--apex-font-heading, inherit);
+    font-weight: var(--apex-font-bold);
+  }
+}
