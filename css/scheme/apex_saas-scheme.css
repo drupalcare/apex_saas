@@ -1,0 +1,28 @@
+/**
+ * @file
+ * APEX SaaS: color declarations of the theme's own CSS (website rule CSS-87).
+ *
+ * Only the scheme's own variables are read here; no color value and no new
+ * color variable (CSS-98). Attached last, as the apex_saas/scheme library.
+ */
+
+/* Main menu: icons in the region's link color, a light tint on hover, as in the mockup. */
+.hx-sc-main-menu .apex-menu__icon {
+  color: var(--r-link);
+}
+
+.hx-sc-main-menu .apex-menu__link:hover {
+  color: var(--r-menu-text-hover);
+  background-color: var(--apex-scheme-ink-light);
+}
+
+/* "Start free": the region's button colors, as the mockup's filled button. */
+.apex-header .hx-sc-menu-call {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.apex-header .hx-sc-menu-call:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}

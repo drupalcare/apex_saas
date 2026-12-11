@@ -12,4 +12,17 @@
   .hx-sc-main-menu .apex-menu__link {
     font-weight: var(--apex-font-semibold);
   }
+
+  /* 48px links with 8px corners for the hover tint, as in the mockup (colors: css/scheme/apex_saas-scheme.css). */
+  .hx-sc-main-menu .apex-menu__link {
+    min-block-size: var(--apex-px48);
+    border-radius: var(--apex-px8);
+  }
+
+  /* "Start free" in the account menu: a 52px filled button with 10px corners, as in the mockup. */
+  .apex-header .hx-sc-menu-call {
+    min-block-size: calc(var(--apex-px48) + var(--apex-px4));
+    border-radius: var(--apex-px10);
+    font-weight: var(--apex-font-semibold);
+  }
 }
