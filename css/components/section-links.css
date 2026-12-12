@@ -5,7 +5,8 @@
  * The glyph (copy, then check once copied), its forced-colors rule and its
  * reduced-motion answer come from the parent (apex/css/components/
  * apex-icon-button.css, library apex/clipboard). This file only sizes and
- * places the link: a 44px target (WCAG 2.5.5) beside the heading text. With a
+ * places the link (the link's own box is in css/pb/section-links.css, because
+ * Paragraphs Bundles resets links outside a layer): a 44px target (WCAG 2.5.5) beside the heading text. With a
  * mouse it shows while the heading is hovered and always on keyboard focus;
  * on touch screens it is always shown. Every rule is keyed on
  * `apex-saas-section-link`, a class only js/section-links.js adds, so nothing
@@ -15,43 +16,9 @@
  */
 
 @layer apex.subtheme {
-  /* The link: a 44px square after the heading text, centered on the line, its extra height kept out of the line box. */
-  .apex-saas-section-link {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    inline-size: var(--apex-interactive-min-size);
-    block-size: var(--apex-interactive-min-size);
-    margin-block: calc(var(--apex-space-s) * -1);
-    margin-inline-start: var(--apex-px4);
-    vertical-align: middle;
-    text-decoration: none;
-    color: inherit;
-  }
-
   /* The glyph: 20px in the middle of the 44px target. */
   .apex-saas-section-link .apex-copy__icon {
     inline-size: var(--apex-px20);
     block-size: var(--apex-px20);
-  }
-
-  /* With a mouse: hidden until the heading is hovered; keyboard focus and the copied state always show it. Opacity only, so it keeps its place and stays a target. */
-  @media (hover: hover) and (pointer: fine) {
-    .apex-saas-section-link {
-      opacity: 0;
-    }
-
-    :is(h2, h3):hover > .apex-saas-section-link,
-    .apex-saas-section-link:focus-visible,
-    .apex-saas-section-link.apex-copy--done {
-      opacity: 1;
-    }
-  }
-
-  /* A link to a section means nothing on paper. */
-  @media print {
-    .apex-saas-section-link {
-      display: none;
-    }
   }
 }
