@@ -25,6 +25,7 @@
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: 0;
+    padding-inline: 0;
   }
 
   .hx-sc-social-links .apex-social__icon {

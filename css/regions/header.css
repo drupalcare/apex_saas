@@ -28,4 +28,9 @@
     font-family: var(--apex-font-heading, inherit);
     font-weight: var(--apex-font-bold);
   }
+
+  /* The bar is 84px high, as in the mockup. */
+  .apex-header__inner {
+    min-block-size: calc(var(--apex-px48) + var(--apex-px32) + var(--apex-px4));
+  }
 }

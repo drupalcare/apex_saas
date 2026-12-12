@@ -7,3 +7,12 @@ global:
       css/pb/highlight-alert.css: {}
   dependencies:
     - apex_theme/global
+
+# Color declarations, kept apart from layout (website rule CSS-87); attached
+# after global in apex_saas.info.yml.
+scheme:
+  css:
+    theme:
+      css/scheme/apex_saas-scheme.css: {}
+  dependencies:
+    - apex_saas/global
