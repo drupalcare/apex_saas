@@ -16,3 +16,27 @@ scheme:
       css/scheme/apex_saas-scheme.css: {}
   dependencies:
     - apex_saas/global
+
+# Copy button on code samples (feature SAAS-1).
+code_copy:
+  css:
+    component:
+      css/components/code-copy.css: {}
+  js:
+    js/code-copy.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - apex/clipboard
+
+# Copy-link buttons on documentation headings (feature SAAS-2).
+section_links:
+  css:
+    component:
+      css/components/section-links.css: {}
+  js:
+    js/section-links.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - apex/clipboard

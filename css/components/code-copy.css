@@ -1,0 +1,31 @@
+/**
+ * @file
+ * APEX SaaS: the "Copy code" button placed after each code sample.
+ *
+ * The button, its copy and check glyphs, focus ring, forced-colors and print
+ * rules come from the parent (apex/css/components/apex-icon-button.css,
+ * library apex/clipboard). This file only sizes and places it: a 44px target
+ * (WCAG 2.5.5) at the end of the line under the sample. Every rule is keyed on
+ * `apex-saas-code-copy`, a class only js/code-copy.js adds, so nothing else on
+ * any page or in admin is reached. No colors here: the glyph takes the text
+ * color of the region it sits in.
+ */
+
+@layer apex.subtheme {
+  /* The button: a 44px square at the end of the line, pulled up close to the sample above it. */
+  .apex-saas-code-copy {
+    display: flex;
+    inline-size: var(--apex-interactive-min-size);
+    block-size: var(--apex-interactive-min-size);
+    margin-block: calc(var(--apex-space-s) * -1) var(--apex-space-s);
+    margin-inline-start: auto;
+  }
+
+  /* The glyph: 20px in the middle of the 44px target. */
+  .apex-saas-code-copy .apex-copy__icon {
+    inline-size: var(--apex-px20);
+    block-size: var(--apex-px20);
+    min-inline-size: 0;
+    min-block-size: 0;
+  }
+}

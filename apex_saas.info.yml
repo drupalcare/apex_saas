@@ -11,6 +11,8 @@ php: 8.3
 
 libraries:
   - apex_saas/global
+  - apex_saas/section_links
+  - apex_saas/code_copy
   - apex_saas/scheme
 
 # The 28 regions of apex_theme, declared again because Drupal does not
