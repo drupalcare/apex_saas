@@ -33,3 +33,74 @@
     background-color: var(--r-background);
   }
 }
+
+/* Home page content sections (css/pb/sections.css sets their layout). The dark board band uses the scheme's ink
+   pair (mockup .g-ink #121517 with light text; the scheme's light ink is #f1f1fc, the mockup's text #e4e6f2). The
+   tinted code band uses the scheme's light ink as its ground (mockup .g-tint #f1f1fc, the same value) with dark ink
+   headings and text. The ground runs past the container edges through a spread shadow. */
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-band-board-i1) {
+  --r-background: var(--apex-scheme-ink-dark);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-accent);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 25%, var(--apex-scheme-ink-dark));
+}
+
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-tabs-code-i1),
+.hx-sc-features-grid-tiers {
+  --r-background: var(--apex-scheme-ink-light);
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-ink-dark);
+}
+
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-band-board-i1),
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-tabs-code-i1),
+.hx-sc-features-grid-tiers {
+  --pb-tx: var(--r-text);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+}
+
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-band-board-i1) h2,
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-tabs-code-i1) h2,
+.hx-sc-features-grid-tiers h2,
+.hx-sc-features-grid-tiers h3 {
+  color: var(--r-heading);
+}
+
+/* Light content sections: the mockup's heading ink (#121517, the scheme's dark ink) on the tinted ground. */
+.hx-sc-features-two-columns-facing,
+.hx-sc-band-carousel-switchboard,
+.hx-sc-gallery-carousel-three-d-showcase,
+.hx-sc-prose-simple {
+  --r-heading: var(--apex-scheme-ink-dark);
+}
+
+/* The board's link rows: a rule under each, the heading color, the accent on hover (mockup .links). */
+.hx-it-content-home-band-board-i1 .field--name-pb-content-body ul {
+  border-block-start: 1px solid var(--r-border);
+}
+
+.hx-it-content-home-band-board-i1 .field--name-pb-content-body li {
+  border-block-end: 1px solid var(--r-border);
+}
+
+.hx-it-content-home-band-board-i1 .field--name-pb-content-body li a {
+  color: var(--r-heading);
+}
+
+.hx-it-content-home-band-board-i1 .field--name-pb-content-body li a:hover {
+  color: var(--apex-scheme-accent);
+}
+
+/* Plans: each plan on the form ground, a rule above each list line (mockup .tier). */
+.hx-sc-features-grid-tiers .pb-grid__wrapper > .paragraphs-bundles {
+  background-color: var(--apex-scheme-ink-light);
+}
+
+.hx-sc-features-grid-tiers .pb-grid__wrapper li {
+  border-block-start: 1px solid var(--apex-scheme-primary);
+}

@@ -1,0 +1,259 @@
+/**
+ * @file
+ * APEX SaaS: the home page content sections, layout and type only (sections round 1).
+ *
+ * Source: mockups/view/saas/v001/home.html, its .sec, h1, h2, .links, .tiers, .tier,
+ * .closing and .close-in rules and the @media blocks (max-width 991px and 620px).
+ * Colors are in css/scheme/apex_saas-scheme.css (CSS-87).
+ * Outside any cascade layer because Paragraphs Bundles' own CSS is outside any layer and
+ * resets links and buttons inside `.paragraphs-bundles` with `all: unset`
+ * (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99). Every selector names
+ * the hx-sc section class and PB classes; only the action band is stronger than 0,2,0,
+ * because its pattern CSS (paragraphs_bundles_patterns/patterns/simple_bundle/action_band/
+ * pb-pattern-simple-action-band.css) uses four classes (CSS-88 exception for css/pb/).
+ * The mockup's literal lengths have no token in apex_theme (apex-variables.css has
+ * fixed 2 to 48px steps), so its clamp() values are kept; fixed steps use --apex-px*.
+ * Verdicts (CSS-10): SUB. Not here (PB settings or content): hero height (pb-hero--h800),
+ * column ratios (pb-two-columns--l6-l6), the hero picture beside the text, the FAQ side
+ * panel beside the questions.
+ */
+
+/*
+ * Round 2: the PB pattern rules read these size tokens for their titles, so the section
+ * sets them (CSS-88 option a). Beaten rules:
+ * apex_patterns/css/pb-sl-hero.css:42-49 and :58-61 (hero title, --apex-text-2xl and -3xl)
+ * apex_patterns/css/pb-sl-two-col.css:34-39 (--apex-text-xl) and :165-168 (--apex-text-2xl).
+ */
+.hx-sc-hero-left-panel {
+  --apex-text-2xl: clamp(2.35rem, 1.3rem + 3.5vw, 4.1rem);
+  --apex-text-3xl: clamp(2.35rem, 1.3rem + 3.5vw, 4.1rem);
+}
+
+.hx-sc-features-two-columns-layout {
+  --apex-text-xl: clamp(1.85rem, 1.35rem + 1.7vw, 2.9rem);
+  --apex-text-2xl: clamp(1.85rem, 1.35rem + 1.7vw, 2.9rem);
+}
+
+/*
+ * Section titles: the base h2 rule reads --apex-h2-font-size (apex_theme
+ * css/typography/apex-typography-base.css:166-167, layer apex.tokens), and inside a .pb-sl section
+ * the nested rule `:is(h2, h2.pb-content__title) { font-size: var(--apex-text-2xl) }`
+ * (apex_patterns css/pb-sl-base.css:146-149, outside any layer) wins. The lead proved it on
+ * 2026-12-12 by disabling pb-sl-base.css (35px -> 46px). The section sets both variables.
+ */
+.hx-sc-features-two-columns-facing,
+.hx-sc-band-carousel-switchboard,
+.hx-sc-features-grid-tiers {
+  --apex-h2-font-size: clamp(1.85rem, 1.35rem + 1.7vw, 2.9rem);
+  --apex-text-2xl: clamp(1.85rem, 1.35rem + 1.7vw, 2.9rem);
+}
+
+/*
+ * The 3D showcase title is sized by apex_patterns/css/patterns/pb-sl-carousel-3d/pb-sl-carousel-3d--showcase.css:70-78
+ * (--apex-text-4xl, 55px at 1440); the mockup's is 49px. Only that title reads this token in the pattern CSS.
+ */
+.hx-sc-gallery-carousel-three-d-showcase {
+  --apex-text-4xl: clamp(1.9907rem, 1.2rem + 2.07vw, 3.0518rem);
+}
+
+/*
+ * Heading color: paragraphs_bundles css/paragraphs-bundles-custom.css:119-121 (0,2,0, no layer) makes
+ * headings inherit the section text color. Named sections only: the hero and the signal tabs set no
+ * --r-heading of their own here, so a page-wide rule would paint their heading in the page accent.
+ */
+.hx-pg-home .hx-sc-features-two-columns-facing .pb-ui-inner h2,
+.hx-pg-home .hx-sc-band-carousel-switchboard .pb-ui-inner h2,
+.hx-pg-home .hx-sc-prose-simple .pb-ui-inner h2 {
+  color: var(--r-heading);
+}
+
+/* Section headings: Sora (the heading font), 46px at 1440, weight 650. */
+.hx-sc-features-two-columns-layout h2,
+.hx-sc-features-grid-tiers > .pb-ui-inner h2,
+.hx-sc-prose-simple h2,
+.hx-sc-prose-simple-action-band h2 {
+  margin: 0;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(1.85rem, 1.35rem + 1.7vw, 2.9rem);
+  font-weight: 650;
+  line-height: 1.12;
+}
+
+/* Hero heading: 66px at 1440, bold and tight. */
+.hx-sc-hero-left-panel h1 {
+  margin: 0;
+  letter-spacing: -0.035em;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(2.35rem, 1.3rem + 3.5vw, 4.1rem);
+  font-weight: 700;
+  line-height: 1.06;
+}
+
+/* Hero lede and buttons: 23px lede; the two links are 52px buttons side by side. */
+.hx-sc-hero-left-panel .field > p:first-child {
+  font-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+  line-height: 1.45;
+}
+
+.hx-sc-hero-left-panel .field > p:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-block-start: var(--apex-px24);
+}
+
+.hx-sc-hero-left-panel .field > p:last-child a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  min-block-size: 52px;
+  padding: 0.5em 1.45em;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 650;
+}
+
+/* The two content bands (dark board, tinted code): the mockup's .sec padding. */
+.hx-sc-features-two-columns-layout,
+.hx-sc-features-grid-tiers {
+  padding-block: clamp(56px, 6.6vw, 100px);
+}
+
+.hx-sc-features-two-columns-layout .pb-two-columns {
+  gap: clamp(32px, 5vw, 80px);
+}
+
+/* The board's link list: 64px rows with a rule under each, Sora 600, the arrow at the end. */
+.hx-it-content-home-band-board-i1 .field--name-pb-content-body ul {
+  margin: var(--apex-px24) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hx-it-content-home-band-board-i1 .field--name-pb-content-body li {
+  margin: 0;
+  padding: 0;
+}
+
+.hx-it-content-home-band-board-i1 .field--name-pb-content-body li a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--apex-px12);
+  min-block-size: 64px;
+  text-decoration: none;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.hx-it-content-home-band-board-i1 .field--name-pb-content-body > p:first-of-type {
+  margin-block: var(--apex-px24) 0;
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+
+/* Plans: three columns 1 : 1.12 : 1, 40px padding, 44px under the heading. */
+.hx-sc-features-grid-tiers .pb-grid__wrapper {
+  grid-template-columns: 1fr 1.12fr 1fr;
+  align-items: center;
+  margin-block-start: 44px;
+  gap: 0;
+}
+
+.hx-sc-features-grid-tiers .pb-grid__wrapper > .paragraphs-bundles {
+  padding: 40px;
+}
+
+.hx-sc-features-grid-tiers .pb-grid__wrapper > .paragraphs-bundles:nth-child(2) {
+  padding-block: 60px;
+}
+
+.hx-sc-features-grid-tiers .pb-grid__wrapper h3 {
+  margin: 0 0 var(--apex-px20);
+  letter-spacing: -0.015em;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: 1.25rem;
+  font-weight: 650;
+}
+
+.hx-sc-features-grid-tiers .pb-grid__wrapper b {
+  display: block;
+  letter-spacing: -0.04em;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(2.2rem, 1.4rem + 2vw, 3.3rem);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.hx-sc-features-grid-tiers .pb-grid__wrapper ul {
+  margin: var(--apex-px20) 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hx-sc-features-grid-tiers .pb-grid__wrapper li {
+  padding-block: var(--apex-px12);
+}
+
+/* Closing band: full-width, square, 48 to 76px tall; words left, buttons right, 52px buttons. */
+.hx-sc-prose-simple-action-band.paragraphs-bundles.pb-pattern--simple-action-band > .pb-ui-inner {
+  padding-block: clamp(48px, 5vw, 76px);
+  padding-inline: 0;
+  border-radius: 0;
+}
+
+.hx-sc-prose-simple-action-band.paragraphs-bundles.pb-pattern--simple-action-band .pb-content__full {
+  column-gap: 40px;
+}
+
+.hx-sc-prose-simple-action-band.paragraphs-bundles.pb-pattern--simple-action-band .field--name-pb-content-body {
+  margin-block-start: var(--apex-px12);
+  max-inline-size: none;
+  font-size: 1.2rem;
+}
+
+.hx-sc-prose-simple-action-band.paragraphs-bundles.pb-pattern--simple-action-band .field--name-pb-content-link a,
+.hx-sc-prose-simple-action-band.paragraphs-bundles.pb-pattern--simple-action-band .field--name-pb-content-link-secondary a {
+  min-block-size: 52px;
+  padding: 0.5em 1.45em;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 1.125rem;
+  font-weight: 650;
+}
+
+@media (max-width: 61.9988rem) {
+  /* 991px: the buttons of the closing band stand under the words. */
+  .hx-sc-prose-simple-action-band.paragraphs-bundles.pb-pattern--simple-action-band .pb-content__full {
+    row-gap: 26px;
+  }
+
+  .hx-sc-features-grid-tiers .pb-grid__wrapper {
+    align-items: stretch;
+  }
+
+  .hx-sc-features-grid-tiers .pb-grid__wrapper > .paragraphs-bundles,
+  .hx-sc-features-grid-tiers .pb-grid__wrapper > .paragraphs-bundles:nth-child(2) {
+    padding: 32px 18px;
+  }
+}
+
+@media (max-width: 38.75rem) {
+  /* 620px: one plan under another, 16px apart; the hero buttons fill the line. */
+  .hx-sc-features-grid-tiers .pb-grid__wrapper {
+    grid-template-columns: 1fr;
+    gap: var(--apex-px16);
+  }
+
+  .hx-sc-hero-left-panel .field > p:last-child a,
+  .hx-sc-prose-simple-action-band .field--name-pb-content-link a,
+  .hx-sc-prose-simple-action-band .field--name-pb-content-link-secondary a {
+    flex: 1 1 100%;
+    inline-size: 100%;
+  }
+}
