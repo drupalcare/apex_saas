@@ -88,11 +88,19 @@
       inline-size: auto;
     }
 
+    /* The open list: links inside the page gutter, 4px apart, 16px under the last one, as in the mockup (.mm.open ul).
+     * APEX shows and hides this list with display, so the spacing is set on the items, not as a flex gap. */
     .hx-sc-main-menu .apex-menu__responsive {
       position: absolute;
       inset-block-start: 100%;
       inset-inline: 0;
       z-index: var(--apex-menu-z-base);
+      padding-inline: var(--apex-container-padding, var(--apex-px16));
+      padding-block-end: var(--apex-px16);
+    }
+
+    .hx-sc-main-menu .apex-menu__responsive > li + li {
+      margin-block-start: var(--apex-px4);
     }
   }
 }
