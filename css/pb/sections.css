@@ -257,3 +257,99 @@
     inline-size: 100%;
   }
 }
+
+/*
+ * Round 5, hero: picture right of the text (mockup .hero-in, columns 1.02fr 1fr, 720px).
+ * The pattern lays the text panel over the picture (apex_patterns pb-sl-hero--left-panel.css), so from 62rem the
+ * hero box becomes a two-column grid and the panel leaves the picture. Below 62rem the pattern's own stacking stays.
+ */
+@media (min-width: 62rem) {
+  .hx-sc-hero-left-panel .hero-bundle-inner {
+    display: grid;
+    overflow: hidden;
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr);
+    align-items: stretch;
+    min-block-size: 720px;
+    block-size: auto;
+  }
+
+  .hx-sc-hero-left-panel .pb-u-image-full {
+    position: relative;
+    grid-row: 1;
+    grid-column: 2;
+    min-block-size: 600px;
+    block-size: auto;
+  }
+
+  .hx-sc-hero-left-panel .pb-u-image-full :is(.pb-svg, svg) {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+  }
+
+  .hx-sc-hero-left-panel .pb-hero__text-wrapper {
+    position: static;
+    grid-row: 1;
+    grid-column: 1;
+    align-self: center;
+    block-size: auto;
+  }
+
+  .hx-sc-hero-left-panel .pb-hero__text-inner {
+    position: static;
+    margin: 0;
+    transform: none;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: auto;
+    padding-block: 56px;
+    padding-inline: var(--apex-region-padding-inline, 24px) var(--apex-px48);
+    border-radius: 0;
+  }
+}
+
+/* Round 5, FAQ: the indigo side panel (mockup .faq-side): padding, 16px corners, the button under the words. */
+.hx-it-content-home-faq-main-i1 {
+  padding: clamp(28px, 3vw, 44px);
+  border-radius: 16px;
+}
+
+/* Round 5, signal tabs: its h2 and tab labels read the section's own ink. */
+.hx-sc-tabs-signal {
+  --pb-sl-band: clamp(56px, 6.6vw, 100px);
+}
+
+/* Footer legal and social text lines (outside any layer, because Paragraphs Bundles styles them outside any layer): each legal and social text line is a 40px row, a 1.2em icon 10px before
+ * the words, no paragraph spacing, as in the mockup (.legal a: flex, gap 10px, min-height 40px; .i: 1.2em). The
+ * paragraph's own icon size rule (#pb-icon-N, 1rem) sets the font size, so the icon size is fixed at 1.35rem. */
+:where(.hx-sc-footer-block-block-footer-second-one, .hx-sc-footer-block-block-socialicons-text) > .paragraph {
+  margin: 0;
+}
+
+:where(.hx-sc-footer-block-block-footer-second-one, .hx-sc-footer-block-block-socialicons-text) .pb-icon .pb-content__full {
+  align-items: center;
+  min-block-size: 40px;
+  gap: 10px;
+}
+
+.hx-sc-footer-block-block-footer-second-one .pb-svg svg,
+.hx-sc-footer-block-block-socialicons-text .pb-svg svg,
+:where(.hx-sc-footer-block-block-footer-second-one, .hx-sc-footer-block-block-socialicons-text) :is(.icon-wrapper, .pb-svg) {
+  inline-size: 1.35rem;
+  block-size: 1.35rem;
+}
+
+:where(.hx-sc-footer-block-block-footer-second-one, .hx-sc-footer-block-block-socialicons-text) .field p {
+  margin: 0;
+}
+
+/* Footer company paragraph: no paragraph margins; the verify link is its own inline row, as in the mockup (.foot p a: inline-flex). */
+.hx-sc-footer-block-block-footer-first-one .field p {
+  margin: 0;
+}
+
+.hx-sc-footer-block-block-footer-first-one .field p a {
+  display: inline-flex;
+  align-items: center;
+}

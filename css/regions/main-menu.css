@@ -8,9 +8,20 @@
  */
 
 @layer apex.subtheme {
-  /* Labels between medium and semibold (550 drawn; semibold, the nearest weight token). */
+  /* Labels 17px at weight 550, icons 20px with 7px before the label, as in the mockup (.mm a: 1.0625rem, 550; .i 1.2em). Each icon carries its own inline 16px width from the menu link, so the box is sized here. */
   .hx-sc-main-menu .apex-menu__link {
-    font-weight: var(--apex-font-semibold);
+    font-size: 1.0625rem;
+    font-weight: 550;
+  }
+
+  .hx-sc-main-menu .apex-menu__url-title {
+    font-size: inherit;
+  }
+
+  .hx-sc-main-menu .apex-menu__icon {
+    inline-size: var(--apex-px20);
+    block-size: var(--apex-px20);
+    margin-inline-end: calc(var(--apex-px6) + var(--apex-border-thin));
   }
 
   /* 48px links with 8px corners for the hover tint, as in the mockup (colors: css/scheme/apex_saas-scheme.css). */

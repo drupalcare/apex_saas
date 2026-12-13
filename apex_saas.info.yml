@@ -1,6 +1,6 @@
 name: 'APEX SaaS'
 type: theme
-description: 'Sub-theme of APEX Theme for software and B2B platform sites.'
+description: 'Sub-theme of APEX Theme for software and B2B platform sites. <a href="https://docs.flashwebcenter.com/apex-saas">Documentation</a>, <a href="https://saas.flashwebcenter.com">Live demo</a>'
 package: APEX
 base theme: apex_theme
 core_version_requirement: ^11.3 || ^12
