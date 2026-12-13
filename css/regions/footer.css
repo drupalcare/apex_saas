@@ -12,12 +12,12 @@
  */
 
 @layer apex.subtheme {
-  /* Column headings: the heading font at the APEX lg text size (20px at desktop) semibold and slightly tight (mockup 22.4px), 14px above the lines, as in the mockup. */
+  /* Column headings: the heading font at 1.4 times 16px (22.4px, as the mockup), semibold and slightly tight, 14px above the lines. */
   :where(.hx-sc-footer-block-block-footer-first-one, .hx-sc-footer-block-block-footer-second-one, .hx-sc-social-links) h2 {
     margin: 0 0 var(--apex-px14);
     letter-spacing: -0.025em;
     font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-lg);
+    font-size: calc(var(--apex-px16) * 1.4);
     font-weight: var(--apex-font-semibold);
   }
 
@@ -50,13 +50,17 @@
     gap: var(--apex-container-gap);
   }
 
-  /* Footer menu headings: the same heading style as the columns above. */
+  /* Footer menu headings: 1.1 times 16px (17.6px, as the mockup), semibold; the links carry no block padding so the 40px minimum sets the line height. */
   :where([id^="block-apex-saas-footer-"]) h2 {
     margin: 0 0 var(--apex-px14);
     letter-spacing: -0.025em;
     font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-lg);
+    font-size: calc(var(--apex-px16) * 1.1);
     font-weight: var(--apex-font-semibold);
+  }
+
+  :where([id^="block-apex-saas-footer-"]) {
+    --apex-menu-padding-block: 0;
   }
 
   /* Footer menus: one link per line, 40px lines, the icon before its words, as in the mockup. */

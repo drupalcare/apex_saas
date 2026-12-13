@@ -33,4 +33,20 @@
   .apex-header__inner {
     min-block-size: calc(var(--apex-px48) + var(--apex-px32) + var(--apex-px4));
   }
+
+  /* Under 621px a smaller brand (30px logo, 8px gaps; name size: the APEX setting typography__site_name_font_size_sm) keep brand, account button and menu
+   * button on one row (the slimmer "Start free": css/regions/main-menu.css), as in the mockup (@media max-width 620px). 38.75rem = 620px. */
+  @media (max-width: 38.75rem) {
+    .apex-header__inner {
+      --apex-header-gap: var(--apex-px8);
+    }
+
+    .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
+      block-size: calc(var(--apex-px32) + var(--apex-px2));
+    }
+
+    .hx-sc-site-logo .apex-branding__wrapper {
+      gap: var(--apex-px8);
+    }
+  }
 }

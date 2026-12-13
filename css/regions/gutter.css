@@ -1,0 +1,17 @@
+/**
+ * @file
+ * APEX SaaS: the side gutter of every region, fluid as in the mockup.
+ *
+ * Source: the approved mockup, mockups/view/saas/v001/home.html (.wrap:
+ * clamp(16px, 3vw, 40px)). Verdict (CSS-10): SUB; APEX's region padding
+ * setting is one fixed value or a fluid scale that tops out below 40px. This
+ * sets the variable APEX's regions read (--apex-region-padding-inline,
+ * apex_theme/css/base/apex-tokens.css:191), inside the page only (.apex-page),
+ * as apex_government/css/regions/gutter.css does.
+ */
+
+@layer apex.subtheme {
+  .apex-page {
+    --apex-region-padding-inline: clamp(var(--apex-px16), 3vw, calc(var(--apex-px32) + var(--apex-px8)));
+  }
+}
