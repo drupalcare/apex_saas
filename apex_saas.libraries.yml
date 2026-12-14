@@ -10,6 +10,7 @@ global:
       css/pb/page-title.css: {}
       css/regions/footer.css: {}
       css/regions/breadcrumb.css: {}
+      css/regions/search-page.css: {}
   dependencies:
     - apex_theme/global
 
