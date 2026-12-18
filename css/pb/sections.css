@@ -2953,6 +2953,42 @@ body.hx-pg-contact-signup .apex-page .apex-main .pb-sl.paragraphs-bundles.hx-sc-
   }
 }
 
+/*
+ * Tablets: the pattern lays the words over the drawing; the mockup stacks them, words first, drawing 600px tall.
+ * The picture box keeps min-height 100% and the text box shrinks to nothing, so both are reset here.
+ */
+@media (min-width: 48rem) and (max-width: 61.99rem) {
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
+    display: flex;
+    flex-direction: column;
+    block-size: auto;
+  }
+
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full {
+    order: 2;
+    min-block-size: 0;
+    block-size: 600px;
+  }
+
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-wrapper {
+    position: static;
+    flex-shrink: 0;
+    inline-size: auto;
+    block-size: auto;
+  }
+
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+    position: static;
+    inset: auto;
+    margin: 0;
+    transform: none;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: auto;
+    max-block-size: none;
+  }
+}
+
 /* Phones: the mockup puts the hero words first and the drawing under the buttons. */
 @media (max-width: 47.9375rem) {
   body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
@@ -3179,4 +3215,27 @@ body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bu
   margin-inline: 0;
   padding-inline: 0;
   border: 0;
+}
+
+/* Round 38, pages by their mockups */
+/* Customers: the flip-box scene had a fixed pixel height from the wide layout; cap it to the card ratio. */
+body .apex-page .apex-main .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__scene.pb-3d-flip-box__scene {
+  max-block-size: 125cqw;
+}
+
+/* Guide, phone: section rhythm of 56px like the mockup. */
+@media (max-width: 61.99rem) {
+  body.hx-pg-guide-quickstart .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
+    padding-block-start: 56px;
+  }
+
+  body.hx-pg-guide-quickstart .apex-page .apex-main .pb-sl.pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked {
+    padding-block-end: 56px;
+  }
+
+  body.hx-pg-guide-quickstart .apex-page .apex-main .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps,
+  body.hx-pg-guide-quickstart .apex-page .apex-main .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  body.hx-pg-guide-quickstart .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
+    padding-block: 20px 56px;
+  }
 }
