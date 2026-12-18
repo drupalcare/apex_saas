@@ -392,6 +392,38 @@
     padding-inline: var(--apex-region-padding-inline, 24px) var(--apex-px48);
     border-radius: 0;
   }
+
+  /*
+   * Home hero: Paragraphs Bundles pulls a full-width picture out to the window edges (margin-inline calc(50% - 50vw))
+   * and lays the hero text over it (position absolute); both outrank the grid above, so the drawing ran under the heading.
+   */
+  .hx-pg-home .paragraphs-bundles.pb-hero.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full {
+    margin-inline: 0;
+    inline-size: auto;
+    max-inline-size: none;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.pb-hero.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-wrapper {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    justify-content: center;
+    inline-size: auto;
+    block-size: auto;
+    padding-inline: 0;
+  }
+
+  /* The mockup's .hero-in keeps the page's 40px side margins and one full-height row: text centered, drawing top to bottom. */
+  .hx-pg-home .paragraphs-bundles.pb-hero.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
+    grid-template-rows: minmax(0, 1fr);
+    align-content: stretch;
+    padding-inline: var(--apex-region-padding-inline, 40px);
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-hero.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+    padding-inline: 0;
+  }
 }
 
 /* Round 5, FAQ: the indigo side panel (mockup .faq-side): padding, 16px corners, the button under the words. */
@@ -493,12 +525,9 @@
   gap: 0;
 }
 
-.hx-pg-home .hx-sc-features-two-columns-facing .pb-layout-col__content > .paragraphs-bundles {
-  padding: clamp(32px, 4.4vw, 64px);
-}
-
-.hx-pg-home .hx-sc-features-two-columns-facing .pb-col-left .pb-layout-col__content > .paragraphs-bundles {
-  padding-inline-end: 84px;
+/* Each side's colored inner box carries the 64px inset (see "Your code stays" below); the item around it has none, so the two panels meet. */
+.hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-facing .pb-layout-col__content > .paragraphs-bundles {
+  padding: 0;
 }
 
 /* pb-sl-two-col.css sets the title size at (0,5,0) and --facing sets ul to flex at (0,3,1): these are higher. */
@@ -1553,10 +1582,6 @@
     padding-block-start: 6rem;
   }
 
-  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel {
-    padding-block-start: 7rem;
-  }
-
   .apex-page .hx-pg-listing-changelog .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog {
     padding-block-start: 8rem;
   }
@@ -1892,6 +1917,7 @@
   }
 
   .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-col-right {
+    inline-size: calc(100% + 85px);
     margin-inline-start: -85px;
   }
 
@@ -2924,6 +2950,18 @@ body.hx-pg-contact-signup .apex-page .apex-main .pb-sl.paragraphs-bundles.hx-sc-
 
   body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full {
     margin-inline: 0;
+  }
+}
+
+/* Phones: the mockup puts the hero words first and the drawing under the buttons. */
+@media (max-width: 47.9375rem) {
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
+    display: flex;
+    flex-direction: column;
+  }
+
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full {
+    order: 2;
   }
 }
 
