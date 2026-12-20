@@ -14,6 +14,11 @@
  * a sample in a hidden tab has no size until the tab is opened.
  *
  * @license   SPDX-License-Identifier: GPL-2.0-or-later
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
+ * @param {Function} once
+ *   Core's once() function, which marks elements so a behavior runs once each.
  */
 
 (function (Drupal, once) {
