@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4d2c6c29-dce4-588a-9203-c571cccada4d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0872eaff-af01-568f-8e1a-6e39d726fee3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Who it affects'
+  created:
+    -
+      value: 1795874400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-who-it-affects
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Node
+  fw_row_kicker:
+    -
+      value: Node
+  fw_row_list:
+    -
+      entity: 0872eaff-af01-568f-8e1a-6e39d726fee3
+  fw_row_text:
+    -
+      value: '<p>Apps on version 3</p><p>Only the Node SDK changes. Python apps and plain web requests stay as they are.</p>'
+      format: fw_basic

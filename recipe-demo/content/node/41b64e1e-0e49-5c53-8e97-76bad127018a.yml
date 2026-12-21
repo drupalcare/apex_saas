@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 41b64e1e-0e49-5c53-8e97-76bad127018a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8595a602-9225-5891-94e4-05ae474e1e1a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Who it affects'
+  created:
+    -
+      value: 1795860000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-who-it-affects-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: API
+  fw_row_kicker:
+    -
+      value: API
+  fw_row_list:
+    -
+      entity: 8595a602-9225-5891-94e4-05ae474e1e1a
+  fw_row_text:
+    -
+      value: '<p>Anyone who set max_retries</p><p>If you never set it, nothing changes. The default number of tries stays the same.</p>'
+      format: fw_basic

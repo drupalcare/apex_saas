@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1b9b3a81-e8ec-5235-a3ff-5380bfa13ec4
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7493e396-a3f1-5b63-b958-5d114bdda823: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How long do you keep run history?'
+  created:
+    -
+      value: 1796054400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-long-do-you-keep-run-history-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 7493e396-a3f1-5b63-b958-5d114bdda823
+  fw_row_text:
+    -
+      value: '<p>Three days on the Free plan and 30 days on the Team plan. Enterprise limits are set with each customer.</p>'
+      format: fw_basic

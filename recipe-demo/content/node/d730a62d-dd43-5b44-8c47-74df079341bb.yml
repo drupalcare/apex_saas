@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d730a62d-dd43-5b44-8c47-74df079341bb
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    04dfa045-0b69-5d83-a3cb-84a6c1234973: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Saved
+  created:
+    -
+      value: 1795888800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-saved-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '11 hours'
+  fw_row_kicker:
+    -
+      value: '11 hours'
+  fw_row_list:
+    -
+      entity: 04dfa045-0b69-5d83-a3cb-84a6c1234973
+  fw_row_text:
+    -
+      value: '<p>Each time a step fails</p><p>A long task used to start again from the top. Now it resumes at the step that failed.</p>'
+      format: fw_basic

@@ -1,0 +1,2095 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b2c91d07-1bbd-58a0-881e-49c6b93c0b32
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    24b46f80-a8ad-5702-979f-b95384f7d5c6: node
+    15c140e0-0be2-513b-b5ea-b04fce1a30cc: node
+    844e04eb-fc6b-5de1-b5b1-933bdf2fef1e: node
+    d79948de-a4d9-5df7-9ccf-b429a2e2da4e: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'APEX SaaS'
+  created:
+    -
+      value: 1797226031
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-home
+  path:
+    -
+      alias: /home
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"APEX SaaS runs the background jobs behind your app: queues, retries, schedules and workflows, with a history for every run."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6d48728b-d7be-5317-a182-382fcf257055
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>APEX SaaS runs the work behind your app: queues, retries, schedules and workflows. Every run keeps its own history.</p><p><a href="/start-free">Start free</a> <a href="/quickstart">Quickstart</a></p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_saas:saas-hero-2fec4d'
+          pb_content_title:
+            -
+              value: 'Background jobs that finish, or tell you why they didn’t.'
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '700'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 574a670e-ad1e-5a77-9eba-3c71d3cdbb11
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 35a7632c-5ea8-5191-9431-19f10b352826
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A receipt, a ledger, a photo in five sizes. It has to happen, and nobody should have to wait for it. Choose a row to see how that job runs.</p><ul><li><a href="/platform/durable-queues">Durable queues </a></li><li><a href="/platform/workflows">Multi-step workflows </a></li><li><a href="/platform/schedules">Schedules </a></li><li><a href="/platform/concurrency-limits">Concurrency limits </a></li><li><a href="/platform/dead-letter-queue">Dead-letter queue </a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The work your customers never see'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-band-board-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cf8f2494-0721-5796-8324-c7222a4af15a
+                  bundle: views_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_views:
+                    -
+                      target_id: fw_facts_vvjf_board
+                      display_id: block_main
+                      data: ''
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-band-board-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f43fef3d-2e96-55f3-b47f-223b418e62b1
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3c886636-3f60-5856-ae51-ff261e8d0515
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Task</dt><dd>The name of the function your worker will run.</dd><dt>Queue</dt><dd>The line it waits in, with its own limit.</dd><dt>Payload</dt><dd>The data the job needs, kept for every retry.</dd><dt>Idempotency key</dt><dd>Send it twice within 24 hours and the job still runs once.</dd></dl>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Read the quickstart'
+                      options: {  }
+                      target_uuid: 24b46f80-a8ad-5702-979f-b95384f7d5c6
+                      uri: 'internal:/quickstart'
+                  pb_content_title:
+                    -
+                      value: 'One request puts a job in the queue'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-tabs-code-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a001679e-5997-58bb-84ab-67493154d0dd
+                  bundle: tabs_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f39115c6-c75b-59ba-b14b-c8da0b82e217
+                          bundle: tab_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_tab_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 9ce49509-538f-5471-af58-0f1796a68e01
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: |-
+                                        <pre><code>curl -X POST https://api.example.com/v1/runs \
+                                          -H "Authorization: Bearer $API_KEY" \
+                                          -H "Idempotency-Key: order-8812" \
+                                          -d '{
+                                            "task": "send_receipt",
+                                            "queue": "email",
+                                            "payload": { "order_id": 8812 }
+                                          }'</code></pre>
+                                      format: fw_full
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-home-tabs-code-i2-i1-i1
+                          pb_content_tab_name:
+                            -
+                              value: curl
+                          pb_content_tab_name_icon:
+                            -
+                              value: false
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1971ab27-9815-5cf0-84fd-191f2505e029
+                          bundle: tab_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_tab_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 26058b4f-3609-5ed4-9f69-bd91aa93a821
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: |-
+                                        <pre><code>import { Client } from "apex-saas-demo-sdk";
+
+                                        const client = new Client(process.env.API_KEY);
+
+                                        await client.runs.create({
+                                          task: "send_receipt",
+                                          queue: "email",
+                                          payload: { order_id: 8812 },
+                                          idempotencyKey: "order-8812",
+                                        });</code></pre>
+                                      format: fw_full
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-home-tabs-code-i2-i2-i1
+                          pb_content_tab_name:
+                            -
+                              value: JavaScript
+                          pb_content_tab_name_icon:
+                            -
+                              value: false
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a87cfd17-b667-5133-bfc0-c197c2be0bed
+                          bundle: tab_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_tab_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 90eb5537-147c-5e53-b714-9e62bfc23140
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: |-
+                                        <pre><code>import os
+                                        from apex_saas_demo_sdk import Client
+
+                                        client = Client(os.environ["API_KEY"])
+
+                                        client.runs.create(
+                                            task="send_receipt",
+                                            queue="email",
+                                            payload={"order_id": 8812},
+                                            idempotency_key="order-8812",
+                                        )</code></pre>
+                                      format: fw_full
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-home-tabs-code-i2-i3-i1
+                          pb_content_tab_name:
+                            -
+                              value: Python
+                          pb_content_tab_name_icon:
+                            -
+                              value: false
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-home-tabs-code-i2 pb-sl-tabs pb-sl-tabs--text'
+                  pb_display_tabs_breakpoints:
+                    -
+                      value: pb__992
+                  pb_display_tab_animated_tabs:
+                    -
+                      value: pb__animate_bottom
+                  pb_display_tab_stack_narrow:
+                    -
+                      value: false
+                  pb_display_tab_vertical_tabs:
+                    -
+                      value: false
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8a234b91-6067-54b4-b3a5-c72948a71064
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 189dde79-5892-5f19-9aa2-de1e9f58996c
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: af36a586-1c99-57b4-82ac-adf3694d7aed
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Your app sends a task and a payload. The platform writes the job down before it accepts it, so a crash one second later loses nothing.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Written down first'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-steps-job-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 16044922-7497-5fec-bb28-0159448f0634
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-job-saved-0c14c6'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-steps-job-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: Saved
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c7798702-89e0-5f56-bebb-6fe999d49ef3
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 41e9a879-a7a9-5958-a8ea-c3fe25e2610b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>It runs on your own server. You decide how many run at once for each queue, customer or API key.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Your own worker picks it up'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-steps-job-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2db74b2c-63b2-50b1-994d-b285102ea3db
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-job-run-f5e2de'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-steps-job-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: Run
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4c3afcae-796e-53ce-8b8a-09182387e31a
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 82266aa7-1241-53ff-ad6c-a359fe5b29cc
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>When a step fails, the wait before the next try grows. You set the number of tries, the backoff and the jitter for each task.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Each wait is longer than the last'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-steps-job-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4a7ada69-0aac-5438-a1ee-2c9c2b4226eb
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-job-retried-4b05a2'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-steps-job-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: Retried
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8aef34c1-f207-5ced-a333-fa7f7442e077
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 090cf554-1763-5e2b-bc41-984d24f29ecc
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A job that runs out of tries moves to the dead-letter queue with its payload. Replay one run or a filtered set.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Fix the bug, then run it again'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-steps-job-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2c20b449-7cc3-5456-ba0e-a1a437cad288
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-job-replayed-8ce197'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-steps-job-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: Replayed
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Follow one job from start to finish'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--signal hx-sc-tabs-signal'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 43fe6c31-e187-5ab5-bafe-366820fbe74c
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fae1c277-77f7-5f35-87f0-23a4cc0f8f8b
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Chain steps in ordinary code. A failed job resumes at the step that broke.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-workflows-590c5f'
+                  pb_content_title:
+                    -
+                      value: 'Multi-step workflows'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-features-more-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c55a0239-a17c-5b3d-8dee-f6aed3ee391a
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Run on a clock or an interval, in your time zone, even when clocks change.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-schedules-33c38e'
+                  pb_content_title:
+                    -
+                      value: Schedules
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-features-more-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a8189125-ad9a-5dd8-a728-d711498aa3cb
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Cap how many runs go at once for a queue, a customer or an API key.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-limits-173a7c'
+                  pb_content_title:
+                    -
+                      value: 'Concurrency limits'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-features-more-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b3c9cb46-ab98-574b-ae65-6b3fa813a041
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Find any run by status, task or queue.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-history-6d0e7f'
+                  pb_content_title:
+                    -
+                      value: 'Run history'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-features-more-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ee245e80-de87-5986-ab62-d7b0f91dee3e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Hear about failure spikes and growing queues in chat, on call or by webhook.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-alerts-2f0ec8'
+                  pb_content_title:
+                    -
+                      value: Alerts
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-features-more-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 244cb677-3d2a-528a-a93e-31b07d13f993
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>See who replayed a run or changed a queue, and when they did it.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-audit-3cf42a'
+                  pb_content_title:
+                    -
+                      value: 'Audit logs'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-features-more-i6
+          pb_content_title:
+            -
+              value: 'The rest of the toolkit'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--carousel-switchboard hx-sc-band-carousel-switchboard'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 0
+          pb_display_small_screen:
+            -
+              value: 3
+          pb_display_vertical_carousel:
+            -
+              value: hybrid
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2116051e-3922-5057-a657-12be7af8f8b6
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 83f780e3-5fc9-5240-93ef-b603a6494b2a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>Your code</li><li>Your servers</li><li>Your databases</li><li>Your containers</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'You keep'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-compare-sides-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f9bc7534-0c7a-56c5-bbf4-26d8ce5b0bfa
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>The queue</li><li>The state of each step</li><li>The run history</li><li>The failed jobs</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'We keep'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-compare-sides-i2
+          pb_content_title:
+            -
+              value: 'Your code stays where it is'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--facing hx-sc-features-two-columns-facing'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bfdd0d1f-19f8-5bd2-ab1f-a127038ea67d
+          bundle: 3d_carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_3dcar_lheight:
+            -
+              value: '500'
+          pb_content_3dcar_sheight:
+            -
+              value: '400'
+          pb_content_3d_car_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1d8c3000-abcd-5894-b6da-a890ca051138
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Receipts go out after checkout.</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_saas:saas-team-shops-496ea6'
+                  pb_content_title:
+                    -
+                      value: 'Online shops'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-cards-teams-i1
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 97f00714-e9ab-52a4-aedf-1745598a6493
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A failed nightly run waits for you.</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_saas:saas-team-payments-ff5994'
+                  pb_content_title:
+                    -
+                      value: 'Payments teams'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-cards-teams-i2
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bcda9ea7-edf2-5bb1-8a60-70c9de07b520
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One retry policy, not nine loops.</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_saas:saas-team-parcels-ed8687'
+                  pb_content_title:
+                    -
+                      value: 'Parcel carriers'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-cards-teams-i3
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 37e5642f-f1b8-58db-ac75-f88490167f4c
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The stalled branch shows at a glance.</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_saas:saas-team-research-9694fd'
+                  pb_content_title:
+                    -
+                      value: 'Research labs'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-cards-teams-i4
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b21c6f74-7af1-5872-a0d2-7dfa16e58860
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One upload, a picture in every size.</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_saas:saas-team-media-eae04f'
+                  pb_content_title:
+                    -
+                      value: 'Photo and media sites'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-cards-teams-i5
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0d7783b3-a084-5bb8-9d4d-eaa3098b11ae
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A rush of orders waits its turn.</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_saas:saas-team-tickets-37021c'
+                  pb_content_title:
+                    -
+                      value: 'Ticket offices'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-cards-teams-i6
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+          pb_content_body:
+            -
+              value: '<p>Sample uses from invented teams. Turn the cards to see what each one hands over, or <a href="/customers/parcels">read the parcel carrier’s story</a>.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Six kinds of teams, one queue'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_3d_caro_breakpoints:
+            -
+              value: pb__992
+          pb_display_3d_car_style:
+            -
+              value: coverflow
+          pb_display_3d_play_stop:
+            -
+              value: 6000
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel-3d pb-sl-carousel-3d--showcase hx-sc-gallery-carousel-three-d-showcase'
+          pb_display_width:
+            -
+              value: pb__pmw_500
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 524cb0c8-af52-5634-9300-780602969e28
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0a13306e-3212-5431-86b8-3f97a35bc7a4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The guides cover workflows, retries and the dead-letter queue in full.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Read the guides'
+                      options: {  }
+                      target_uuid: 15c140e0-0be2-513b-b5ea-b04fce1a30cc
+                      uri: 'internal:/developers'
+                  pb_content_title:
+                    -
+                      value: 'Questions developers ask'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-faq-main-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1b5ccbc3-8a26-5510-939e-58b0c94d9ae5
+                  bundle: views_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_views:
+                    -
+                      target_id: fw_faq_main_home
+                      display_id: block_main
+                      data: ''
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-faq-main-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 753e2f36-bff4-521d-82b3-a11d531bd6a3
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7ce81fe3-144d-5f5e-83e4-0a1c1e8580b0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><b>100,000</b> runs a month</p><ul><li>3-day run history</li><li>Community support</li></ul>'
+                      format: fw_full
+                  pb_content_link:
+                    -
+                      title: 'See the Free plan'
+                      options: {  }
+                      target_uuid: 844e04eb-fc6b-5de1-b5b1-933bdf2fef1e
+                      uri: 'internal:/pricing'
+                  pb_content_title:
+                    -
+                      value: Free
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-pricing-plans-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d4aebcae-210e-507e-87f5-98028404bd8e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><b>5 million</b> runs a month</p><ul><li>30-day run history</li><li>Email support</li></ul>'
+                      format: fw_full
+                  pb_content_link:
+                    -
+                      title: 'See the Team plan'
+                      options: {  }
+                      target_uuid: 844e04eb-fc6b-5de1-b5b1-933bdf2fef1e
+                      uri: 'internal:/pricing'
+                  pb_content_title:
+                    -
+                      value: Team
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-pricing-plans-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f8dff624-ffc2-509a-af3d-ee912c2b6d96
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><b>Custom</b> run limits</p><ul><li>Single-tenant option</li><li>Named account manager</li></ul>'
+                      format: fw_full
+                  pb_content_link:
+                    -
+                      title: 'See the Enterprise plan'
+                      options: {  }
+                      target_uuid: 844e04eb-fc6b-5de1-b5b1-933bdf2fef1e
+                      uri: 'internal:/pricing'
+                  pb_content_title:
+                    -
+                      value: Enterprise
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-pricing-plans-i3
+          pb_content_title:
+            -
+              value: 'Pick a plan by how much you run'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--tiers hx-sc-features-grid-tiers'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 0
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 25c68c3e-b767-5c86-a133-117d1d0b59b9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Move one job first. Keep the rest where they are until you are ready.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_link_secondary:
+            -
+              title: 'Read the quickstart'
+              options: {  }
+              target_uuid: 24b46f80-a8ad-5702-979f-b95384f7d5c6
+              uri: 'internal:/quickstart'
+          pb_content_title:
+            -
+              value: 'Start with 100,000 free runs a month'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

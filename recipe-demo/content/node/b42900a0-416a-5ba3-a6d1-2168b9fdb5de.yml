@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b42900a0-416a-5ba3-a6d1-2168b9fdb5de
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    3959fa2c-620c-5323-9c3b-67ed38d89892: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Data
+  created:
+    -
+      value: 1795982400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-data
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '1 MB'
+  fw_row_kicker:
+    -
+      value: '1 MB'
+  fw_row_list:
+    -
+      entity: 3959fa2c-620c-5323-9c3b-67ed38d89892
+  fw_row_text:
+    -
+      value: '<p>Kept with each run</p><p>The data the job was sent with stays attached, up to 1 MB, and goes along when you replay.</p>'
+      format: fw_basic

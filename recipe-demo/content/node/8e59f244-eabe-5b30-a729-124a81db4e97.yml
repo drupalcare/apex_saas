@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8e59f244-eabe-5b30-a729-124a81db4e97
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    30b52aaf-5a3c-5776-9c5e-30fd2ffffb2d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Schedules
+  created:
+    -
+      value: 1795932000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-schedules
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '200'
+  fw_row_kicker:
+    -
+      value: '200'
+  fw_row_list:
+    -
+      entity: 30b52aaf-5a3c-5776-9c5e-30fd2ffffb2d
+  fw_row_text:
+    -
+      value: '<p>In one project</p><p>Set up to 200 schedules, each with its own task and time zone.</p>'
+      format: fw_basic

@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f42b9474-ed1d-5301-92c4-0d611f23f3c0
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5aabdef9-8013-5e40-9031-e5c9836368f2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Look up any run'
+  created:
+    -
+      value: 1796040000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-look-up-any-run
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Search
+  fw_row_list:
+    -
+      entity: 5aabdef9-8013-5e40-9031-e5c9836368f2
+  fw_row_tab:
+    -
+      value: 'Run history'
+  fw_row_text:
+    -
+      value: '<dl><dt>status</dt><dd>failed</dd><dt>queue</dt><dd>webhooks</dd><dt>since</dt><dd>yesterday</dd></dl><p>Search by status, task or queue, then open the run to see each step and its error.</p>'
+      format: fw_basic

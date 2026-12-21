@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 74db05fc-4f29-5cd1-869b-7057a3a3ab9c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5aabdef9-8013-5e40-9031-e5c9836368f2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Find out before your customers do'
+  created:
+    -
+      value: 1796032800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-find-out-before-your-customers-do
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Warn
+  fw_row_list:
+    -
+      entity: 5aabdef9-8013-5e40-9031-e5c9836368f2
+  fw_row_tab:
+    -
+      value: Alerts
+  fw_row_text:
+    -
+      value: '<dl><dt>when</dt><dd>500 runs wait</dd><dt>send to</dt><dd>on-call team</dd><dt>repeat</dt><dd>every 15 minutes</dd></dl><p>Send a message when a run fails, a queue grows or a job lands in the dead-letter queue.</p>'
+      format: fw_basic

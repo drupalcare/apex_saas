@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 77ee31d4-608b-50ae-b338-f323835507ef
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7493e396-a3f1-5b63-b958-5d114bdda823: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Which languages can I use?'
+  created:
+    -
+      value: 1796058000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-which-languages-can-i-use-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 7493e396-a3f1-5b63-b958-5d114bdda823
+  fw_row_text:
+    -
+      value: '<p>Any language that can send a web request. The examples on this page use curl, JavaScript and Python.</p>'
+      format: fw_basic

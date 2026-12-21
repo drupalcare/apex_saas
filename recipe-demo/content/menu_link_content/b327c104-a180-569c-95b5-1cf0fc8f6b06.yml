@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: b327c104-a180-569c-95b5-1cf0fc8f6b06
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    24733c56-f3e2-54ed-b5df-809241363e71: menu_link_content
+    78f2d314-173f-57b2-b69b-fa6d782e5b1e: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Contact
+  menu_name:
+    -
+      value: footer
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M140-160q-24 0-42-18t-18-42v-520q0-24 18-42t42-18h680q24 0 42 18t18 42v520q0 24-18 42t-42 18H140Zm340-302L140-685v465h680v-465L480-462Zm0-60 336-218H145l335 218ZM140-685v-55 520-465Z"/></svg>'
+          position: before
+      target_uuid: 78f2d314-173f-57b2-b69b-fa6d782e5b1e
+      uri: 'internal:/contact'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 14
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:24733c56-f3e2-54ed-b5df-809241363e71'
+  revision_translation_affected:
+    -
+      value: true

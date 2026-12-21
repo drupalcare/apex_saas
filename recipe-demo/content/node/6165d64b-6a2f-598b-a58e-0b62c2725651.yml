@@ -1,0 +1,59 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6165d64b-6a2f-598b-a58e-0b62c2725651
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2456adff-d256-59aa-b540-9f05bcf899a1: node
+    129bee60-b198-5648-9fa6-855a7fb97a43: file
+    3ceb6d5a-e02d-5a80-901a-6e90f6f7e69d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'A research lab: 340 tasks moved in 19 days'
+  created:
+    -
+      value: 1796108400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-a-research-lab-340-tasks-moved-in-19-days
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'A research lab: 340 tasks moved in 19 days'
+      options: {  }
+      target_uuid: 2456adff-d256-59aa-b540-9f05bcf899a1
+      uri: 'internal:/customers/research-lab'
+  fw_row_image:
+    -
+      alt: 'A flask branches into six steps, one of them marked amber'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 129bee60-b198-5648-9fa6-855a7fb97a43
+  fw_row_list:
+    -
+      entity: 3ceb6d5a-e02d-5a80-901a-6e90f6f7e69d
+  fw_row_text:
+    -
+      value: '<p>The lab moved its long tasks a few at a time and checked each result before it moved the next.</p>'
+      format: fw_basic

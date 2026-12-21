@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7847c740-e556-537c-bd6f-089ac409b906
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    30b52aaf-5a3c-5776-9c5e-30fd2ffffb2d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Interval
+  created:
+    -
+      value: 1795928400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-interval
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '1 minute'
+  fw_row_kicker:
+    -
+      value: '1 minute'
+  fw_row_list:
+    -
+      entity: 30b52aaf-5a3c-5776-9c5e-30fd2ffffb2d
+  fw_row_text:
+    -
+      value: '<p>The shortest gap</p><p>A schedule can run as often as once a minute.</p>'
+      format: fw_basic

@@ -1,0 +1,728 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 24b46f80-a8ad-5702-979f-b95384f7d5c6
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    15c140e0-0be2-513b-b5ea-b04fce1a30cc: node
+    ce61f646-5410-5b66-94c0-a9de6d131f6d: node
+    ae71b27a-4fd2-52e4-a634-0a0278e62ed3: node
+    a99804b7-01dc-532f-b70f-14367bd828e6: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Quickstart
+  created:
+    -
+      value: 1797226031
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-guide-quickstart
+  path:
+    -
+      alias: /quickstart
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Send your first background job: what you need, four short steps, and the same request in curl, JavaScript and Python."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 55dd804b-5773-52cb-8222-e69e3c5f5c33
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>One short guide, from an API key to a finished run. You can stop and come back at any step.</p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_saas:saas-guide-hero-9faba9'
+          pb_content_title:
+            -
+              value: 'Send your first job'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 48b36f16-b76f-567e-96aa-076bc9d1a3ec
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b6c8224e-3d95-58ec-afa0-ffbc2ed8828f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ol><li><a href="#need">What you need</a></li><li><a href="#worker">Where your code runs</a></li><li><a href="#steps">Four steps</a></li><li><a href="#request">The request</a></li><li><a href="#next">Where to go next</a></li></ol>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'On this page'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-guide-quickstart-toc-start-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9e6a279d-754a-5cff-96a9-1153fc1096da
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>You send a job as one web request. We keep it in a queue until your own worker picks it up and runs it.</p><h3 id="need">What you need</h3><ul><li>An account. The Free plan is enough for this guide.</li><li>A terminal, or any language that can send a web request.</li><li>One small function to run, such as sending a receipt.</li></ul><h3 id="worker">Where your code runs</h3><p>Your code stays on your own computers. A worker is a small program you start there. It asks the queue for jobs, runs your function and reports back.</p><p>This is a sample guide. The addresses and the SDK name are made up, so the commands will not connect to anything.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Before you start'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-guide-quickstart-toc-start-i2
+          pb_display_2c_anim:
+            -
+              value: slide_fade
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: toolbar
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: true
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 96
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--docked hx-sc-features-two-columns-docked'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4c2691d7-2994-59ec-8da3-ca43bc827ffc
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="steps">Four steps to your first job</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9311986c-c7fe-5e18-a12c-3bc49b411163
+          bundle: wg_steps_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--steps hx-sc-facts-widget-steps'
+          wg_content_steps_items:
+            -
+              label: 'Get an API key'
+              uri: ''
+              note: 'Open your account, make a key and keep it in your settings, never in your code.'
+              tone: ''
+            -
+              label: 'Name a task'
+              uri: ''
+              note: 'Give your function a name, such as send_receipt. The request uses this name.'
+              tone: ''
+            -
+              label: 'Start a worker'
+              uri: ''
+              note: 'Run the worker beside your code. It waits for jobs with the names it knows.'
+              tone: ''
+            -
+              label: 'Send the job'
+              uri: ''
+              note: 'Make the request below. Then open run history to see how the job went.'
+              tone: ''
+          wg_content_steps_layout:
+            -
+              value: connected
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8ad563e1-a703-5c32-ada4-1e1599a39d18
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="request">The request that sends the job</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 463d4249-1fc2-5cf6-8f31-43d6152a6eda
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 600f4484-becd-554a-9703-5ce4410cee59
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9f51024d-496b-5b05-bf74-528e3cfe3f78
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: |-
+                                <pre><code>curl -X POST https://api.example.com/v1/runs \
+                                  -H "Authorization: Bearer $API_KEY" \
+                                  -H "Idempotency-Key: order-8812" \
+                                  -d '{
+                                    "task": "send_receipt",
+                                    "queue": "email",
+                                    "payload": { "order_id": 8812 }
+                                  }'</code></pre><dl><dt>Task</dt><dd>The name of the function your worker will run.</dd><dt>Queue</dt><dd>The line it waits in, with its own limit.</dd><dt>Payload</dt><dd>The data the job needs, kept for every retry.</dd><dt>Idempotency key</dt><dd>Send it twice within 24 hours and the job still runs once.</dd></dl>
+                              format: fw_full
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-guide-quickstart-tabs-request-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: curl
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0cc8cb27-3371-5bfa-acb0-84553a4a8ca8
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 002ee01a-0095-56b6-a313-3a70504dad2b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: |-
+                                <pre><code>import { Client } from "apex-saas-demo-sdk";
+
+                                const client = new Client(process.env.API_KEY);
+
+                                await client.runs.create({
+                                  task: "send_receipt",
+                                  queue: "email",
+                                  payload: { order_id: 8812 },
+                                  idempotencyKey: "order-8812",
+                                });</code></pre><dl><dt>Task</dt><dd>The name of the function your worker will run.</dd><dt>Queue</dt><dd>The line it waits in, with its own limit.</dd><dt>Payload</dt><dd>The data the job needs, kept for every retry.</dd><dt>Idempotency key</dt><dd>Send it twice within 24 hours and the job still runs once.</dd></dl>
+                              format: fw_full
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-guide-quickstart-tabs-request-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: JavaScript
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d4f9e507-aeb2-54c8-b929-25644c27aa8d
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 59c249af-206b-5121-b7bb-acfb5c0b84b9
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: |-
+                                <pre><code>import os
+                                from apex_saas_demo_sdk import Client
+
+                                client = Client(os.environ["API_KEY"])
+
+                                client.runs.create(
+                                    task="send_receipt",
+                                    queue="email",
+                                    payload={"order_id": 8812},
+                                    idempotency_key="order-8812",
+                                )</code></pre><dl><dt>Task</dt><dd>The name of the function your worker will run.</dd><dt>Queue</dt><dd>The line it waits in, with its own limit.</dd><dt>Payload</dt><dd>The data the job needs, kept for every retry.</dd><dt>Idempotency key</dt><dd>Send it twice within 24 hours and the job still runs once.</dd></dl>
+                              format: fw_full
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-guide-quickstart-tabs-request-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: Python
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text hx-sc-tabs-text-top'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f73ec185-1356-5795-b876-0c7f5f308eb9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="next">Where to go next</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 60496479-368f-5891-a206-eacc4c05e649
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9fa994ae-67eb-5454-8926-36643864b57e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Read all the developer guides'
+                      options: {  }
+                      target_uuid: 15c140e0-0be2-513b-b5ea-b04fce1a30cc
+                      uri: 'internal:/developers'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-guide-quickstart-links-next-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6a528beb-6181-5f0a-887b-e3c65f0e4331
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Choose how a failed job is tried again'
+                      options: {  }
+                      target_uuid: ce61f646-5410-5b66-94c0-a9de6d131f6d
+                      uri: 'internal:/developers/retries-and-backoff'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-guide-quickstart-links-next-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a6c9fbfe-fe7d-5da0-9f6b-0ddcea3257f3
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Join several jobs into a workflow'
+                      options: {  }
+                      target_uuid: ae71b27a-4fd2-52e4-a634-0a0278e62ed3
+                      uri: 'internal:/platform/workflows'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-guide-quickstart-links-next-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 74bd7e4a-7615-554c-b506-a11efdec7dac
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Check the system status'
+                      options: {  }
+                      target_uuid: a99804b7-01dc-532f-b70f-14367bd828e6
+                      uri: 'internal:/status'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-guide-quickstart-links-next-i4
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

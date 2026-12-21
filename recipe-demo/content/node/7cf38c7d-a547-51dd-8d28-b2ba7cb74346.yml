@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7cf38c7d-a547-51dd-8d28-b2ba7cb74346
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    dc0a18d1-a258-5a2d-9fa6-a380f807f005: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Who it affects'
+  created:
+    -
+      value: 1795845600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-who-it-affects-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Daily
+  fw_row_kicker:
+    -
+      value: Daily
+  fw_row_list:
+    -
+      entity: dc0a18d1-a258-5a2d-9fa6-a380f807f005
+  fw_row_text:
+    -
+      value: '<p>Schedules with a time zone</p><p>Schedules that run on an interval, such as every hour, never had this problem.</p>'
+      format: fw_basic

@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e9d7fda1-bd88-588a-8f48-d1b69058a984
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5aabdef9-8013-5e40-9031-e5c9836368f2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Run on a clock or an interval'
+  created:
+    -
+      value: 1796043600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-run-on-a-clock-or-an-interval
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Time
+  fw_row_list:
+    -
+      entity: 5aabdef9-8013-5e40-9031-e5c9836368f2
+  fw_row_tab:
+    -
+      value: Schedules
+  fw_row_text:
+    -
+      value: '<dl><dt>task</dt><dd>nightly_ledger</dd><dt>every</dt><dd>day at 2:00 a.m.</dd><dt>zone</dt><dd>US Central</dd></dl><p>Nightly reports and hourly checks run in your time zone, even when the clocks change.</p>'
+      format: fw_basic

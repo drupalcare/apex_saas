@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 715da113-7a7f-5df9-9f8a-67f85b9dee06
+  bundle: fw_lists
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: 'List: cards sample limits 4'
+  weight:
+    -
+      value: 13
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: en
+      alias: null

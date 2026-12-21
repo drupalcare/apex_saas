@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: dd1cb0b4-6e15-53fb-a464-ab24a56bc697
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    04dfa045-0b69-5d83-a3cb-84a6c1234973: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Tasks
+  created:
+    -
+      value: 1795892400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-tasks
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '340'
+  fw_row_kicker:
+    -
+      value: '340'
+  fw_row_list:
+    -
+      entity: 04dfa045-0b69-5d83-a3cb-84a6c1234973
+  fw_row_text:
+    -
+      value: '<p>Moved in 19 days</p><p>The lab moved about 18 tasks a day and checked each result before it moved the next group.</p>'
+      format: fw_basic

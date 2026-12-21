@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e6027cb4-961c-5237-96c0-c0873300a468
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0872eaff-af01-568f-8e1a-6e39d726fee3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Stops working'
+  created:
+    -
+      value: 1795881600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-stops-working
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'March 1'
+  fw_row_kicker:
+    -
+      value: 'March 1'
+  fw_row_list:
+    -
+      entity: 0872eaff-af01-568f-8e1a-6e39d726fee3
+  fw_row_text:
+    -
+      value: '<p>In 2027</p><p>Version 3 works until the end of February 2027. After that, its requests are refused.</p>'
+      format: fw_basic

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 3b8688ff-ad84-5fb2-b820-d6c9aac11750
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: saas-workflows-hero-art.png
+  uri:
+    -
+      value: 'public://hatchout/saas-workflows-hero-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 18640
+  status:
+    -
+      value: true

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 8f7e7cc3-2975-5f1f-a40d-e0041ed5310e
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: saas-bulk-hero-art.png
+  uri:
+    -
+      value: 'public://hatchout/saas-bulk-hero-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 33024
+  status:
+    -
+      value: true

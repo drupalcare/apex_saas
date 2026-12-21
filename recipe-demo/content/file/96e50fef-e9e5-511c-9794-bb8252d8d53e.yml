@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 96e50fef-e9e5-511c-9794-bb8252d8d53e
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: saas-story-payments-art.png
+  uri:
+    -
+      value: 'public://hatchout/saas-story-payments-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 25792
+  status:
+    -
+      value: true

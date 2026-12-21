@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ebfa67d2-541d-5123-a52b-d718476d64ab
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7d761eba-eb9e-5ce1-b80a-7261183cbc79: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Access
+  created:
+    -
+      value: 1795950000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-access
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'By role'
+  fw_row_kicker:
+    -
+      value: 'By role'
+  fw_row_list:
+    -
+      entity: 7d761eba-eb9e-5ce1-b80a-7261183cbc79
+  fw_row_text:
+    -
+      value: '<p>Who can read it</p><p>Access to the log is limited by role.</p>'
+      format: fw_basic

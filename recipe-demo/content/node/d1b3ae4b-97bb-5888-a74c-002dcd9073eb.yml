@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d1b3ae4b-97bb-5888-a74c-002dcd9073eb
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    36f97e3d-a05b-5979-a068-9320030d6fdd: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'No change is needed'
+  created:
+    -
+      value: 1796119200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-no-change-is-needed
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: None
+  fw_row_kicker:
+    -
+      value: 'What to do'
+  fw_row_list:
+    -
+      entity: 36f97e3d-a05b-5979-a068-9320030d6fdd
+  fw_row_text:
+    -
+      value: '<p>Callers that send 250 runs keep working as before.</p>'
+      format: fw_basic

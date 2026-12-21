@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0a4c3e9b-a53d-57dc-b9a2-165f27703ab2
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7d761eba-eb9e-5ce1-b80a-7261183cbc79: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Actions
+  created:
+    -
+      value: 1795957200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-actions
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '12'
+  fw_row_kicker:
+    -
+      value: '12'
+  fw_row_list:
+    -
+      entity: 7d761eba-eb9e-5ce1-b80a-7261183cbc79
+  fw_row_text:
+    -
+      value: '<p>Written down</p><p>Twelve kinds of change are recorded, from a paused queue to a new API key.</p>'
+      format: fw_basic

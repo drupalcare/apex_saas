@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5948d6dd-9e4c-5129-abdc-3203da4397ad
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    715da113-7a7f-5df9-9f8a-67f85b9dee06: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Extra jobs'
+  created:
+    -
+      value: 1795906800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-extra-jobs
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'In line'
+  fw_row_kicker:
+    -
+      value: 'In line'
+  fw_row_list:
+    -
+      entity: 715da113-7a7f-5df9-9f8a-67f85b9dee06
+  fw_row_text:
+    -
+      value: '<p>When a limit is reached</p><p>A job over the limit waits its turn in the queue instead of failing.</p>'
+      format: fw_basic

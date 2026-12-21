@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9b8d9bd7-d5cd-5d7f-93ca-6f74304ea67e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    d3fbc884-2c84-5ab0-938a-e0eb2abeea36: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What to do'
+  created:
+    -
+      value: 1795827600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-to-do-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '1 request'
+  fw_row_kicker:
+    -
+      value: '1 request'
+  fw_row_list:
+    -
+      entity: d3fbc884-2c84-5ab0-938a-e0eb2abeea36
+  fw_row_text:
+    -
+      value: '<p>To switch it on</p><p>Name storage you own. Nothing is sent until you do.</p>'
+      format: fw_basic

@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6e75214c-af42-554e-852a-b6ee62fdbf3a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    3959fa2c-620c-5323-9c3b-67ed38d89892: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Search
+  created:
+    -
+      value: 1795978800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-search
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '3 filters'
+  fw_row_kicker:
+    -
+      value: '3 filters'
+  fw_row_list:
+    -
+      entity: 3959fa2c-620c-5323-9c3b-67ed38d89892
+  fw_row_text:
+    -
+      value: '<p>Queue, task or error</p><p>Filter by queue, task or error, then replay only the runs that match.</p>'
+      format: fw_basic

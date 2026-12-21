@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6c7d2efe-1342-5c35-a235-6a9de763f84c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5aabdef9-8013-5e40-9031-e5c9836368f2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Try again, and wait a little longer'
+  created:
+    -
+      value: 1796047200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-try-again-and-wait-a-little-longer
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Repeat
+  fw_row_list:
+    -
+      entity: 5aabdef9-8013-5e40-9031-e5c9836368f2
+  fw_row_tab:
+    -
+      value: Retries
+  fw_row_text:
+    -
+      value: '<dl><dt>tries</dt><dd>up to 5</dd><dt>first wait</dt><dd>10 seconds</dd><dt>next wait</dt><dd>twice as long</dd></dl><p>Set the number of tries, the wait between them and some random jitter for each step.</p>'
+      format: fw_basic

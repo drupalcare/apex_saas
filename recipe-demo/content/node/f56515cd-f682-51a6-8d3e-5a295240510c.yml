@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f56515cd-f682-51a6-8d3e-5a295240510c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a5de2ca4-8ab3-50da-a52d-748f28529995: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Silent failures'
+  created:
+    -
+      value: 1795903200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-silent-failures
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '2 to 0'
+  fw_row_kicker:
+    -
+      value: '2 to 0'
+  fw_row_list:
+    -
+      entity: a5de2ca4-8ab3-50da-a52d-748f28529995
+  fw_row_text:
+    -
+      value: '<p>In a quarter</p><p>Two nights failed without a word in the quarter before. In the next one, every failure sent an alert.</p>'
+      format: fw_basic

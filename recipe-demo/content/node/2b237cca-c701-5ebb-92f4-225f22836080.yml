@@ -1,0 +1,861 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2b237cca-c701-5ebb-92f4-225f22836080
+  bundle: apex_service
+  default_langcode: en
+  depends:
+    c5b02e0c-db30-523c-b3a0-cd3e2e4bfbc8: file
+    d79948de-a4d9-5df7-9ccf-b429a2e2da4e: node
+    0252172c-718f-53f8-986f-3c560a134499: node
+    8dcf33d5-8592-5223-ac7e-1839f552badc: node
+    7a587b31-89b3-584b-965d-97006f91300b: node
+    d1394e88-980e-5eb0-a475-33df257b585e: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Durable queues'
+  created:
+    -
+      value: 1797226031
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-service-durable-queues
+  path:
+    -
+      alias: /platform/durable-queues
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Jobs arrive on a dotted line and settle on three stacked layers'
+      title: ''
+      width: 1600
+      height: 747
+      entity: c5b02e0c-db30-523c-b3a0-cd3e2e4bfbc8
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 22b9be98-ead5-5809-9097-da390870efa5
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The platform saves each job before it says yes. If your app or your worker stops a second later, the job is still there.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_svg_hero:
+            -
+              value: 'apex_saas:saas-job-saved-0c14c6'
+          pb_content_title:
+            -
+              value: 'Write it down, then run it'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-aperture hx-sc-hero-aperture'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 085ebba1-5c6f-5b8c-8632-3681ba2ffe90
+          bundle: slideshow_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_slideshow_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1e50ddfb-adfb-5d23-b0f8-1c41cf2a0e2d
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1991782e-1de2-568f-87fb-a736c7b54a38
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>1. Send. Your app hands over a job and gets on with the page.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-run-sent-fa6d08'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-durable-queues-a-failed-order-recovers-i1-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f4b36f8b-cd77-52e6-865e-b804437b844f
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 31728010-d204-5650-aa35-889352501486
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>2. Save. The job is written down before your app hears back.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-run-saved-5891cb'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-durable-queues-a-failed-order-recovers-i2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5b69d027-3a03-55ba-9567-26608c5261ff
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cf99e761-5ea2-5285-a30d-cb3028c6269f
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>3. Pull. A worker on your own network asks for the next job.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-run-pulled-8e09a2'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-durable-queues-a-failed-order-recovers-i3-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 963adb04-c433-51f5-b2a1-437391627c2e
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 26cb0ade-c7b7-5c26-b616-af73d3fc2f79
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>4. Run. The worker does it and reports back. Other queues keep moving.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-job-run-f5e2de'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-durable-queues-a-failed-order-recovers-i4-i1
+          pb_content_title:
+            -
+              value: 'What happens to one job'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_bottom_navigation:
+            -
+              value: dot_play
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-slideshow pb-sl-slideshow--progress hx-sc-gallery-slideshow-progress'
+          pb_display_slide_animated_slides:
+            -
+              value: pb__animate_bottom
+          pb_display_slide_play_label:
+            -
+              value: true
+          pb_display_slide_play_stop:
+            -
+              value: 6000
+          pb_display_slide_prev_next:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 620d8b53-a034-5271-81ce-7d17716fbef6
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c08e772c-5303-584e-adf9-04c73406c1f9
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9638422f-5174-5a71-9ec9-b4fd13f010e2
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>import { Worker } from "apex-saas-demo-sdk";<br><br>const worker = new Worker({ queue: "email" });<br><br>worker.task("send_receipt", async (payload) =&gt; {<br> await email.receipt(payload.order_id);<br>});<br><br>worker.start();</code></p><dl><dt>queue</dt><dd>The line this worker takes jobs from.</dd><dt>task</dt><dd>The job it knows how to do.</dd><dt>start</dt><dd>Begins to ask for work. Stop it whenever you like.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-durable-queues-the-workflow-in-code-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: JavaScript
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0e8b2864-59b8-5fcf-b1eb-b8db7497aac9
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5a0902e3-10c5-5546-b709-7cdc1a62e2bb
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>from apex_saas_demo_sdk import Worker<br><br>worker = Worker(queue="email")<br><br><br>@worker.task("send_receipt")<br>def send_receipt(payload):<br> email.receipt(payload["order_id"])<br><br><br>worker.start()</code></p><dl><dt>@worker.task</dt><dd>Ties a name to your function.</dd><dt>payload</dt><dd>The data your app sent, kept for every try.</dd><dt>start</dt><dd>Run it beside your code. No inbound port is needed.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-durable-queues-the-workflow-in-code-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: Python
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0cae511d-aae3-5266-8b63-ea30dffbc71d
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8ee2358e-81a1-570a-af9d-8a840de42034
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>send_receipt finished<br> saved done<br> waited done email queue, 2 seconds<br> worker stopped job returned to the queue<br> send_receipt done 2 of 5 attempts</code></p><dl><dt>saved</dt><dd>Written down before your app got its answer.</dd><dt>returned</dt><dd>The worker stopped, so the job went back in line.</dd><dt>done</dt><dd>The next worker finished it.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-durable-queues-the-workflow-in-code-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: 'The run it makes'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'A queue and a worker'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text hx-sc-tabs-text-top'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 89a9f439-45c3-517d-ad4a-32fb5541e5d9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Sample figures for this tool. Turn a card for the detail.</p><p>Room to wait, 4 cards to turn</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Room to wait'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a43b6c18-3f52-51e7-8dc6-59d8a002d0c2
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_cards_sample_limits_3
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-hand
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 228eb433-2bec-5043-9f4e-77c62c05015f
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 97940c0f-b264-532a-8ce6-7b15249cf4d0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Cap how many runs go at once for a queue, a customer or an API key.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See concurrency limits'
+                      options: {  }
+                      target_uuid: 0252172c-718f-53f8-986f-3c560a134499
+                      uri: 'internal:/platform/concurrency-limits'
+                  pb_content_title:
+                    -
+                      value: 'Concurrency limits'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-durable-queues-works-well-with-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 57c06e64-1909-5e7d-ac40-6576c36f43a0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Runs that use up their retries wait here with their data, so you can read, fix and replay them.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the dead-letter queue'
+                      options: {  }
+                      target_uuid: 8dcf33d5-8592-5223-ac7e-1839f552badc
+                      uri: 'internal:/platform/dead-letter-queue'
+                  pb_content_title:
+                    -
+                      value: 'Dead-letter queue'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-durable-queues-works-well-with-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ffc88a27-6e56-5ca0-b49f-3fd8519ca53a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Send the same key twice within 24 hours and the job still runs once.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See idempotency keys'
+                      options: {  }
+                      target_uuid: 7a587b31-89b3-584b-965d-97006f91300b
+                      uri: 'internal:/platform/idempotency-keys'
+                  pb_content_title:
+                    -
+                      value: 'Idempotency keys'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-durable-queues-works-well-with-i3
+          pb_content_title:
+            -
+              value: 'Works well with durable queues'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--text-cards hx-sc-features-grid-text-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0177b7a8-ce90-5a31-8224-ca1b6c2bf7ff
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The Free plan includes 100,000 runs a month.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_link_secondary:
+            -
+              title: 'Read a customer story'
+              options: {  }
+              target_uuid: d1394e88-980e-5eb0-a475-33df257b585e
+              uri: 'internal:/customers/parcels'
+          pb_content_title:
+            -
+              value: 'Put one job in a queue'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_service_type:
+    -
+      value: other
+  apex_summary:
+    -
+      value: 'The platform saves each job before it says yes. If your app or your worker stops a second later, the job is still there.'
+  field_meta_tags:
+    -
+      value: '{"description":"A durable queue writes each job down before it accepts it, so the work survives a crash and your customer does not wait for it."}'

@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 864dd96b-2d51-59b0-8246-c3fd7482542f
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    cb91fba1-db97-5fab-b0c2-5c375bc1ec01: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Deleted for good'
+  created:
+    -
+      value: 1796014800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-deleted-for-good
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '4,000'
+  fw_row_kicker:
+    -
+      value: 'Lines of code'
+  fw_row_list:
+    -
+      entity: cb91fba1-db97-5fab-b0c2-5c375bc1ec01
+  fw_row_text:
+    -
+      value: '<p>Retry and scheduling code came out of nine services as each one moved.</p>'
+      format: fw_basic

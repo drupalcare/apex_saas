@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: c8ed1e6f-6c73-55da-87f8-c2ab0e055dc1
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: saas-count-job-art.png
+  uri:
+    -
+      value: 'public://hatchout/saas-count-job-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 11378
+  status:
+    -
+      value: true

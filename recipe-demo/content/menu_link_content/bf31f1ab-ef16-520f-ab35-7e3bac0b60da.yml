@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: bf31f1ab-ef16-520f-ab35-7e3bac0b60da
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    612a461c-e49a-5fe7-ac68-d962188be217: menu_link_content
+    15c140e0-0be2-513b-b5ea-b04fce1a30cc: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Developers
+  menu_name:
+    -
+      value: footer
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M320-242 80-482l242-242 43 43-199 199 197 197-43 43Zm318 2-43-43 199-199-197-197 43-43 240 240-242 242Z"/></svg>'
+          position: before
+      target_uuid: 15c140e0-0be2-513b-b5ea-b04fce1a30cc
+      uri: 'internal:/developers'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 6
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:612a461c-e49a-5fe7-ac68-d962188be217'
+  revision_translation_affected:
+    -
+      value: true

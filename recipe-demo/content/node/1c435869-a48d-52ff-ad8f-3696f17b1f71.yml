@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1c435869-a48d-52ff-ad8f-3696f17b1f71
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    cb91fba1-db97-5fab-b0c2-5c375bc1ec01: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'About stuck jobs'
+  created:
+    -
+      value: 1796011200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-about-stuck-jobs
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '3 to 0'
+  fw_row_kicker:
+    -
+      value: 'Pages a week'
+  fw_row_list:
+    -
+      entity: cb91fba1-db97-5fab-b0c2-5c375bc1ec01
+  fw_row_text:
+    -
+      value: '<p>On-call engineers were paged about three times a week before. In the next quarter, they were not paged at all.</p>'
+      format: fw_basic

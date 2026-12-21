@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 37799caf-faf6-5ddf-a631-e696fc8ac00c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a5de2ca4-8ab3-50da-a52d-748f28529995: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'To find out'
+  created:
+    -
+      value: 1795899600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-to-find-out
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '12 min'
+  fw_row_kicker:
+    -
+      value: '12 min'
+  fw_row_list:
+    -
+      entity: a5de2ca4-8ab3-50da-a52d-748f28529995
+  fw_row_text:
+    -
+      value: '<p>It used to take a morning</p><p>The on-call engineer now hears about a failed run in about 12 minutes, instead of at nine the next day.</p>'
+      format: fw_basic

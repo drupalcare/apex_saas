@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a1f47512-5211-5154-8f4d-ce9d61d6d1df
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ce772e4f-bd68-5f8e-ad50-e433830c9ad3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Track parcels'
+  created:
+    -
+      value: 1796072400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-track-parcels
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Track
+  fw_row_list:
+    -
+      entity: ce772e4f-bd68-5f8e-ad50-e433830c9ad3
+  fw_row_text:
+    -
+      value: '<p>Every carrier gets its own queue and its own limit, so one slow carrier holds up nobody else.</p>'
+      format: fw_basic

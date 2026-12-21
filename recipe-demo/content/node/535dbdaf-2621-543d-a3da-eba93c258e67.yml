@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 535dbdaf-2621-543d-a3da-eba93c258e67
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ce772e4f-bd68-5f8e-ad50-e433830c9ad3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Resize images'
+  created:
+    -
+      value: 1796079600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-resize-images
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Media
+  fw_row_list:
+    -
+      entity: ce772e4f-bd68-5f8e-ad50-e433830c9ad3
+  fw_row_text:
+    -
+      value: '<p>One upload becomes many small jobs, with a limit on how many run at once.</p>'
+      format: fw_basic

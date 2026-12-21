@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0836a563-1f6f-5899-a4d1-2046e0a6dae0
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    36f97e3d-a05b-5979-a068-9320030d6fdd: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Teams that send many runs'
+  created:
+    -
+      value: 1796122800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-teams-that-send-many-runs
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Bulk
+  fw_row_kicker:
+    -
+      value: 'Who it helps'
+  fw_row_list:
+    -
+      entity: 36f97e3d-a05b-5979-a068-9320030d6fdd
+  fw_row_text:
+    -
+      value: '<p>If you see rate-limit errors when you add runs, send them in batches instead of one at a time.</p>'
+      format: fw_basic

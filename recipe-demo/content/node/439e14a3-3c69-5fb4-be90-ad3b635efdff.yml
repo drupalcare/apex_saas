@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 439e14a3-3c69-5fb4-be90-ad3b635efdff
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a5de2ca4-8ab3-50da-a52d-748f28529995: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Saved
+  created:
+    -
+      value: 1795896000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-saved
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '6 steps'
+  fw_row_kicker:
+    -
+      value: '6 steps'
+  fw_row_list:
+    -
+      entity: a5de2ca4-8ab3-50da-a52d-748f28529995
+  fw_row_text:
+    -
+      value: '<p>One ledger, six parts</p><p>The job was one long script. It is now six steps, and a failure resumes at the one that broke.</p>'
+      format: fw_basic

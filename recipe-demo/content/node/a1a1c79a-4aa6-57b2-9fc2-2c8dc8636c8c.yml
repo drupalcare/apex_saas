@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a1a1c79a-4aa6-57b2-9fc2-2c8dc8636c8c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    f1caa7a8-1c1c-58e8-857c-4e69bcccf0b8: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Characters
+  created:
+    -
+      value: 1795971600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-characters
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '255'
+  fw_row_kicker:
+    -
+      value: '255'
+  fw_row_list:
+    -
+      entity: f1caa7a8-1c1c-58e8-857c-4e69bcccf0b8
+  fw_row_text:
+    -
+      value: '<p>In one key</p><p>A key can be up to 255 letters, numbers and dashes. An order number is plenty.</p>'
+      format: fw_basic

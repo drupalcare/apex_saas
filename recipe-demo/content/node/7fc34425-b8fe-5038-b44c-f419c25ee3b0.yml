@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7fc34425-b8fe-5038-b44c-f419c25ee3b0
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    715da113-7a7f-5df9-9f8a-67f85b9dee06: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'At once'
+  created:
+    -
+      value: 1795917600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-at-once
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '1,000'
+  fw_row_kicker:
+    -
+      value: '1,000'
+  fw_row_list:
+    -
+      entity: 715da113-7a7f-5df9-9f8a-67f85b9dee06
+  fw_row_text:
+    -
+      value: '<p>In one queue</p><p>One queue can have up to 1,000 runs going at the same time.</p>'
+      format: fw_basic

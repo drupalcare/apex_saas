@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cd245647-04e3-5da8-9271-ea1c28550d59
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    cb91fba1-db97-5fab-b0c2-5c375bc1ec01: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'From first task to last'
+  created:
+    -
+      value: 1796007600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-from-first-task-to-last
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '9 weeks'
+  fw_row_kicker:
+    -
+      value: Cutover
+  fw_row_list:
+    -
+      entity: cb91fba1-db97-5fab-b0c2-5c375bc1ec01
+  fw_row_text:
+    -
+      value: '<p>No rollback, and no missed shipment message. The last service moved on January 12, 2026.</p>'
+      format: fw_basic

@@ -1,0 +1,186 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e618bdf5-703b-5349-b21d-dd7046577e88
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    d79948de-a4d9-5df7-9ccf-b429a2e2da4e: node
+    24b46f80-a8ad-5702-979f-b95384f7d5c6: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Changelog
+  created:
+    -
+      value: 1797226031
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-changelog
+  path:
+    -
+      alias: /changelog
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"What is new, changed, fixed or ending soon in this sample product, with the date and a plain line on what to do."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 15d70e75-4649-5f5d-b555-0d1bb8a9552c
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>What is new, what changed and what to do about it. Every entry is a sample.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'internal:/rss.xml'
+              title: 'RSS feed'
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_saas:saas-changelog-hero-370088'
+          pb_content_title:
+            -
+              value: Changelog
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c71bc4f5-af49-5b92-8bed-6ffa9d2cb162
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Recent changes'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_content_views:
+            -
+              target_id: fw_rows_changes
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--changelog hx-sc-rows-views-changelog'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: abe18ab7-55b0-5127-b3d7-91f6f29cd840
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The Free plan covers 100,000 runs a month.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_link_secondary:
+            -
+              title: 'Read the quickstart'
+              options: {  }
+              target_uuid: 24b46f80-a8ad-5702-979f-b95384f7d5c6
+              uri: 'internal:/quickstart'
+          pb_content_title:
+            -
+              value: 'Try what is new'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

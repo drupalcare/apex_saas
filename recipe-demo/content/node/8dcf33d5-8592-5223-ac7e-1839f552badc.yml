@@ -1,0 +1,861 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8dcf33d5-8592-5223-ac7e-1839f552badc
+  bundle: apex_service
+  default_langcode: en
+  depends:
+    84af5064-a286-5a36-b12d-4e16b0dcc282: file
+    d79948de-a4d9-5df7-9ccf-b429a2e2da4e: node
+    ae71b27a-4fd2-52e4-a634-0a0278e62ed3: node
+    7a587b31-89b3-584b-965d-97006f91300b: node
+    2b237cca-c701-5ebb-92f4-225f22836080: node
+    d1394e88-980e-5eb0-a475-33df257b585e: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Dead-letter queue'
+  created:
+    -
+      value: 1797226031
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-service-dead-letter-queue
+  path:
+    -
+      alias: /platform/dead-letter-queue
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Three failed jobs wait in a tray under an amber arrow that turns back'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 84af5064-a286-5a36-b12d-4e16b0dcc282
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 38f39c5e-bfaa-59f0-809a-9c06a0c08604
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A run that uses up its tries is not thrown away. It waits with its data and its error, ready for you to run it again.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_svg_hero:
+            -
+              value: 'apex_saas:saas-tool-deadletter-5dbb98'
+          pb_content_title:
+            -
+              value: 'Failed jobs wait for you'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-aperture hx-sc-hero-aperture'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 741ea230-daf9-5d30-ab57-1a50e3d998cb
+          bundle: slideshow_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_slideshow_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e96ca471-fd87-562b-a786-25074dfc4ddb
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: fe6c694b-5afd-53b1-a66e-803b3d6c09ac
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>1. Retry. Each try waits longer than the one before it.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-job-retried-4b05a2'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-dead-letter-queue-a-failed-order-recovers-i1-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bf2ab673-b7ed-51a1-9dc4-fb6008c0a45f
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ca5d4384-c018-54e3-bc30-2394e1580a43
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>2. Stop. The last try fails, so the run moves to the dead-letter queue.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-recovery-stop-4b738d'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-dead-letter-queue-a-failed-order-recovers-i2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 253d5cb2-96ab-54e5-a5f0-8ec161bfb369
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 12854a05-7e9b-5155-b7c4-8274d2713519
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>3. Read. Open the run and see its data and the error together.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-story-results-7943b9'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-dead-letter-queue-a-failed-order-recovers-i3-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 70fd71a2-9580-545c-bebf-0b892fc1aaca
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5085d36b-8a09-5642-b403-3f0475a6d0b8
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>4. Replay. Fix the cause, then run that job again.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-job-replayed-8ce197'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-dead-letter-queue-a-failed-order-recovers-i4-i1
+          pb_content_title:
+            -
+              value: 'From failed to finished'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_bottom_navigation:
+            -
+              value: dot_play
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-slideshow pb-sl-slideshow--progress hx-sc-gallery-slideshow-progress'
+          pb_display_slide_animated_slides:
+            -
+              value: pb__animate_bottom
+          pb_display_slide_play_label:
+            -
+              value: true
+          pb_display_slide_play_stop:
+            -
+              value: 6000
+          pb_display_slide_prev_next:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c3dd268d-a301-55a7-a5b6-bdae7d00fb3c
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5dcd026f-177a-565d-ac6d-1c7933914c05
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7207bace-d1b6-5159-8fee-d42857845fd3
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>import { Client } from "apex-saas-demo-sdk";<br><br>const client = new Client(process.env.API_KEY);<br><br>const failed = await client.deadLetters.list({<br> queue: "webhooks",<br> error: "timeout",<br>});<br>await client.deadLetters.replay(failed.map((run) =&gt; run.id));</code></p><dl><dt>list</dt><dd>Finds failed runs by queue, task or error.</dd><dt>error</dt><dd>Narrows the list to one kind of failure.</dd><dt>replay</dt><dd>Sends those runs again with their original data.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-dead-letter-queue-the-workflow-in-code-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: JavaScript
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 752fe14f-6583-5a57-a75b-8087009febe2
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ffd0aac9-ac11-5f88-8b72-beba5c874a83
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>import os<br>from apex_saas_demo_sdk import Client<br><br>client = Client(os.environ["API_KEY"])<br><br>failed = client.dead_letters.list(queue="webhooks", error="timeout")<br>client.dead_letters.replay([run.id for run in failed])</code></p><dl><dt>list</dt><dd>The same filters as in the dashboard.</dd><dt>run.id</dt><dd>Each failed run keeps the id it started with.</dd><dt>replay</dt><dd>Replay one run, or the whole list.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-dead-letter-queue-the-workflow-in-code-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: Python
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ef807bbb-4431-5a50-a245-50be4a7d8aff
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5322f762-bc14-598a-8b40-9a72b41d899a
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>send_webhook replayed, then finished<br> attempt 1 failed timeout<br> attempt 2 failed timeout<br> attempt 3 failed timeout<br> moved to the dead-letter queue<br> replay done 1 attempt</code></p><dl><dt>failed</dt><dd>Each try keeps its own error.</dd><dt>moved</dt><dd>The run stops using workers and waits.</dd><dt>replay</dt><dd>A new attempt, linked to the old ones.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-dead-letter-queue-the-workflow-in-code-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: 'The run it makes'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Read it, then replay it'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text hx-sc-tabs-text-top'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b00591d2-8e19-5d0c-9c00-4e0f96b22262
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Sample figures for this tool. Turn a card for the detail.</p><p>Built for a bad day, 4 cards to turn</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Built for a bad day'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 845a387e-93fc-5657-ad96-34261a24c930
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_cards_sample_limits
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-hand
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d64ba5ea-34bd-5706-9eb9-b3c431783ad5
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1d29514e-cdb2-5dda-8f55-5fc929757470
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Write the steps in ordinary code. A failed job carries on from the step that broke.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See workflows'
+                      options: {  }
+                      target_uuid: ae71b27a-4fd2-52e4-a634-0a0278e62ed3
+                      uri: 'internal:/platform/workflows'
+                  pb_content_title:
+                    -
+                      value: Workflows
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-dead-letter-queue-works-well-with-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: db82731a-0d2c-52c4-af00-67ade7e56aad
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Send the same key twice within 24 hours and the job still runs once.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See idempotency keys'
+                      options: {  }
+                      target_uuid: 7a587b31-89b3-584b-965d-97006f91300b
+                      uri: 'internal:/platform/idempotency-keys'
+                  pb_content_title:
+                    -
+                      value: 'Idempotency keys'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-dead-letter-queue-works-well-with-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 99825e07-9d65-5453-b05f-52706b59032b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Every job is written down before it is accepted, then waits until a worker is free.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See durable queues'
+                      options: {  }
+                      target_uuid: 2b237cca-c701-5ebb-92f4-225f22836080
+                      uri: 'internal:/platform/durable-queues'
+                  pb_content_title:
+                    -
+                      value: 'Durable queues'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-dead-letter-queue-works-well-with-i3
+          pb_content_title:
+            -
+              value: 'Works well with the dead-letter queue'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--text-cards hx-sc-features-grid-text-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f0901061-3257-51fc-95d7-8f9d5e4fa61f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The Free plan includes 100,000 runs a month.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_link_secondary:
+            -
+              title: 'Read a customer story'
+              options: {  }
+              target_uuid: d1394e88-980e-5eb0-a475-33df257b585e
+              uri: 'internal:/customers/parcels'
+          pb_content_title:
+            -
+              value: 'See what failed, and why'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_service_type:
+    -
+      value: other
+  apex_summary:
+    -
+      value: 'A run that uses up its tries is not thrown away. It waits with its data and its error, ready for you to run it again.'
+  field_meta_tags:
+    -
+      value: '{"description":"Runs that use up their retries wait in the dead-letter queue with their data, so you can read the error, fix it and replay."}'

@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5d54c21a-c786-58c4-a7c2-762ef3aa52b9
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    9318fc55-ca30-573f-afea-f4ee38c81d83: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Child steps at once'
+  created:
+    -
+      value: 1796000400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-child-steps-at-once
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '1,000'
+  fw_row_kicker:
+    -
+      value: 'Side by side'
+  fw_row_list:
+    -
+      entity: 9318fc55-ca30-573f-afea-f4ee38c81d83
+  fw_row_text:
+    -
+      value: '<p>One step can start up to 1,000 child steps and then collect all of their results.</p>'
+      format: fw_basic

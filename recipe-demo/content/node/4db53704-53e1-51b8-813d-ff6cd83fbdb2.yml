@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4db53704-53e1-51b8-813d-ff6cd83fbdb2
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    dc0a18d1-a258-5a2d-9fa6-a380f807f005: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What to do'
+  created:
+    -
+      value: 1795842000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-to-do-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: None
+  fw_row_kicker:
+    -
+      value: None
+  fw_row_list:
+    -
+      entity: dc0a18d1-a258-5a2d-9fa6-a380f807f005
+  fw_row_text:
+    -
+      value: '<p>No change is needed</p><p>To see whether it touched you, look for two runs on one night. The tabs below show how.</p>'
+      format: fw_basic

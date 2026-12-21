@@ -1,0 +1,312 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d8c20162-dbe1-5c98-9863-58eb12491978
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    36055843-6a50-52ac-a5b4-aa81f02e9601: node
+    62acb9e1-1447-500b-96c1-a5004b3be253: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: About
+  created:
+    -
+      value: 1797226031
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-about
+  path:
+    -
+      alias: /about
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"What APEX SaaS is, who makes it and how it is built: a free Drupal theme, shown as the site of an invented software company."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9d0b00b5-2246-5350-a468-59f9b573d2a3
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The theme is real: APEX SaaS is free, and it is made for software companies. To show it at work, Flash Web Center made up a company that runs background jobs, then built its website.</p><p>The teams, prices and results on these pages are samples. Nothing here is for sale.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Take the product tour'
+              options: {  }
+              target_uuid: 36055843-6a50-52ac-a5b4-aa81f02e9601
+              uri: 'internal:/platform'
+          pb_content_title:
+            -
+              value: 'A real Drupal theme, an invented company'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6de0c480-89ef-5991-8060-a49cd7e2bed1
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2b9b84a8-1ee1-5e22-8aa8-1fdb991241ce
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-about-ribbon-900be4'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-intro-maker-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e332908c-798c-5502-be0b-d6f696d1e54e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Flash Web Center, LLC builds Drupal websites. It also makes APEX Theme, the modules that draw each section, and this demo.</p><p>The company is a Texas limited liability company, Texas SOS file no. 0802334914.</p><p>The site shows what one theme can hold: a product tour, prices, customer stories and guides for developers.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'About this design'
+                      options: {  }
+                      target_uuid: 62acb9e1-1447-500b-96c1-a5004b3be253
+                      uri: 'internal:/about-this-design'
+                  pb_content_title:
+                    -
+                      value: 'Made by Flash Web Center'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-intro-maker-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f0bed061-5323-51e6-b683-540c40e8497e
+          bundle: wg_spec_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--spec hx-sc-facts-widget-spec'
+          wg_content_spec_items:
+            -
+              term: Theme
+              description: 'APEX SaaS, a sub-theme of APEX Theme for software and B2B platform sites'
+            -
+              term: 'Runs on'
+              description: 'Drupal 11.3 or later, or Drupal 12, with PHP 8.3'
+            -
+              term: 'Page regions'
+              description: '28, the same as APEX Theme'
+            -
+              term: Sections
+              description: 'Drawn with APEX patterns, Paragraphs Bundles and VVJ views'
+            -
+              term: 'Helper module'
+              description: 'APEX Subtheme Helper holds the PHP, so the theme itself has none'
+          wg_content_spec_title:
+            -
+              value: 'What the site is made of'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0f9b08b5-9a88-5c92-b22a-52fb23cc0b62
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Look around the demo, starting with the platform.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See the platform'
+              options: {  }
+              target_uuid: 36055843-6a50-52ac-a5b4-aa81f02e9601
+              uri: 'internal:/platform'
+          pb_content_title:
+            -
+              value: 'See the theme at work'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

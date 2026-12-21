@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: eab851f7-8a4c-570c-9c27-24e70fb42d8a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    d3fbc884-2c84-5ab0-938a-e0eb2abeea36: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Who it helps'
+  created:
+    -
+      value: 1795831200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-who-it-helps
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Owners
+  fw_row_kicker:
+    -
+      value: Owners
+  fw_row_list:
+    -
+      entity: d3fbc884-2c84-5ab0-938a-e0eb2abeea36
+  fw_row_text:
+    -
+      value: '<p>Teams that keep records</p><p>People with the owner role can keep a copy of the log for as long as their own rules ask.</p>'
+      format: fw_basic

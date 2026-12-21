@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4689117a-c658-5571-aa58-6d238c3d5229
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    60568464-6e82-5d62-abec-1d1c2fe63018: node
+    96e50fef-e9e5-511c-9794-bb8252d8d53e: file
+    3ceb6d5a-e02d-5a80-901a-6e90f6f7e69d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'A payments team: a nightly job that says when it fails'
+  created:
+    -
+      value: 1796112000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-a-payments-team-a-nightly-job-that-says-when-it-fails
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"A payments team: a nightly job that says when it fails"}'
+  fw_row_address:
+    -
+      title: 'A payments team: a nightly job that says when it fails'
+      options: {  }
+      target_uuid: 60568464-6e82-5d62-abec-1d1c2fe63018
+      uri: 'internal:/customers/payments'
+  fw_row_image:
+    -
+      alt: 'A bank card and three stacks of coins, with a tick'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 96e50fef-e9e5-511c-9794-bb8252d8d53e
+  fw_row_list:
+    -
+      entity: 3ceb6d5a-e02d-5a80-901a-6e90f6f7e69d
+  fw_row_text:
+    -
+      value: '<p>The job used to stop without a word. Now a failed run waits with its data, and the team hears about it.</p>'
+      format: fw_basic

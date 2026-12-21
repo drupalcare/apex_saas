@@ -1,0 +1,861 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e394b362-0595-5ece-9633-68f50398c7c8
+  bundle: apex_service
+  default_langcode: en
+  depends:
+    27396d0d-dda3-5bda-9d70-19608d91bae1: file
+    d79948de-a4d9-5df7-9ccf-b429a2e2da4e: node
+    8dcf33d5-8592-5223-ac7e-1839f552badc: node
+    0252172c-718f-53f8-986f-3c560a134499: node
+    596ae1cc-7bab-5879-8783-11c5091a2b5f: node
+    d1394e88-980e-5eb0-a475-33df257b585e: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Audit logs'
+  created:
+    -
+      value: 1797226031
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-service-audit-logs
+  path:
+    -
+      alias: /platform/audit-logs
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'An open logbook with three people listed and an amber seal'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 27396d0d-dda3-5bda-9d70-19608d91bae1
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 923c4435-7bd9-5270-b785-880a5ce41dff
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Changes to a queue, a key or a role are written down with a name and a time, so nobody has to guess what happened.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_svg_hero:
+            -
+              value: 'apex_saas:saas-tool-audit-3cf42a'
+          pb_content_title:
+            -
+              value: 'Know who changed what'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-aperture hx-sc-hero-aperture'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bffc0a86-8725-5c14-8e4c-cdff7b310b4e
+          bundle: slideshow_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_slideshow_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8dad8ef7-4e93-5ff9-97e7-9f348683c2d9
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 23fb6bdf-554b-5044-a93d-9556dd0e50ff
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>1. Change. An owner pauses the email queue for an update.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-move-switch-c91029'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-audit-logs-a-failed-order-recovers-i1-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4527dfeb-a60d-5388-a6c5-e9a59af34ed2
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e9e9045d-4611-5c00-bbb6-155627bb4919
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>2. Record. The log saves the name, the time and the change.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-run-saved-5891cb'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-audit-logs-a-failed-order-recovers-i2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 459ccdca-2d0a-5b94-904a-87d10d21400a
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8688917a-3331-514f-b7d0-75af939a30d4
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>3. Search. The next morning, someone looks up the email queue.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-tool-history-6d0e7f'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-audit-logs-a-failed-order-recovers-i3-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 18bfc620-750a-5e09-a645-3e1f0c14bae6
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 33988253-4307-535d-8b67-c1def523ca6a
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: "<p>4. Keep. A copy of each entry goes to the team's own storage.</p>"
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-link-data-dd0ee5'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-audit-logs-a-failed-order-recovers-i4-i1
+          pb_content_title:
+            -
+              value: 'One change, start to finish'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_bottom_navigation:
+            -
+              value: dot_play
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-slideshow pb-sl-slideshow--progress hx-sc-gallery-slideshow-progress'
+          pb_display_slide_animated_slides:
+            -
+              value: pb__animate_bottom
+          pb_display_slide_play_label:
+            -
+              value: true
+          pb_display_slide_play_stop:
+            -
+              value: 6000
+          pb_display_slide_prev_next:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: aff744dd-33a7-5916-a43a-1004b9d7a578
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 99a6d5bb-c099-5920-b19e-c29573a91c3b
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 10452062-3844-5835-81d8-87d365d5f9d4
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>import { Client } from "apex-saas-demo-sdk";<br><br>const client = new Client(process.env.API_KEY);<br><br>const entries = await client.auditLog.list({<br> action: "queue.paused",<br> since: "2026-08-01",<br>});</code></p><dl><dt>action</dt><dd>What was done, such as a pause, a replay or a new key.</dd><dt>since</dt><dd>The first day you want to see.</dd><dt>entries</dt><dd>Newest first, each with a person and a time.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-audit-logs-the-workflow-in-code-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: JavaScript
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: acf419f7-fef7-52a8-ad8a-65f7f4dac905
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d0b29406-959c-57d9-a3b3-6bc55a18a6fc
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>import os<br>from apex_saas_demo_sdk import Client<br><br>client = Client(os.environ["API_KEY"])<br><br>entries = client.audit_log.list(<br> action="queue.paused",<br> since="2026-08-01",<br>)</code></p><dl><dt>API_KEY</dt><dd>The key needs the owner role to read the log.</dd><dt>action</dt><dd>Leave it out to read every kind of change.</dd><dt>since</dt><dd>Dates use year, month, day.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-audit-logs-the-workflow-in-code-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: Python
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d2f1d31f-1860-58d2-b863-9e3d2f20636f
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 33b471cb-261d-5cf8-b0b1-312ab093f1d3
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>queue.paused email Dana R. Aug 4, 2026 9:12 a.m.<br>queue.resumed email Dana R. Aug 4, 2026 9:40 a.m.<br>run.replayed webhooks Luis M. Aug 5, 2026 2:03 p.m.</code></p><dl><dt>queue.paused</dt><dd>The action, always in the same words.</dd><dt>email</dt><dd>The queue it was done to.</dd><dt>Dana R.</dt><dd>The person who did it. These names are invented.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-audit-logs-the-workflow-in-code-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: 'The entries it finds'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Read the log from code'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text hx-sc-tabs-text-top'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e6318019-a132-54ca-80d6-7f91c55023d7
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Sample figures for this tool. Turn a card for the detail.</p><p>A record you can search, 4 cards to turn</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'A record you can search'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9e6f0095-ed4a-58c3-87db-70caee08f0d0
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_cards_sample_limits_platform_audit_logs
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-hand
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a90c7c45-c9ae-56b7-9987-d9d1725bb3dd
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e616610c-83fe-5b29-8dab-bdbb9ec7e81c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Runs that use up their retries wait here with their data, so you can read, fix and replay them.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the dead-letter queue'
+                      options: {  }
+                      target_uuid: 8dcf33d5-8592-5223-ac7e-1839f552badc
+                      uri: 'internal:/platform/dead-letter-queue'
+                  pb_content_title:
+                    -
+                      value: 'Dead-letter queue'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-audit-logs-works-well-with-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 248411ca-1869-5f1f-b0db-95f17fcdbcc7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Cap how many runs go at once for a queue, a customer or an API key.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See concurrency limits'
+                      options: {  }
+                      target_uuid: 0252172c-718f-53f8-986f-3c560a134499
+                      uri: 'internal:/platform/concurrency-limits'
+                  pb_content_title:
+                    -
+                      value: 'Concurrency limits'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-audit-logs-works-well-with-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: df927416-19a6-5fb8-8fa9-25f820c3c526
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Run on a clock or an interval, in your time zone, even when clocks change.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See schedules'
+                      options: {  }
+                      target_uuid: 596ae1cc-7bab-5879-8783-11c5091a2b5f
+                      uri: 'internal:/platform/schedules'
+                  pb_content_title:
+                    -
+                      value: Schedules
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-audit-logs-works-well-with-i3
+          pb_content_title:
+            -
+              value: 'Works well with audit logs'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--text-cards hx-sc-features-grid-text-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 06962d79-e794-5470-b831-dddda8ba21dd
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The Free plan includes 100,000 runs a month.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_link_secondary:
+            -
+              title: 'Read a customer story'
+              options: {  }
+              target_uuid: d1394e88-980e-5eb0-a475-33df257b585e
+              uri: 'internal:/customers/parcels'
+          pb_content_title:
+            -
+              value: 'Keep a clear record'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_service_type:
+    -
+      value: other
+  apex_summary:
+    -
+      value: 'Changes to a queue, a key or a role are written down with a name and a time, so nobody has to guess what happened.'
+  field_meta_tags:
+    -
+      value: '{"description":"Audit logs show who replayed a run, changed a queue or made a key, and when. Search the log or send it to your own storage."}'

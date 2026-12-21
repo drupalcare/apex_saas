@@ -1,0 +1,31 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:0a217d76-069e-5981-aa92-955d71952bd0'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_saas
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-intro-block-above-search
+id: apex_saas_above_search
+theme: apex_saas
+region: content
+weight: -50
+provider: null
+plugin: 'block_content:0a217d76-069e-5981-aa92-955d71952bd0'
+settings:
+  id: 'block_content:0a217d76-069e-5981-aa92-955d71952bd0'
+  label: 'Above /search'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search

@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c82e933a-bd64-5a48-a290-4cd5000980a7
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ce772e4f-bd68-5f8e-ad50-e433830c9ad3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Send webhooks'
+  created:
+    -
+      value: 1796076000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-send-webhooks
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Hooks
+  fw_row_list:
+    -
+      entity: ce772e4f-bd68-5f8e-ad50-e433830c9ad3
+  fw_row_text:
+    -
+      value: '<p>When the other side is down, each try waits longer than the last. The job is not lost.</p>'
+      format: fw_basic

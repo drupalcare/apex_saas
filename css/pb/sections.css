@@ -3287,3 +3287,20 @@ body .apex-page .apex-main .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .p
     margin-block: 24px 0;
   }
 }
+
+/* Round 70, no empty gaps: the retries guide gets the quickstart guide's docked ground, so no 100px band opens above the side list. */
+@media (min-width: 62rem) {
+  body.hx-pg-page-retries-and-backoff .apex-page .apex-main .pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked {
+    padding: 24px 40px 96px;
+  }
+}
+
+body.hx-pg-page-retries-and-backoff .apex-page .apex-main .pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked .pb-col-left .pb-content__title.pb-content__title {
+  font-size: 1.125rem;
+}
+
+@media (max-width: 61.99rem) {
+  body.hx-pg-page-retries-and-backoff .apex-page .apex-main .pb-sl.pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked {
+    padding-block: 24px 56px;
+  }
+}

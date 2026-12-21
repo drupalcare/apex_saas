@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8ff92b23-f177-568e-a146-f40fb77177c9
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    9318fc55-ca30-573f-afea-f4ee38c81d83: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Between two steps'
+  created:
+    -
+      value: 1795996800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-between-two-steps
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '30 days'
+  fw_row_kicker:
+    -
+      value: Sleep
+  fw_row_list:
+    -
+      entity: 9318fc55-ca30-573f-afea-f4ee38c81d83
+  fw_row_text:
+    -
+      value: '<p>A step can wait for up to 30 days. Nothing is held open while it sleeps.</p>'
+      format: fw_basic

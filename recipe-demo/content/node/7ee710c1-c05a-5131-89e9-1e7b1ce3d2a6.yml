@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7ee710c1-c05a-5131-89e9-1e7b1ce3d2a6
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    9318fc55-ca30-573f-afea-f4ee38c81d83: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'In one workflow'
+  created:
+    -
+      value: 1796004000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-in-one-workflow
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '500'
+  fw_row_kicker:
+    -
+      value: Steps
+  fw_row_list:
+    -
+      entity: 9318fc55-ca30-573f-afea-f4ee38c81d83
+  fw_row_text:
+    -
+      value: '<p>A workflow can have up to 500 steps. Every one is saved as it finishes.</p>'
+      format: fw_basic

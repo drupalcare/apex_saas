@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: c5b02e0c-db30-523c-b3a0-cd3e2e4bfbc8
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: saas-job-saved-art.png
+  uri:
+    -
+      value: 'public://hatchout/saas-job-saved-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17551
+  status:
+    -
+      value: true

@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ce38b026-231f-50f2-b8fc-33eb598bc766
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7d761eba-eb9e-5ce1-b80a-7261183cbc79: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Facts
+  created:
+    -
+      value: 1795960800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-facts
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '3'
+  fw_row_kicker:
+    -
+      value: '3'
+  fw_row_list:
+    -
+      entity: 7d761eba-eb9e-5ce1-b80a-7261183cbc79
+  fw_row_text:
+    -
+      value: '<p>In every entry</p><p>Each entry holds the person, the change and the time it was made.</p>'
+      format: fw_basic

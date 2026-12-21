@@ -1,0 +1,793 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c4d806c9-88ea-5bb6-889f-9e4ff9514e23
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    1bce0b1b-79a9-54aa-8716-74628e269ff8: taxonomy_term
+    80f89106-27ba-50e1-822c-9946d96a2e68: file
+    15c140e0-0be2-513b-b5ea-b04fce1a30cc: node
+    3d331621-226a-51c1-a11d-4ec49cd01e9a: node
+    b6f8bff6-817e-5417-9728-c6a5a6375088: node
+    5680fe0a-a695-5488-9da7-c724c49533ce: node
+    de4718b0-10c7-558b-9bcc-7c24c4f584af: node
+    d79948de-a4d9-5df7-9ccf-b429a2e2da4e: node
+    ae71b27a-4fd2-52e4-a634-0a0278e62ed3: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'SDK version 3 ends March 1, 2027'
+  created:
+    -
+      value: 1796148000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-sdk-v3-end
+  path:
+    -
+      alias: /changelog/sdk-v3-end
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>Version 3 of the Node SDK stops working on March 1, 2027. Most apps need a few small edits. This is a sample entry.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 1bce0b1b-79a9-54aa-8716-74628e269ff8
+  apex_featured_image:
+    -
+      alt: 'SDK version 3 ends March 1, 2027'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 80f89106-27ba-50e1-822c-9946d96a2e68
+  apex_published_date:
+    -
+      value: '2026-09-02T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 043f8c83-d75c-5d27-9ed1-500772a2d592
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>September 2, 2026</p><p>Version 3 of the sample Node SDK stops working on March 1, 2027. Upgrade to version 4.</p><p>Version 3 of the Node SDK stops working on March 1, 2027. Most apps need a few small edits. This is a sample entry.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Ending soon'
+          pb_content_link:
+            -
+              title: 'Read the developer guides'
+              options: {  }
+              target_uuid: 15c140e0-0be2-513b-b5ea-b04fce1a30cc
+              uri: 'internal:/developers'
+          pb_content_svg_hero:
+            -
+              value: 'apex_saas:saas-change-sdk-285bb8'
+          pb_content_title:
+            -
+              value: 'Move to SDK version 4 by March 1'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e96f0fad-7e76-5abd-b454-c48edb84d5bd
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card for the detail.</p><p>The change at a glance, 4 cards to turn</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'The change at a glance'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2fc8a791-43c6-5521-b669-3715661881cc
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_cards_the_change_at_a_glance
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-hand
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3da84e5f-43e2-5d84-8900-31831a1cdecb
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a4d4aa91-c9a1-5bd7-945c-1f0807bfe4a7
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 13aaccce-fa0f-5a1b-a9a8-6b0ea317a244
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>npm install apex-saas-demo-sdk@4<br>npm ls apex-saas-demo-sdk</code></p><dl><dt>@4</dt><dd>Asks for the newest release of version 4.</dd><dt>npm ls</dt><dd>Shows the version your app now uses.</dd><dt>Test first</dt><dd>Try it on a copy of your app before the real one.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-sdk-v3-end-the-request-in-three-languages-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: Install
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: af279a01-6942-5b8a-810a-104d304cbd6d
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5835e53a-1dd0-5d23-858c-d94eb182b7e7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>const { ApexClient } = require("apex-saas-demo-sdk");<br><br>const client = new ApexClient({ key: process.env.API_KEY });<br><br>await client.send("send_receipt", { order_id: 8812 });</code></p><dl><dt>ApexClient</dt><dd>The old name of the client.</dd><dt>send</dt><dd>The old way to start a run.</dd><dt>require</dt><dd>Version 4 uses import.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-sdk-v3-end-the-request-in-three-languages-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: 'Before: version 3'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1dabddeb-f871-5ad6-8125-40965ae3676a
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9bb89c1a-1ce7-5106-a82b-29fb35f64087
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>import { Client } from "apex-saas-demo-sdk";<br><br>const client = new Client(process.env.API_KEY);<br><br>await client.runs.create({<br> task: "send_receipt",<br> payload: { order_id: 8812 },<br>});</code></p><dl><dt>Client</dt><dd>The new name. It takes the key on its own.</dd><dt>runs.create</dt><dd>Replaces send, with a name for each part.</dd><dt>payload</dt><dd>The same data as before.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-sdk-v3-end-the-request-in-three-languages-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: 'After: version 4'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Upgrade in three moves'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text hx-sc-tabs-text-top'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5c9d4cbe-f7ac-569b-8d5e-7581eefce3a0
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 54d93e75-d139-5f2f-a6d1-d7ab8873b93d
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>August 12, 2026. Send each audit log entry to storage you own, a few seconds after it happens.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 3d331621-226a-51c1-a11d-4ec49cd01e9a
+                      uri: 'internal:/changelog/audit-log-streaming'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-audit-3cf42a'
+                  pb_content_title:
+                    -
+                      value: 'Audit log streaming'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-sdk-v3-end-other-recent-changes-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b2161ba1-6159-53ee-8877-f2d48d9065aa
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>July 22, 2026. One request now carries 1,000 runs, up from 250. It still counts as one request.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: b6f8bff6-817e-5417-9728-c6a5a6375088
+                      uri: 'internal:/changelog/bulk-runs'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-bulk-hero-585885'
+                  pb_content_title:
+                    -
+                      value: 'Bulk limit raised to 1,000 runs'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-sdk-v3-end-other-recent-changes-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b2cfd813-6f15-5ca2-835d-a751b21a2c66
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>July 9, 2026. The max_retries field is gone from the sample API. Use attempts instead.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 5680fe0a-a695-5488-9da7-c724c49533ce
+                      uri: 'internal:/changelog/max-retries-removed'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-job-retried-4b05a2'
+                  pb_content_title:
+                    -
+                      value: 'Max retries field removed'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-sdk-v3-end-other-recent-changes-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e4e880fb-b367-5bdf-a814-b15370a8bddf
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>June 2, 2026. A schedule could run twice when clocks changed in two time zones. This is fixed.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: de4718b0-10c7-558b-9bcc-7c24c4f584af
+                      uri: 'internal:/changelog/schedule-clock-fix'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-schedules-33c38e'
+                  pb_content_title:
+                    -
+                      value: 'Schedule fix for clock changes'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-sdk-v3-end-other-recent-changes-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3d27923c-a62b-5110-8c6f-7619e315583e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>May 12, 2026. Search run history by status, task or queue.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-history-6d0e7f'
+                  pb_content_title:
+                    -
+                      value: 'Run history search'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-sdk-v3-end-other-recent-changes-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 68054125-3ba8-59f6-8966-bcb3859812fc
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>April 20, 2026. Send the same key twice within 24 hours and the job still runs once.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-keys-664c21'
+                  pb_content_title:
+                    -
+                      value: 'Idempotency keys'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-sdk-v3-end-other-recent-changes-i6
+          pb_content_title:
+            -
+              value: 'Recent changes'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--carousel-switchboard hx-sc-band-carousel-switchboard'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 0
+          pb_display_small_screen:
+            -
+              value: 3
+          pb_display_vertical_carousel:
+            -
+              value: hybrid
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 40bb2cfd-ddc8-5066-aadc-0b8fde9040a1
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The Free plan includes 100,000 runs a month.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_link_secondary:
+            -
+              title: 'See workflows'
+              options: {  }
+              target_uuid: ae71b27a-4fd2-52e4-a634-0a0278e62ed3
+              uri: 'internal:/platform/workflows'
+          pb_content_title:
+            -
+              value: 'Start on version 4'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'Version 3 of the sample Node SDK stops working on March 1, 2027. Upgrade to version 4.'
+  field_meta_tags:
+    -
+      value: '{"description":"Version 3 of the sample Node SDK stops working on March 1, 2027. See what changes in version 4 and how to upgrade."}'

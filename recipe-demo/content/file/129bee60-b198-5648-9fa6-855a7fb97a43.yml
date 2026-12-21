@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 129bee60-b198-5648-9fa6-855a7fb97a43
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: saas-story-lab-art.png
+  uri:
+    -
+      value: 'public://hatchout/saas-story-lab-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 27826
+  status:
+    -
+      value: true

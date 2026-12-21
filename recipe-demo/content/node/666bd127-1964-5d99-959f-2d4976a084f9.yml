@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 666bd127-1964-5d99-959f-2d4976a084f9
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ce772e4f-bd68-5f8e-ad50-e433830c9ad3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Nightly ledger'
+  created:
+    -
+      value: 1796083200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-nightly-ledger
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Money
+  fw_row_list:
+    -
+      entity: ce772e4f-bd68-5f8e-ad50-e433830c9ad3
+  fw_row_text:
+    -
+      value: '<p>Runs on a schedule in your time zone and alerts your team when a run fails.</p>'
+      format: fw_basic

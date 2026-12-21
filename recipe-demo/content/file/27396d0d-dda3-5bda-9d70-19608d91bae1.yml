@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 27396d0d-dda3-5bda-9d70-19608d91bae1
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: saas-tool-audit-art.png
+  uri:
+    -
+      value: 'public://hatchout/saas-tool-audit-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 23130
+  status:
+    -
+      value: true

@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4eefa320-4abf-544f-92aa-1cda2444ca7e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0872eaff-af01-568f-8e1a-6e39d726fee3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Date
+  created:
+    -
+      value: 1795878000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-date
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Sept 2'
+  fw_row_kicker:
+    -
+      value: 'Sept 2'
+  fw_row_list:
+    -
+      entity: 0872eaff-af01-568f-8e1a-6e39d726fee3
+  fw_row_text:
+    -
+      value: '<p>Published in 2026</p><p>That leaves about six months to upgrade and test.</p>'
+      format: fw_basic

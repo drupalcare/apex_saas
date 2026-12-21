@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c4579ad5-f3f5-567c-97dc-680ba232e3c8
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2fea6018-c733-5d04-8a29-1d67d2ad74cc: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Data
+  created:
+    -
+      value: 1795939200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-data-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '1 MB'
+  fw_row_kicker:
+    -
+      value: '1 MB'
+  fw_row_list:
+    -
+      entity: 2fea6018-c733-5d04-8a29-1d67d2ad74cc
+  fw_row_text:
+    -
+      value: '<p>Carried by each job</p><p>Each job can carry up to 1 MB of data, kept for every try.</p>'
+      format: fw_basic

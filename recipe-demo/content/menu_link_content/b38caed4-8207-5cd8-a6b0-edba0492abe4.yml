@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: b38caed4-8207-5cd8-a6b0-edba0492abe4
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    612a461c-e49a-5fe7-ac68-d962188be217: menu_link_content
+    24b46f80-a8ad-5702-979f-b95384f7d5c6: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Quickstart
+  menu_name:
+    -
+      value: footer
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m393-165 279-335H492l36-286-253 366h154l-36 255Zm-73 85 40-280H160l360-520h80l-40 320h240L400-80h-80Zm154-396Z"/></svg>'
+          position: before
+      target_uuid: 24b46f80-a8ad-5702-979f-b95384f7d5c6
+      uri: 'internal:/quickstart'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 7
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:612a461c-e49a-5fe7-ac68-d962188be217'
+  revision_translation_affected:
+    -
+      value: true

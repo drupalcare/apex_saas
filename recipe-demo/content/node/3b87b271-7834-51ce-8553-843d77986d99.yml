@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3b87b271-7834-51ce-8553-843d77986d99
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8595a602-9225-5891-94e4-05ae474e1e1a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'New field'
+  created:
+    -
+      value: 1795867200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-new
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: attempts
+  fw_row_kicker:
+    -
+      value: attempts
+  fw_row_list:
+    -
+      entity: 8595a602-9225-5891-94e4-05ae474e1e1a
+  fw_row_text:
+    -
+      value: '<p>Counts every try</p><p>A value of 4 means one first try and three retries.</p>'
+      format: fw_basic

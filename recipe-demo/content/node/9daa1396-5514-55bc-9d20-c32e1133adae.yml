@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9daa1396-5514-55bc-9d20-c32e1133adae
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How long do you keep run history?'
+  created:
+    -
+      value: 1796090400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-long-do-you-keep-run-history
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Three days on the Free plan and 30 days on the Team plan. Enterprise limits are set with each customer.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'How long do you keep run history?'

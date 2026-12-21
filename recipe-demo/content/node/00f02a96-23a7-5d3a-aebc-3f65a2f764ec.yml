@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 00f02a96-23a7-5d3a-aebc-3f65a2f764ec
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    9318fc55-ca30-573f-afea-f4ee38c81d83: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Carried by each step'
+  created:
+    -
+      value: 1795993200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-carried-by-each-step
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '1 MB'
+  fw_row_kicker:
+    -
+      value: Data
+  fw_row_list:
+    -
+      entity: 9318fc55-ca30-573f-afea-f4ee38c81d83
+  fw_row_text:
+    -
+      value: '<p>Each step can carry up to 1 MB of data. One attempt can run for up to 12 hours.</p>'
+      format: fw_basic

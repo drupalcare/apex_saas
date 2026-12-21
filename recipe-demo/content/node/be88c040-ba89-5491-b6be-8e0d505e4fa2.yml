@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: be88c040-ba89-5491-b6be-8e0d505e4fa2
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0872eaff-af01-568f-8e1a-6e39d726fee3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What to do'
+  created:
+    -
+      value: 1795870800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-to-do
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Edits
+  fw_row_kicker:
+    -
+      value: Edits
+  fw_row_list:
+    -
+      entity: 0872eaff-af01-568f-8e1a-6e39d726fee3
+  fw_row_text:
+    -
+      value: '<p>A few in most apps</p><p>Change the import, the client name and the call that starts a run. The tabs below show all three.</p>'
+      format: fw_basic

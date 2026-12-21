@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8f4a8215-117d-538d-aac2-f9b064bda15b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7493e396-a3f1-5b63-b958-5d114bdda823: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What happens when a job keeps failing?'
+  created:
+    -
+      value: 1796065200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-happens-when-a-job-keeps-failing-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 7493e396-a3f1-5b63-b958-5d114bdda823
+  fw_row_text:
+    -
+      value: '<p>It is tried again as many times as you allow, with a longer wait each time. After that it moves to the dead-letter queue with its original payload, ready for you to replay.</p>'
+      format: fw_basic

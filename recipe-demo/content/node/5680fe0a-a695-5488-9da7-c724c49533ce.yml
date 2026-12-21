@@ -1,0 +1,793 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5680fe0a-a695-5488-9da7-c724c49533ce
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    a523f5e4-22db-52ff-9906-b9c4a73ecfef: taxonomy_term
+    416006a9-de5b-541a-b150-4a7db9d69f96: file
+    ce61f646-5410-5b66-94c0-a9de6d131f6d: node
+    c4d806c9-88ea-5bb6-889f-9e4ff9514e23: node
+    3d331621-226a-51c1-a11d-4ec49cd01e9a: node
+    b6f8bff6-817e-5417-9728-c6a5a6375088: node
+    de4718b0-10c7-558b-9bcc-7c24c4f584af: node
+    d79948de-a4d9-5df7-9ccf-b429a2e2da4e: node
+    8dcf33d5-8592-5223-ac7e-1839f552badc: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Max retries field removed'
+  created:
+    -
+      value: 1796137200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-max-removed
+  path:
+    -
+      alias: /changelog/max-retries-removed
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>The old field left people unsure whether the first try counted. The new one always counts it. This is a sample entry.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: a523f5e4-22db-52ff-9906-b9c4a73ecfef
+  apex_featured_image:
+    -
+      alt: 'Max retries field removed'
+      title: ''
+      width: 1600
+      height: 747
+      entity: 416006a9-de5b-541a-b150-4a7db9d69f96
+  apex_published_date:
+    -
+      value: '2026-07-09T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f5ebd70b-6f96-5a0b-82fa-41422d79a7ae
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>July 9, 2026</p><p>The max_retries field is gone from the sample API. Use attempts instead.</p><p>The old field left people unsure whether the first try counted. The new one always counts it. This is a sample entry.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: Changed
+          pb_content_link:
+            -
+              title: 'Read about retries'
+              options: {  }
+              target_uuid: ce61f646-5410-5b66-94c0-a9de6d131f6d
+              uri: 'internal:/developers/retries-and-backoff'
+          pb_content_svg_hero:
+            -
+              value: 'apex_saas:saas-job-retried-4b05a2'
+          pb_content_title:
+            -
+              value: 'Use attempts, not max_retries'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b80ffbaa-b6c1-5082-88a0-9f266bbddc8f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card for the detail.</p><p>The change at a glance, 4 cards to turn</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'The change at a glance'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 01c4109e-2eb0-5853-81e4-5413739b33c4
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_cards_the_change_at_a_glance_2
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-hand
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 47410d3c-2e7d-5302-8bae-1ac485012196
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ce610a2e-c6e8-589e-ad41-99814b1834e1
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: be3bafa5-615c-5c57-b52c-0f80a45c0dec
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code># Before: "max_retries": 3<br># After: "attempts": 4<br><br>curl -X POST https://api.example.com/v1/runs \<br> -H "Authorization: Bearer $API_KEY" \<br> -d ''{<br> "task": "send_receipt",<br> "payload": { "order_id": 8812 },<br> "retry": { "attempts": 4 }<br> }''</code></p><dl><dt>max_retries</dt><dd>Counted only the tries after the first.</dd><dt>attempts</dt><dd>Counts all of them.</dd><dt>retry</dt><dd>The wait between tries is set here too.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-max-removed-the-request-in-three-languages-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: curl
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3a3a20e2-b25f-50ee-9f35-aa1373f785aa
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a188ebc9-19bf-5ed3-8c53-9ef4411860e9
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>// Before: maxRetries: 3<br>// After: attempts: 4<br><br>await client.runs.create({<br> task: "send_receipt",<br> payload: { order_id: 8812 },<br> retry: { attempts: 4 },<br>});</code></p><dl><dt>maxRetries</dt><dd>Search your code for this word.</dd><dt>attempts</dt><dd>The old number plus one.</dd><dt>4</dt><dd>One first try and three retries.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-max-removed-the-request-in-three-languages-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: JavaScript
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 37d6f36e-2635-5109-8283-63e93f92c945
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8aef6008-0a1d-54d7-bb35-fe58a30538c1
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code># Before: max_retries=3<br># After: attempts=4<br><br>client.runs.create(<br> task="send_receipt",<br> payload={"order_id": 8812},<br> retry={"attempts": 4},<br>)</code></p><dl><dt>max_retries</dt><dd>Search your code for this word.</dd><dt>attempts</dt><dd>The old number plus one.</dd><dt>retry</dt><dd>Holds the wait and the jitter as well.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-max-removed-the-request-in-three-languages-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: Python
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'The edit to make'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text hx-sc-tabs-text-top'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3096f4e0-9886-57bd-bf04-7c35f03cec09
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 88a07519-4915-554c-9d4e-bcfef053ab66
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>September 2, 2026. Version 3 of the sample Node SDK stops working on March 1, 2027. Upgrade to version 4.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: c4d806c9-88ea-5bb6-889f-9e4ff9514e23
+                      uri: 'internal:/changelog/sdk-v3-end'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-change-sdk-285bb8'
+                  pb_content_title:
+                    -
+                      value: 'SDK version 3 ends March 1, 2027'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-max-removed-other-recent-changes-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 45499045-ccb2-5447-b395-71e87a52bcef
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>August 12, 2026. Send each audit log entry to storage you own, a few seconds after it happens.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 3d331621-226a-51c1-a11d-4ec49cd01e9a
+                      uri: 'internal:/changelog/audit-log-streaming'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-audit-3cf42a'
+                  pb_content_title:
+                    -
+                      value: 'Audit log streaming'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-max-removed-other-recent-changes-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b1fc0a62-cae7-50f6-b4b2-9dcd5474edee
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>July 22, 2026. One request now carries 1,000 runs, up from 250. It still counts as one request.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: b6f8bff6-817e-5417-9728-c6a5a6375088
+                      uri: 'internal:/changelog/bulk-runs'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-bulk-hero-585885'
+                  pb_content_title:
+                    -
+                      value: 'Bulk limit raised to 1,000 runs'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-max-removed-other-recent-changes-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 69bfe228-552d-56e3-b797-30848ff17099
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>June 2, 2026. A schedule could run twice when clocks changed in two time zones. This is fixed.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: de4718b0-10c7-558b-9bcc-7c24c4f584af
+                      uri: 'internal:/changelog/schedule-clock-fix'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-schedules-33c38e'
+                  pb_content_title:
+                    -
+                      value: 'Schedule fix for clock changes'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-max-removed-other-recent-changes-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 53e1a9d8-04c2-5596-9a27-8ee119136848
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>May 12, 2026. Search run history by status, task or queue.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-history-6d0e7f'
+                  pb_content_title:
+                    -
+                      value: 'Run history search'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-max-removed-other-recent-changes-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 36bf2154-4bc8-56ac-b28e-88a0f19d1d86
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>April 20, 2026. Send the same key twice within 24 hours and the job still runs once.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-keys-664c21'
+                  pb_content_title:
+                    -
+                      value: 'Idempotency keys'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-max-removed-other-recent-changes-i6
+          pb_content_title:
+            -
+              value: 'Recent changes'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--carousel-switchboard hx-sc-band-carousel-switchboard'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 0
+          pb_display_small_screen:
+            -
+              value: 3
+          pb_display_vertical_carousel:
+            -
+              value: hybrid
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1da01525-afff-54b3-864a-67272657c852
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The Free plan includes 100,000 runs a month.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_link_secondary:
+            -
+              title: 'See the dead-letter queue'
+              options: {  }
+              target_uuid: 8dcf33d5-8592-5223-ac7e-1839f552badc
+              uri: 'internal:/platform/dead-letter-queue'
+          pb_content_title:
+            -
+              value: 'Set your own retries'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'The max_retries field is gone from the sample API. Use attempts instead.'
+  field_meta_tags:
+    -
+      value: '{"description":"The max_retries field is gone from the sample API. Use attempts, which counts the first try as well. See the edit to make."}'

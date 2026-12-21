@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 58debadd-25ca-5875-bb22-9671b1954ab3
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    715da113-7a7f-5df9-9f8a-67f85b9dee06: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Takes effect'
+  created:
+    -
+      value: 1795910400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-takes-effect
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Next run'
+  fw_row_kicker:
+    -
+      value: 'Next run'
+  fw_row_list:
+    -
+      entity: 715da113-7a7f-5df9-9f8a-67f85b9dee06
+  fw_row_text:
+    -
+      value: '<p>With no restart</p><p>A new limit applies to the next run. Runs that have started are left to finish.</p>'
+      format: fw_basic

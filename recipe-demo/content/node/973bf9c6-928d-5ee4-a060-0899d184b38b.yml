@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 973bf9c6-928d-5ee4-a060-0899d184b38b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    dc0a18d1-a258-5a2d-9fa6-a380f807f005: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Date
+  created:
+    -
+      value: 1795849200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-date-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'June 2'
+  fw_row_kicker:
+    -
+      value: 'June 2'
+  fw_row_list:
+    -
+      entity: dc0a18d1-a258-5a2d-9fa6-a380f807f005
+  fw_row_text:
+    -
+      value: '<p>Published in 2026</p><p>The fix covers every plan from this date.</p>'
+      format: fw_basic

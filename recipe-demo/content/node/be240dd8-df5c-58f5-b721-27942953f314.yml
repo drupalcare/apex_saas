@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: be240dd8-df5c-58f5-b721-27942953f314
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    f1caa7a8-1c1c-58e8-857c-4e69bcccf0b8: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Memory
+  created:
+    -
+      value: 1795975200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-memory
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '24 hours'
+  fw_row_kicker:
+    -
+      value: '24 hours'
+  fw_row_list:
+    -
+      entity: f1caa7a8-1c1c-58e8-857c-4e69bcccf0b8
+  fw_row_text:
+    -
+      value: '<p>How long a key lasts</p><p>A key is remembered for 24 hours. After that, the same key starts a new run.</p>'
+      format: fw_basic

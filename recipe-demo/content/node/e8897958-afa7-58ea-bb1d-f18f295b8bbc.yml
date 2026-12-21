@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e8897958-afa7-58ea-bb1d-f18f295b8bbc
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What happens when a job keeps failing?'
+  created:
+    -
+      value: 1796101200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-happens-when-a-job-keeps-failing
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>It is tried again as many times as you allow, with a longer wait each time. After that it moves to the dead-letter queue with its original payload, ready for you to replay.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What happens when a job keeps failing?'

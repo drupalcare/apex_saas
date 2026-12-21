@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2c8798e8-20b6-5fd8-b240-0114a1616808
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7d761eba-eb9e-5ce1-b80a-7261183cbc79: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Streaming
+  created:
+    -
+      value: 1795953600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-streaming
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Seconds
+  fw_row_kicker:
+    -
+      value: Seconds
+  fw_row_list:
+    -
+      entity: 7d761eba-eb9e-5ce1-b80a-7261183cbc79
+  fw_row_text:
+    -
+      value: '<p>To your own storage</p><p>Streaming sends each entry to storage you own, a few seconds after it happens.</p>'
+      format: fw_basic

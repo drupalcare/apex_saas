@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ab912466-191f-5c91-a9ba-c76a16c991c6
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    04dfa045-0b69-5d83-a3cb-84a6c1234973: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'To look at'
+  created:
+    -
+      value: 1795885200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-to-look-at
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '1 page'
+  fw_row_kicker:
+    -
+      value: '1 page'
+  fw_row_list:
+    -
+      entity: 04dfa045-0b69-5d83-a3cb-84a6c1234973
+  fw_row_text:
+    -
+      value: '<p>In place of five logs</p><p>The stalled branch of an experiment shows up in run history, next to its error.</p>'
+      format: fw_basic

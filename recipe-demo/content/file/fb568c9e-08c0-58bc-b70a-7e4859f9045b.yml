@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: fb568c9e-08c0-58bc-b70a-7e4859f9045b
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: saas-parcels-hero-art.png
+  uri:
+    -
+      value: 'public://hatchout/saas-parcels-hero-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16960
+  status:
+    -
+      value: true

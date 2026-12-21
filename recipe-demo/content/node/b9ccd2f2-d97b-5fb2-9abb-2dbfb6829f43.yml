@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b9ccd2f2-d97b-5fb2-9abb-2dbfb6829f43
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ce772e4f-bd68-5f8e-ad50-e433830c9ad3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Send receipts'
+  created:
+    -
+      value: 1796086800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-send-receipts
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Email
+  fw_row_list:
+    -
+      entity: ce772e4f-bd68-5f8e-ad50-e433830c9ad3
+  fw_row_text:
+    -
+      value: '<p>One job per order. An idempotency key keeps a customer from getting the same receipt twice.</p>'
+      format: fw_basic

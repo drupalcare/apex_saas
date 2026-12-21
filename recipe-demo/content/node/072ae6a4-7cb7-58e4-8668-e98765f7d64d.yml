@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 072ae6a4-7cb7-58e4-8668-e98765f7d64d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    715da113-7a7f-5df9-9f8a-67f85b9dee06: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'To count'
+  created:
+    -
+      value: 1795914000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-to-count
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '3 ways'
+  fw_row_kicker:
+    -
+      value: '3 ways'
+  fw_row_list:
+    -
+      entity: 715da113-7a7f-5df9-9f8a-67f85b9dee06
+  fw_row_text:
+    -
+      value: '<p>Queue, customer or key</p><p>Set a cap for the whole queue, for each customer or for each API key.</p>'
+      format: fw_basic

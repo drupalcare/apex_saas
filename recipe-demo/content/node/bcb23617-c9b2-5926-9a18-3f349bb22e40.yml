@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bcb23617-c9b2-5926-9a18-3f349bb22e40
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5aabdef9-8013-5e40-9031-e5c9836368f2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Give each person the right view'
+  created:
+    -
+      value: 1796029200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-give-each-person-the-right-view
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Protect
+  fw_row_list:
+    -
+      entity: 5aabdef9-8013-5e40-9031-e5c9836368f2
+  fw_row_tab:
+    -
+      value: Roles
+  fw_row_text:
+    -
+      value: '<dl><dt>support</dt><dd>read runs</dd><dt>developer</dt><dd>replay runs</dd><dt>owner</dt><dd>change settings</dd></dl><p>Role-based access lets people see and change only what their work needs.</p>'
+      format: fw_basic

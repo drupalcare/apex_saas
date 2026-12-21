@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 85c974c5-fc36-5015-bb4c-02c122ddd742
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    30b52aaf-5a3c-5776-9c5e-30fd2ffffb2d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'A clock change'
+  created:
+    -
+      value: 1795924800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-a-clock-change
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Once
+  fw_row_kicker:
+    -
+      value: Once
+  fw_row_list:
+    -
+      entity: 30b52aaf-5a3c-5776-9c5e-30fd2ffffb2d
+  fw_row_text:
+    -
+      value: '<p>Counts as one day</p><p>On the day clocks change, a daily schedule still runs once.</p>'
+      format: fw_basic

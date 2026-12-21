@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1dd98262-0d41-5cba-b861-055217787d06
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    d3fbc884-2c84-5ab0-938a-e0eb2abeea36: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Delivery
+  created:
+    -
+      value: 1795838400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-delivery
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Seconds
+  fw_row_kicker:
+    -
+      value: Seconds
+  fw_row_list:
+    -
+      entity: d3fbc884-2c84-5ab0-938a-e0eb2abeea36
+  fw_row_text:
+    -
+      value: '<p>After each change</p><p>An entry leaves for your storage a few seconds after the change is made.</p>'
+      format: fw_basic

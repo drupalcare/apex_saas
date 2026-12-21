@@ -1,0 +1,793 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: de4718b0-10c7-558b-9bcc-7c24c4f584af
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    fcd96398-8504-59c8-afc2-ecc0aff8562c: taxonomy_term
+    4130c072-4099-569e-9780-3711abafb700: file
+    596ae1cc-7bab-5879-8783-11c5091a2b5f: node
+    c4d806c9-88ea-5bb6-889f-9e4ff9514e23: node
+    3d331621-226a-51c1-a11d-4ec49cd01e9a: node
+    b6f8bff6-817e-5417-9728-c6a5a6375088: node
+    5680fe0a-a695-5488-9da7-c724c49533ce: node
+    d79948de-a4d9-5df7-9ccf-b429a2e2da4e: node
+    36055843-6a50-52ac-a5b4-aa81f02e9601: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Schedule fix for clock changes'
+  created:
+    -
+      value: 1796133600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-schedule-clock-fix
+  path:
+    -
+      alias: /changelog/schedule-clock-fix
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>A schedule could run twice when two time zones changed their clocks on the same night. This is fixed. This is a sample entry.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: fcd96398-8504-59c8-afc2-ecc0aff8562c
+  apex_featured_image:
+    -
+      alt: 'Schedule fix for clock changes'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 4130c072-4099-569e-9780-3711abafb700
+  apex_published_date:
+    -
+      value: '2026-06-02T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 72f76256-f82b-51d3-9ac7-2e847a189178
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>June 2, 2026</p><p>A schedule could run twice when clocks changed in two time zones. This is fixed.</p><p>A schedule could run twice when two time zones changed their clocks on the same night. This is fixed. This is a sample entry.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: Fixed
+          pb_content_link:
+            -
+              title: 'See schedules'
+              options: {  }
+              target_uuid: 596ae1cc-7bab-5879-8783-11c5091a2b5f
+              uri: 'internal:/platform/schedules'
+          pb_content_svg_hero:
+            -
+              value: 'apex_saas:saas-tool-schedules-33c38e'
+          pb_content_title:
+            -
+              value: 'Schedules keep one clock'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a51e88e1-a56b-5ed2-9013-89290e194de9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card for the detail.</p><p>The change at a glance, 4 cards to turn</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'The change at a glance'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 811fa372-317a-524a-9b9b-26dbfe504953
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_cards_the_change_at_a_glance_3
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-hand
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 41c0ebc3-1662-59aa-a364-66f468da78ed
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f2872224-cca0-58d2-9d51-c3bfdd27bcfe
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 817070a3-9c59-5c9e-97af-cd6555e60fe2
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>curl -G https://api.example.com/v1/schedules/nightly_ledger/runs \<br> -H "Authorization: Bearer $API_KEY" \<br> -d from=2026-03-01 \<br> -d to=2026-06-02</code></p><dl><dt>nightly_ledger</dt><dd>The name of your schedule.</dd><dt>from, to</dt><dd>The days to look at.</dd><dt>The answer</dt><dd>One line for each run, with its start time.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-schedule-clock-fix-the-request-in-three-languages-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: curl
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d1738ecc-090c-50e4-a6d5-b4c8d3aeb57a
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3009635d-1371-5e8f-95aa-2194aca7b9f3
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>const runs = await client.schedules.runs("nightly_ledger", {<br> from: "2026-03-01",<br> to: "2026-06-02",<br>});<br><br>const days = runs.map((run) =&gt; run.localDate);<br>const twice = days.filter((day, i) =&gt; days.indexOf(day) !== i);</code></p><dl><dt>localDate</dt><dd>The date in the time zone of the schedule.</dd><dt>twice</dt><dd>Any date that shows up more than once.</dd><dt>Empty list</dt><dd>Your schedule was not affected.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-schedule-clock-fix-the-request-in-three-languages-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: JavaScript
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 70fee2e5-bcf9-5bc9-9ad4-3e8bef302138
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d8e481b9-e29b-5f83-b924-17fb32d0fd82
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>from collections import Counter<br><br>runs = client.schedules.runs(<br> "nightly_ledger",<br> from_="2026-03-01",<br> to="2026-06-02",<br>)<br><br>days = Counter(run.local_date for run in runs)<br>twice = [day for day, count in days.items() if count &gt; 1]</code></p><dl><dt>local_date</dt><dd>The date in the time zone of the schedule.</dd><dt>Counter</dt><dd>Counts the runs on each date.</dd><dt>twice</dt><dd>An empty list means you were not affected.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-schedule-clock-fix-the-request-in-three-languages-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: Python
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Find a night that ran twice'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text hx-sc-tabs-text-top'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bb0a1246-410c-587f-935d-4134c2de4d09
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1e91ba26-77c0-577f-a85b-7c14a3c87c86
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>September 2, 2026. Version 3 of the sample Node SDK stops working on March 1, 2027. Upgrade to version 4.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: c4d806c9-88ea-5bb6-889f-9e4ff9514e23
+                      uri: 'internal:/changelog/sdk-v3-end'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-change-sdk-285bb8'
+                  pb_content_title:
+                    -
+                      value: 'SDK version 3 ends March 1, 2027'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-schedule-clock-fix-other-recent-changes-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6acd6bd7-c338-5dec-b852-28a79f9f7c57
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>August 12, 2026. Send each audit log entry to storage you own, a few seconds after it happens.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 3d331621-226a-51c1-a11d-4ec49cd01e9a
+                      uri: 'internal:/changelog/audit-log-streaming'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-audit-3cf42a'
+                  pb_content_title:
+                    -
+                      value: 'Audit log streaming'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-schedule-clock-fix-other-recent-changes-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4c845c4d-eae7-5a26-afad-6a25853bb421
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>July 22, 2026. One request now carries 1,000 runs, up from 250. It still counts as one request.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: b6f8bff6-817e-5417-9728-c6a5a6375088
+                      uri: 'internal:/changelog/bulk-runs'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-bulk-hero-585885'
+                  pb_content_title:
+                    -
+                      value: 'Bulk limit raised to 1,000 runs'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-schedule-clock-fix-other-recent-changes-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a54eeaf6-03e9-559e-919b-5dc0283ff237
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>July 9, 2026. The max_retries field is gone from the sample API. Use attempts instead.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 5680fe0a-a695-5488-9da7-c724c49533ce
+                      uri: 'internal:/changelog/max-retries-removed'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-job-retried-4b05a2'
+                  pb_content_title:
+                    -
+                      value: 'Max retries field removed'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-schedule-clock-fix-other-recent-changes-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 004ea914-68c6-5821-99c5-67a7d39820c5
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>May 12, 2026. Search run history by status, task or queue.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-history-6d0e7f'
+                  pb_content_title:
+                    -
+                      value: 'Run history search'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-schedule-clock-fix-other-recent-changes-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 40e8eeda-a74c-5e10-918c-a61d3131b1ac
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>April 20, 2026. Send the same key twice within 24 hours and the job still runs once.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-keys-664c21'
+                  pb_content_title:
+                    -
+                      value: 'Idempotency keys'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-schedule-clock-fix-other-recent-changes-i6
+          pb_content_title:
+            -
+              value: 'Recent changes'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--carousel-switchboard hx-sc-band-carousel-switchboard'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 0
+          pb_display_small_screen:
+            -
+              value: 3
+          pb_display_vertical_carousel:
+            -
+              value: hybrid
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 302431d3-eabf-51d3-984d-559e4dabde8d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The Free plan includes 100,000 runs a month.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_link_secondary:
+            -
+              title: 'See what else is in the box'
+              options: {  }
+              target_uuid: 36055843-6a50-52ac-a5b4-aa81f02e9601
+              uri: 'internal:/platform'
+          pb_content_title:
+            -
+              value: 'Set a schedule you can trust'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'A schedule could run twice when clocks changed in two time zones. This is fixed.'
+  field_meta_tags:
+    -
+      value: '{"description":"A schedule could run twice when clocks changed in two time zones. This is fixed, and there is nothing for you to switch on."}'

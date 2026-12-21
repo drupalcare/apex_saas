@@ -1,0 +1,793 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3d331621-226a-51c1-a11d-4ec49cd01e9a
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    afc1739c-2ea8-5eca-bb4d-de8c0f556b8e: taxonomy_term
+    27396d0d-dda3-5bda-9d70-19608d91bae1: file
+    e394b362-0595-5ece-9633-68f50398c7c8: node
+    c4d806c9-88ea-5bb6-889f-9e4ff9514e23: node
+    b6f8bff6-817e-5417-9728-c6a5a6375088: node
+    5680fe0a-a695-5488-9da7-c724c49533ce: node
+    de4718b0-10c7-558b-9bcc-7c24c4f584af: node
+    d79948de-a4d9-5df7-9ccf-b429a2e2da4e: node
+    274edc68-4d9d-5fdc-bf2b-3e84b53e1f94: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Audit log streaming'
+  created:
+    -
+      value: 1796144400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-audit-streaming
+  path:
+    -
+      alias: /changelog/audit-log-streaming
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>Each entry can now go to storage you own, a few seconds after it happens. This is a sample entry.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: afc1739c-2ea8-5eca-bb4d-de8c0f556b8e
+  apex_featured_image:
+    -
+      alt: 'Audit log streaming'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 27396d0d-dda3-5bda-9d70-19608d91bae1
+  apex_published_date:
+    -
+      value: '2026-08-12T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 491a066b-5214-5917-8c19-69b6ff5371f8
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>August 12, 2026</p><p>Send each audit log entry to storage you own, a few seconds after it happens.</p><p>Each entry can now go to storage you own, a few seconds after it happens. This is a sample entry.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: New
+          pb_content_link:
+            -
+              title: 'See audit logs'
+              options: {  }
+              target_uuid: e394b362-0595-5ece-9633-68f50398c7c8
+              uri: 'internal:/platform/audit-logs'
+          pb_content_svg_hero:
+            -
+              value: 'apex_saas:saas-tool-audit-3cf42a'
+          pb_content_title:
+            -
+              value: 'Your audit log, in your storage'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 53aed026-b326-58e8-91f6-91b6c9557e1f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card for the detail.</p><p>The change at a glance, 4 cards to turn</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'The change at a glance'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 813f4363-110b-5cfa-b53a-7692ac5c8bbc
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_cards_the_change_at_a_glance_4
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-hand
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2ca25291-c062-5222-862f-86a34fc5474c
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a9848fc0-fbd6-5065-b923-d5ed1571f542
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 03f9a9d9-8fd5-5bc8-9da4-5be03eb5a4d8
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>curl -X POST https://api.example.com/v1/audit-log/streams \<br> -H "Authorization: Bearer $API_KEY" \<br> -d ''{<br> "name": "records",<br> "destination": "https://storage.example.com/audit",<br> "format": "jsonl"<br> }''</code></p><dl><dt>name</dt><dd>What you will call the stream.</dd><dt>destination</dt><dd>The storage you own.</dd><dt>format</dt><dd>One entry on each line.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-audit-streaming-the-request-in-three-languages-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: curl
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c50cab53-cf79-591e-80e3-146b1d4ed123
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 67fad4e2-fe8f-5eef-b557-45c1fa3bd042
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>await client.auditLog.streams.create({<br> name: "records",<br> destination: "https://storage.example.com/audit",<br> format: "jsonl",<br>});</code></p><dl><dt>streams</dt><dd>You can make more than one.</dd><dt>destination</dt><dd>It must accept a web request.</dd><dt>format</dt><dd>One entry on each line.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-audit-streaming-the-request-in-three-languages-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: JavaScript
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a9effa14-f2cf-5745-9d76-2ac2cef6d2cc
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7fde0d54-48b2-5a75-a44c-0398d1312428
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><code>client.audit_log.streams.create(<br> name="records",<br> destination="https://storage.example.com/audit",<br> format="jsonl",<br>)</code></p><dl><dt>audit_log</dt><dd>The key needs the owner role.</dd><dt>destination</dt><dd>It must accept a web request.</dd><dt>format</dt><dd>One entry on each line.</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-audit-streaming-the-request-in-three-languages-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: Python
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Set up a stream'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text hx-sc-tabs-text-top'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 87ec531c-38d2-5f94-b5ee-18d32d699c13
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2292386c-eb44-5a35-b08c-48e9c289c1b2
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>September 2, 2026. Version 3 of the sample Node SDK stops working on March 1, 2027. Upgrade to version 4.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: c4d806c9-88ea-5bb6-889f-9e4ff9514e23
+                      uri: 'internal:/changelog/sdk-v3-end'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-change-sdk-285bb8'
+                  pb_content_title:
+                    -
+                      value: 'SDK version 3 ends March 1, 2027'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-audit-streaming-other-recent-changes-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cf768a33-cdf1-59a0-abe3-4f3a15573afd
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>July 22, 2026. One request now carries 1,000 runs, up from 250. It still counts as one request.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: b6f8bff6-817e-5417-9728-c6a5a6375088
+                      uri: 'internal:/changelog/bulk-runs'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-bulk-hero-585885'
+                  pb_content_title:
+                    -
+                      value: 'Bulk limit raised to 1,000 runs'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-audit-streaming-other-recent-changes-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2831fcde-d405-58f0-8bee-da02b16ec401
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>July 9, 2026. The max_retries field is gone from the sample API. Use attempts instead.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 5680fe0a-a695-5488-9da7-c724c49533ce
+                      uri: 'internal:/changelog/max-retries-removed'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-job-retried-4b05a2'
+                  pb_content_title:
+                    -
+                      value: 'Max retries field removed'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-audit-streaming-other-recent-changes-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f8ac9844-ccc1-5144-9ade-a4ab2fe3af41
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>June 2, 2026. A schedule could run twice when clocks changed in two time zones. This is fixed.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: de4718b0-10c7-558b-9bcc-7c24c4f584af
+                      uri: 'internal:/changelog/schedule-clock-fix'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-schedules-33c38e'
+                  pb_content_title:
+                    -
+                      value: 'Schedule fix for clock changes'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-audit-streaming-other-recent-changes-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 81cf2ebe-7f26-5211-8965-980939834cf4
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>May 12, 2026. Search run history by status, task or queue.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-history-6d0e7f'
+                  pb_content_title:
+                    -
+                      value: 'Run history search'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-audit-streaming-other-recent-changes-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6e6bfbbc-bfb0-5282-b835-357a12e6d1e9
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>April 20, 2026. Send the same key twice within 24 hours and the job still runs once.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_saas:saas-tool-keys-664c21'
+                  pb_content_title:
+                    -
+                      value: 'Idempotency keys'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-audit-streaming-other-recent-changes-i6
+          pb_content_title:
+            -
+              value: 'Recent changes'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--carousel-switchboard hx-sc-band-carousel-switchboard'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 0
+          pb_display_small_screen:
+            -
+              value: 3
+          pb_display_vertical_carousel:
+            -
+              value: hybrid
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a875df85-847f-5693-af18-b698ee841c2a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The Free plan includes 100,000 runs a month.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_link_secondary:
+            -
+              title: 'Read about security'
+              options: {  }
+              target_uuid: 274edc68-4d9d-5fdc-bf2b-3e84b53e1f94
+              uri: 'internal:/security'
+          pb_content_title:
+            -
+              value: 'Keep your own record'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'Send each audit log entry to storage you own, a few seconds after it happens.'
+  field_meta_tags:
+    -
+      value: '{"description":"Audit log entries can now go to storage you own, a few seconds after each change is made. See how to set it up."}'

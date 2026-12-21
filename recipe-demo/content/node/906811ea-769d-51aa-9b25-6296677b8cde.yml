@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 906811ea-769d-51aa-9b25-6296677b8cde
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5aabdef9-8013-5e40-9031-e5c9836368f2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Keep one noisy job in its place'
+  created:
+    -
+      value: 1796036400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-keep-one-noisy-job-in-its-place
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Balance
+  fw_row_list:
+    -
+      entity: 5aabdef9-8013-5e40-9031-e5c9836368f2
+  fw_row_tab:
+    -
+      value: Limits
+  fw_row_text:
+    -
+      value: '<dl><dt>queue</dt><dd>images</dd><dt>at once</dt><dd>10 runs</dd><dt>per customer</dt><dd>2 runs</dd></dl><p>Cap how many runs go at once for a queue, a customer or an API key.</p>'
+      format: fw_basic

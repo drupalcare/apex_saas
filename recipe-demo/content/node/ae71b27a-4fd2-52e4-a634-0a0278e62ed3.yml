@@ -1,0 +1,883 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ae71b27a-4fd2-52e4-a634-0a0278e62ed3
+  bundle: apex_service
+  default_langcode: en
+  depends:
+    3b8688ff-ad84-5fb2-b820-d6c9aac11750: file
+    d79948de-a4d9-5df7-9ccf-b429a2e2da4e: node
+    8dcf33d5-8592-5223-ac7e-1839f552badc: node
+    7a587b31-89b3-584b-965d-97006f91300b: node
+    e394b362-0595-5ece-9633-68f50398c7c8: node
+    d1394e88-980e-5eb0-a475-33df257b585e: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Workflows
+  created:
+    -
+      value: 1797226031
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-service-workflows
+  path:
+    -
+      alias: /platform/workflows
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Seven steps on a folded ribbon: four are finished, two have not run yet, and an amber arrow loops back to the one that failed'
+      title: ''
+      width: 1600
+      height: 778
+      entity: 3b8688ff-ad84-5fb2-b820-d6c9aac11750
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: df923b92-e7d8-5a6b-959c-af5ac5787f9a
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Write the steps in ordinary code. Each finished step is saved, so a failure carries on from where it stopped.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_svg_hero:
+            -
+              value: 'apex_saas:saas-workflows-hero-9bdf26'
+          pb_content_title:
+            -
+              value: 'Jobs that resume, not restart'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-aperture hx-sc-hero-aperture'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5bae3e20-43aa-5ba8-b065-de37e6a4553a
+          bundle: slideshow_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_slideshow_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3e761a8c-f95c-5a97-85b3-1ab959f2cc50
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6313e1ab-b5d5-5972-bce8-0797a3df813d
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-recovery-charge-92f610'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-workflows-steps-recovery-i1-i1
+                  pb_content_slideshow_title:
+                    -
+                      value: '1. Charge. The card is charged once, and the step is saved.'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3d7eff99-b619-535f-a30d-68b28ae9a927
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 95c4ab5c-76c8-59f2-8f0e-d9af2dce3a9c
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-recovery-reserve-a1449c'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-workflows-steps-recovery-i2-i1
+                  pb_content_slideshow_title:
+                    -
+                      value: '2. Reserve. The stock is put aside, and that step is saved too.'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 02372a9c-88a6-5255-a8ff-81ad6ba58dfc
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7455ae98-640c-50fa-9df7-fee7ceea01f0
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-recovery-stop-4b738d'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-workflows-steps-recovery-i3-i1
+                  pb_content_slideshow_title:
+                    -
+                      value: '3. Stop. The receipt email times out, so the run stops there.'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d52d509e-0256-5b0c-b3ff-c94b65b7ff69
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3d677382-f753-5b70-930e-9b5c66142571
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_saas:saas-recovery-resume-77c3ff'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-workflows-steps-recovery-i4-i1
+                  pb_content_slideshow_title:
+                    -
+                      value: '4. Resume. Only the receipt is sent. The card is not charged again.'
+          pb_content_title:
+            -
+              value: 'How a failed order recovers'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_bottom_navigation:
+            -
+              value: dot_play
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-slideshow pb-sl-slideshow--progress hx-sc-gallery-slideshow-progress'
+          pb_display_slide_animated_slides:
+            -
+              value: pb__animate_bottom
+          pb_display_slide_play_label:
+            -
+              value: true
+          pb_display_slide_play_stop:
+            -
+              value: 6000
+          pb_display_slide_prev_next:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c8ec24c0-4165-58bc-a99a-0f85c58b42c0
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9896df37-6c68-5e1b-b209-042eaf4d6420
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 204e42e9-3ea0-51e7-a7bb-8e3025418569
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: |-
+                                <pre><code>import { workflow, step } from "apex-saas-demo-sdk";
+
+                                export const fulfillOrder = workflow("fulfill_order", async (ctx, order) =&gt; {
+                                  const payment = await step(ctx, "charge", { attempts: 3 }, () =&gt; charge(order));
+                                  await step(ctx, "reserve_stock", () =&gt; reserve(order));
+                                  await ctx.sleep("2m");
+                                  await step(ctx, "send_receipt", { attempts: 5 }, () =&gt; email(payment));
+                                  return payment.id;
+                                });</code></pre><dl><dt>step</dt><dd>Saves the result under a name. A saved step does not run again.</dd><dt>attempts</dt><dd>How many tries this step gets before the run stops.</dd><dt>sleep</dt><dd>Waits two minutes without holding a worker.</dd></dl>
+                              format: fw_full
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-workflows-tabs-code-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: JavaScript
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 632e2159-7cb8-57e5-9d09-8cce5ec976b3
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: fa5a0106-ce5c-5c80-a02d-d0c495701509
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: |-
+                                <pre><code>from apex_saas_demo_sdk import workflow, step
+
+                                @workflow("fulfill_order")
+                                async def fulfill_order(ctx, order):
+                                    payment = await step(ctx, "charge", charge, order, attempts=3)
+                                    await step(ctx, "reserve_stock", reserve, order)
+                                    await ctx.sleep("2m")
+                                    await step(ctx, "send_receipt", email, payment, attempts=5)
+                                    return payment.id</code></pre><dl><dt>@workflow</dt><dd>Gives the function a name you can find in run history.</dd><dt>attempts</dt><dd>Set on the step, not on the whole job.</dd><dt>return</dt><dd>Hands the payment id back when every step is done.</dd></dl>
+                              format: fw_full
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-workflows-tabs-code-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: Python
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 341037fe-9db1-5d06-9a8d-03f5864feb5c
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ffa5d131-053e-58ec-9283-23e4d94f554e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: |-
+                                <pre><code>fulfill_order          resumed, then finished
+
+                                charge           done      1 of 3 attempts
+                                reserve_stock    done      1 attempt
+                                sleep            done      2 minutes
+                                send_receipt     failed    5 of 5 attempts   timeout
+                                   resumed from this step
+                                send_receipt     done      1 of 5 attempts</code></pre><dl><dt>done</dt><dd>Finished and saved. The run skips it when it resumes.</dd><dt>failed</dt><dd>Out of attempts. The error stays with the step.</dd><dt>resumed</dt><dd>Someone chose “Resume from step” in run history.</dd></dl>
+                              format: fw_full
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-workflows-tabs-code-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: 'The run it makes'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'A workflow is a function'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text hx-sc-tabs-text-top'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5cffa07e-fe32-5af1-bdcf-d1a403b6ffa3
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Sample limits for one workflow. Turn a card for the detail.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Room for large jobs'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 82cdee23-5a95-5947-b137-504119973599
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_stats_limits
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-hand
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: be5f0414-0af2-5535-936e-b9f081473e3a
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 436f68cd-5e98-55a7-b9c3-2ecec083ded8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Runs that use up their retries wait here with their data, so you can read, fix and replay them.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the dead-letter queue'
+                      options: {  }
+                      target_uuid: 8dcf33d5-8592-5223-ac7e-1839f552badc
+                      uri: 'internal:/platform/dead-letter-queue'
+                  pb_content_title:
+                    -
+                      value: 'Dead-letter queue'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-workflows-cards-related-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 99a59b43-6865-533f-9c68-e47334e2cfb4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Send the same key twice within 24 hours and the job still runs once.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See idempotency keys'
+                      options: {  }
+                      target_uuid: 7a587b31-89b3-584b-965d-97006f91300b
+                      uri: 'internal:/platform/idempotency-keys'
+                  pb_content_title:
+                    -
+                      value: 'Idempotency keys'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-workflows-cards-related-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2b25797f-203b-567d-9d85-d2105e7d7fab
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>See who changed what, and when. Send the log to a tool you already use.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See audit logs'
+                      options: {  }
+                      target_uuid: e394b362-0595-5ece-9633-68f50398c7c8
+                      uri: 'internal:/platform/audit-logs'
+                  pb_content_title:
+                    -
+                      value: 'Audit logs'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-workflows-cards-related-i3
+          pb_content_title:
+            -
+              value: 'Works well with workflows'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--text-cards hx-sc-features-grid-text-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f6b65ae5-6ca9-571d-bd34-2b4229368823
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The Free plan includes 100,000 runs a month.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Start free'
+              options: {  }
+              target_uuid: d79948de-a4d9-5df7-9ccf-b429a2e2da4e
+              uri: 'internal:/start-free'
+          pb_content_link_secondary:
+            -
+              title: 'Read a customer story'
+              options: {  }
+              target_uuid: d1394e88-980e-5eb0-a475-33df257b585e
+              uri: 'internal:/customers/parcels'
+          pb_content_title:
+            -
+              value: 'Build your first workflow'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_service_type:
+    -
+      value: other
+  apex_summary:
+    -
+      value: 'Write the steps in ordinary code. Each finished step is saved, so a failure carries on from where it stopped.'
+  field_meta_tags:
+    -
+      value: '{"description":"Chain background steps in ordinary code. Each finished step is saved, so a failed job resumes where it stopped."}'

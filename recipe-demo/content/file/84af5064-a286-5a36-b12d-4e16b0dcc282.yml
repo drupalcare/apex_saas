@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 84af5064-a286-5a36-b12d-4e16b0dcc282
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: saas-tool-deadletter-art.png
+  uri:
+    -
+      value: 'public://hatchout/saas-tool-deadletter-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 27866
+  status:
+    -
+      value: true

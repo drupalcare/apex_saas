@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e2e4ee75-207f-514c-ac7f-501a9b54e86f
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How do I stop a job from running twice?'
+  created:
+    -
+      value: 1796097600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-do-i-stop-a-job-from-running-twice
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Send an idempotency key with the request. If the same key arrives again within 24 hours, no second run starts.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'How do I stop a job from running twice?'

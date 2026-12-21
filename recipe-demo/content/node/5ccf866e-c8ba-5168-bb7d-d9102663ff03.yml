@@ -1,0 +1,59 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5ccf866e-c8ba-5168-bb7d-d9102663ff03
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    d1394e88-980e-5eb0-a475-33df257b585e: node
+    d2fc44fe-544d-509d-a6b6-c658cb9cb0ad: file
+    3ceb6d5a-e02d-5a80-901a-6e90f6f7e69d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'A parcel carrier: nine retry loops became one policy'
+  created:
+    -
+      value: 1796115600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-a-parcel-carrier-nine-retry-loops-became-one-policy
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'A parcel carrier: nine retry loops became one policy'
+      options: {  }
+      target_uuid: d1394e88-980e-5eb0-a475-33df257b585e
+      uri: 'internal:/customers/parcels'
+  fw_row_image:
+    -
+      alt: 'A delivery van with a parcel on its side drives past hills'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: d2fc44fe-544d-509d-a6b6-c658cb9cb0ad
+  fw_row_list:
+    -
+      entity: 3ceb6d5a-e02d-5a80-901a-6e90f6f7e69d
+  fw_row_text:
+    -
+      value: '<p>Every service had its own way of trying again. The team moved them one at a time and kept the old path ready.</p>'
+      format: fw_basic

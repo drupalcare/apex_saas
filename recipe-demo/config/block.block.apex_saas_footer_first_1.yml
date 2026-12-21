@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:9aac2af0-8383-56ee-af89-728afc48efc5'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_saas
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-footer-block-block-footer-first-one
+id: apex_saas_footer_first_1
+theme: apex_saas
+region: footer_first
+weight: 0
+provider: null
+plugin: 'block_content:9aac2af0-8383-56ee-af89-728afc48efc5'
+settings:
+  id: 'block_content:9aac2af0-8383-56ee-af89-728afc48efc5'
+  label: 'Theme demo by Flash Web Center'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

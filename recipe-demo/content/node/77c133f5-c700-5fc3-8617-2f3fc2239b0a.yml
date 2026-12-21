@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 77c133f5-c700-5fc3-8617-2f3fc2239b0a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2fea6018-c733-5d04-8a29-1d67d2ad74cc: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Open ports'
+  created:
+    -
+      value: 1795935600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-open-ports
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '0'
+  fw_row_kicker:
+    -
+      value: '0'
+  fw_row_list:
+    -
+      entity: 2fea6018-c733-5d04-8a29-1d67d2ad74cc
+  fw_row_text:
+    -
+      value: '<p>On your network</p><p>Workers reach out to ask for work, so nothing on your side has to be opened.</p>'
+      format: fw_basic

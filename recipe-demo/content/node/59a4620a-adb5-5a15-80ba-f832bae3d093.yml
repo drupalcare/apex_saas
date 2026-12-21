@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 59a4620a-adb5-5a15-80ba-f832bae3d093
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    dc0a18d1-a258-5a2d-9fa6-a380f807f005: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What went wrong'
+  created:
+    -
+      value: 1795852800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-went-wrong
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Twice
+  fw_row_kicker:
+    -
+      value: Twice
+  fw_row_list:
+    -
+      entity: dc0a18d1-a258-5a2d-9fa6-a380f807f005
+  fw_row_text:
+    -
+      value: '<p>One run became two</p><p>When two time zones changed clocks on the same night, a daily schedule could start twice.</p>'
+      format: fw_basic

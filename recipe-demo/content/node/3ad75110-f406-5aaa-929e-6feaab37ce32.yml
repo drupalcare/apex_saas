@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3ad75110-f406-5aaa-929e-6feaab37ce32
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2fea6018-c733-5d04-8a29-1d67d2ad74cc: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Queues
+  created:
+    -
+      value: 1795946400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-queues
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '50'
+  fw_row_kicker:
+    -
+      value: '50'
+  fw_row_list:
+    -
+      entity: 2fea6018-c733-5d04-8a29-1d67d2ad74cc
+  fw_row_text:
+    -
+      value: '<p>In one project</p><p>Give each kind of work its own line, up to 50 of them.</p>'
+      format: fw_basic

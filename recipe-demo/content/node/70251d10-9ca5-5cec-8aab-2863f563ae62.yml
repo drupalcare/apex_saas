@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 70251d10-9ca5-5cec-8aab-2863f563ae62
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    36f97e3d-a05b-5979-a068-9320030d6fdd: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Published in 2026'
+  created:
+    -
+      value: 1796126400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-published-in-2026
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'July 22'
+  fw_row_kicker:
+    -
+      value: Date
+  fw_row_list:
+    -
+      entity: 36f97e3d-a05b-5979-a068-9320030d6fdd
+  fw_row_text:
+    -
+      value: '<p>The new limit is live for every plan on that date. There is nothing to switch on.</p>'
+      format: fw_basic

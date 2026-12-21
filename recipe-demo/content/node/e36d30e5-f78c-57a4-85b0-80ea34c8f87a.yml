@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e36d30e5-f78c-57a4-85b0-80ea34c8f87a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    36f97e3d-a05b-5979-a068-9320030d6fdd: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Runs in one request'
+  created:
+    -
+      value: 1796130000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-runs-in-one-request
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '1,000'
+  fw_row_kicker:
+    -
+      value: 'New limit'
+  fw_row_list:
+    -
+      entity: 36f97e3d-a05b-5979-a068-9320030d6fdd
+  fw_row_text:
+    -
+      value: '<p>The old limit was 250. The new one is four times larger.</p>'
+      format: fw_basic

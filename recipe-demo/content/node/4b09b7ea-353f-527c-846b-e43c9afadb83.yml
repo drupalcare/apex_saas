@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4b09b7ea-353f-527c-846b-e43c9afadb83
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7493e396-a3f1-5b63-b958-5d114bdda823: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Does my code move to your servers?'
+  created:
+    -
+      value: 1796068800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-does-my-code-move-to-your-servers-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 7493e396-a3f1-5b63-b958-5d114bdda823
+  fw_row_text:
+    -
+      value: '<p>No. Your workers run where they run today: a container cluster, a serverless function, a small server or a laptop. We keep the queue, the state and the history.</p>'
+      format: fw_basic

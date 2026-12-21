@@ -1,0 +1,51 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 10afd3fa-3098-559a-ac96-f53052e52aca
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    842a7cb5-0c30-5db1-bd13-4a61136e92a5: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: $0
+  created:
+    -
+      value: 1796025600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-0
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_back:
+    -
+      value: '<ul><li>100,000 runs a month</li><li>3-day run history</li><li>Community support</li><li>Queues, retries and the dead-letter queue</li></ul><p><a href="/start-free">Start free</a></p>'
+      format: fw_basic
+  fw_row_kicker:
+    -
+      value: 'Free plan'
+  fw_row_list:
+    -
+      entity: 842a7cb5-0c30-5db1-bd13-4a61136e92a5
+  fw_row_text:
+    -
+      value: '<p>a month</p><p>100,000 runs a month</p><p>A free place to try the platform with real jobs.</p>'
+      format: fw_basic

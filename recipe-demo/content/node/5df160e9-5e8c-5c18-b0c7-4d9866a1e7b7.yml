@@ -1,0 +1,51 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5df160e9-5e8c-5c18-b0c7-4d9866a1e7b7
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    842a7cb5-0c30-5db1-bd13-4a61136e92a5: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: $29
+  created:
+    -
+      value: 1796022000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-29
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_back:
+    -
+      value: '<ul><li>5 million runs a month</li><li>30-day run history</li><li>Email support</li><li>Everything in the Free plan</li></ul><p><a href="/start-free">Start free</a></p>'
+      format: fw_basic
+  fw_row_kicker:
+    -
+      value: 'Team plan'
+  fw_row_list:
+    -
+      entity: 842a7cb5-0c30-5db1-bd13-4a61136e92a5
+  fw_row_text:
+    -
+      value: '<p>per user per month</p><p>5 million runs a month</p><p>For teams that run jobs every day and need a longer history.</p>'
+      format: fw_basic

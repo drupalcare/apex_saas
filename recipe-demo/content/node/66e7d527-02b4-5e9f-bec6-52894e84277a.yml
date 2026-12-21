@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 66e7d527-02b4-5e9f-bec6-52894e84277a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2fea6018-c733-5d04-8a29-1d67d2ad74cc: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Waiting
+  created:
+    -
+      value: 1795942800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-waiting
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '14 days'
+  fw_row_kicker:
+    -
+      value: '14 days'
+  fw_row_list:
+    -
+      entity: 2fea6018-c733-5d04-8a29-1d67d2ad74cc
+  fw_row_text:
+    -
+      value: '<p>Before a job expires</p><p>A job can wait for up to 14 days while you fix a worker.</p>'
+      format: fw_basic

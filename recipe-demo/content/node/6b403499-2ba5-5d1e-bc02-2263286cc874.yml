@@ -1,0 +1,51 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6b403499-2ba5-5d1e-bc02-2263286cc874
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    842a7cb5-0c30-5db1-bd13-4a61136e92a5: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Quoted
+  created:
+    -
+      value: 1796018400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-quoted
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_back:
+    -
+      value: '<ul><li>Custom run limits</li><li>Single-tenant option</li><li>Named account manager</li><li>Everything in the Team plan</li></ul><p><a href="/contact">Contact us</a></p>'
+      format: fw_basic
+  fw_row_kicker:
+    -
+      value: 'Enterprise plan'
+  fw_row_list:
+    -
+      entity: 842a7cb5-0c30-5db1-bd13-4a61136e92a5
+  fw_row_text:
+    -
+      value: '<p>per contract</p><p>Custom run limits</p><p>For large companies with many teams and many jobs.</p>'
+      format: fw_basic

@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:2062642a-83f2-5ae3-84aa-1599cc781da5'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_saas
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-footer-block-block-socialicons-text
+id: apex_saas_socialicons_text
+theme: apex_saas
+region: footer_third
+weight: 1
+provider: null
+plugin: 'block_content:2062642a-83f2-5ae3-84aa-1599cc781da5'
+settings:
+  id: 'block_content:2062642a-83f2-5ae3-84aa-1599cc781da5'
+  label: 'Follow the theme: text'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

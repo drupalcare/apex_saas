@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e855f36c-8a65-53c2-8791-4f4b0901cd6a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    d3fbc884-2c84-5ab0-938a-e0eb2abeea36: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Date
+  created:
+    -
+      value: 1795834800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-date-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'August 12'
+  fw_row_kicker:
+    -
+      value: 'August 12'
+  fw_row_list:
+    -
+      entity: d3fbc884-2c84-5ab0-938a-e0eb2abeea36
+  fw_row_text:
+    -
+      value: '<p>Published in 2026</p><p>You can set up a stream from this date. Entries made before it stay in the dashboard.</p>'
+      format: fw_basic

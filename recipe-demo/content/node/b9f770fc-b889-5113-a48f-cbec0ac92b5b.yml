@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b9f770fc-b889-5113-a48f-cbec0ac92b5b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    3959fa2c-620c-5323-9c3b-67ed38d89892: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Replays
+  created:
+    -
+      value: 1795986000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-replays
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '5,000'
+  fw_row_kicker:
+    -
+      value: '5,000'
+  fw_row_list:
+    -
+      entity: 3959fa2c-620c-5323-9c3b-67ed38d89892
+  fw_row_text:
+    -
+      value: '<p>In one request</p><p>Replay up to 5,000 runs at once. They join the back of the queue, and each one counts as a run.</p>'
+      format: fw_basic

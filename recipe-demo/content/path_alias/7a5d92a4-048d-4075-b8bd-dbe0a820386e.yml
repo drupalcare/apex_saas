@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 7a5d92a4-048d-4075-b8bd-dbe0a820386e
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_signup
+  alias:
+    -
+      value: /form/fw-signup
+  status:
+    -
+      value: true

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 416006a9-de5b-541a-b150-4a7db9d69f96
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: saas-job-retried-art.png
+  uri:
+    -
+      value: 'public://hatchout/saas-job-retried-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 18973
+  status:
+    -
+      value: true

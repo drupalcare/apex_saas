@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 75d3cd24-9e6c-515b-84ff-7992a8121af4
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8595a602-9225-5891-94e4-05ae474e1e1a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What to do'
+  created:
+    -
+      value: 1795856400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-to-do-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Add one'
+  fw_row_kicker:
+    -
+      value: 'Add one'
+  fw_row_list:
+    -
+      entity: 8595a602-9225-5891-94e4-05ae474e1e1a
+  fw_row_text:
+    -
+      value: '<p>To the old number</p><p>If max_retries was 3, set attempts to 4. The job is tried as often as before.</p>'
+      format: fw_basic
