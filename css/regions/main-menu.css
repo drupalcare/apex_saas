@@ -1,14 +1,9 @@
 /**
  * @file
  * APEX SaaS: the main menu, layout and type only.
- *
- * Source: the approved mockup, mockups/view/saas/v001/home.html.
- * Verdicts (CSS-10): SUB; the spacing uses the variables apex_menu reads (CSS-94);
- * no APEX setting gives the label weight.
  */
 
 @layer apex.subtheme {
-  /* Labels 17px at weight 550, icons 20px with 7px before the label, as in the mockup (.mm a: 1.0625rem, 550; .i 1.2em). Each icon carries its own inline 16px width from the menu link, so the box is sized here. */
   .hx-sc-main-menu .apex-menu__link {
     font-size: 1.0625rem;
     font-weight: 550;
@@ -24,13 +19,11 @@
     margin-inline-end: calc(var(--apex-px6) + var(--apex-border-thin));
   }
 
-  /* 48px links with 8px corners for the hover tint, as in the mockup (colors: css/scheme/apex_saas-scheme.css). */
   .hx-sc-main-menu .apex-menu__link {
     min-block-size: var(--apex-px48);
     border-radius: var(--apex-px8);
   }
 
-  /* Links: 12px each side and no block padding (the 48px minimum sets the height), 4px between links, as in the mockup. */
   .hx-sc-main-menu {
     --apex-menu-padding-inline: var(--apex-px12);
     --apex-menu-padding-block: 0;
@@ -40,7 +33,6 @@
     gap: var(--apex-px4);
   }
 
-  /* "Start free" in the account menu: a 52px filled button with 10px corners, padding .5em 1.45em and .5em between icon and label, as in the mockup. */
   .apex-header .hx-sc-menu-call {
     min-block-size: calc(var(--apex-px48) + var(--apex-px4));
     padding-block: 0.5em;
@@ -50,7 +42,7 @@
     font-weight: var(--apex-font-semibold);
   }
 
-  /* Under 621px a slimmer "Start free" (48px, padding .4em .8em), as in the mockup (@media max-width 620px). */
+  /* A slimmer "Start free" on narrow screens. */
   @media (max-width: 38.75rem) {
     .apex-header .hx-sc-menu-call {
       min-block-size: var(--apex-px48);
@@ -58,16 +50,11 @@
       padding-inline: 0.8em;
     }
 
-    /* The menu button is 48px wide (4px beside the 40px icon), as in the mockup (.menu-btn min-width 48px). */
     .hx-sc-main-menu .mobile-menubar-toggler-button {
       padding-inline: var(--apex-px4);
     }
   }
 
-  /* Below the fold (APEX's 1200 menu breakpoint) the menu button stays in the header row, as in the mockup (48px
-   * "Menu"); the open list drops under the header at full width. APEX puts the whole
-   * nav on its own row (apex_menu breakpoints/standard/apex-menu-standard-1200.css:138) and stretches the button
-   * (apex_theme css/base/apex-svg-toggle.css:21). */
   @media (max-width: 74.9988rem) {
     .apex-header__inner {
       position: relative;
@@ -88,8 +75,6 @@
       inline-size: auto;
     }
 
-    /* The open list: links inside the page gutter, 4px apart, 16px under the last one, as in the mockup (.mm.open ul).
-     * APEX shows and hides this list with display, so the spacing is set on the items, not as a flex gap. */
     .hx-sc-main-menu .apex-menu__responsive {
       position: absolute;
       inset-block-start: 100%;

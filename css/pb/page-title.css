@@ -1,23 +1,15 @@
 /**
  * @file
- * APEX SaaS: the page heading (h1) of inner pages built from Paragraphs Bundles sections, drawn as in the mockup.
- *
- * Source: the approved mockup, mockups/view/saas/v001: the security page head (`.page-hero` masthead) and the system pages' `.sys h1.sys__title`
- * (2.1rem to 3.2rem, 1.1 line, the same on all 12 sites).
- * Outside any cascade layer: apex_patterns sets these titles outside any layer (css/pb-sl-base.css at 0,3,0), so a
- * layered rule loses (measured 2026-12-13). Each selector names `.paragraphs-bundles` and the pattern's class (CSS-88
- * exception for css/pb/).
+ * APEX SaaS: the page heading of inner pages built from Paragraphs Bundles sections.
  */
 
-/* Security page head (Masthead hero): mockup trust-center.html `.page-hero .pb-pattern--hero-masthead .pb-content__title`,
-   2.35rem to 4.6rem, weight 700, on a 1 line. Only this page wraps the masthead that way in the mockup. */
 .hx-pg-landing-security .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-masthead .pb-hero__text-inner h1.pb-content__title {
   font-size: clamp(2.35rem, 5vw, 4.6rem);
   font-weight: 700;
   line-height: 1;
 }
 
-/* The system pages (page not found, site map). */
+/* The system pages. */
 :is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {
   font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem);
   line-height: 1.1;

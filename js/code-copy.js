@@ -2,16 +2,11 @@
  * @file
  * APEX SaaS: a "Copy code" button after each code sample in the main content.
  *
- * Copying, the copied state and the announcement are the parent's one routine
- * (apex/js/apex-clipboard.js, library apex/clipboard): this file only finds
- * the samples, places the button and hands it the text. The button goes after
- * the `pre`, never inside it, and nothing around the sample is read or
- * changed, so the Paragraphs Bundles tabs that hold the samples keep working
- * as they do. Without JavaScript the sample is plain selectable text.
+ * Copying is the parent's routine (library apex/clipboard); this file places
+ * the button after each `pre` and hands it the text.
  *
- * A sample whose lines are wider than its box scrolls sideways; such a `pre`
- * gets tabindex="0" so a keyboard can scroll it. Its size is watched, because
- * a sample in a hidden tab has no size until the tab is opened.
+ * A scrolling `pre` gets tabindex="0" so a keyboard can scroll it; its size is
+ * watched because a sample in a hidden tab has no size until opened.
  *
  * @license   SPDX-License-Identifier: GPL-2.0-or-later
  *

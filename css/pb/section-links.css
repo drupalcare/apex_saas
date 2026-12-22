@@ -1,20 +1,11 @@
 /**
  * @file
- * APEX SaaS: the section link at the end of a heading inside a Paragraphs
- * Bundles paragraph.
- *
- * Paragraphs Bundles resets every link inside its paragraphs outside any
- * cascade layer (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99,
- * `all: unset`), which beats the layered rules in css/components/section-links.css.
- * So the size, placement and hover reveal are stated here, outside a layer,
- * naming the PB class (CSS-88 exception, never above 0,2,0). The glyph
- * (.apex-copy__icon) is not reset and stays in the parent
- * (apex/css/components/apex-icon-button.css). No color values: the glyph takes
- * the heading's text color.
+ * APEX SaaS: the section link at the end of a heading in a Paragraphs Bundles paragraph.
  */
 
+/* Outside any cascade layer: Paragraphs Bundles resets its links outside a layer. */
+
 .paragraphs-bundles .apex-saas-section-link {
-  /* The 44px square after the heading text, centered on the line, its extra height kept out of the line box. */
   display: inline-flex;
   align-items: center;
   justify-content: center;

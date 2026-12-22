@@ -1,16 +1,9 @@
 /**
  * @file
- * APEX SaaS: the header region (logo and site name), layout and type only.
- *
- * Source: the approved mockup, mockups/view/saas/v001/home.html.
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, SaaS's own look; APEX has no setting for the logo
- * size or the branding gap. The fonts and the site name size are APEX settings,
- * written by mockup-to-spec.py.
+ * APEX SaaS: the header region, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* Logo 44px high (mockup 45px), 12px before the name, as in the mockup. */
   .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
     inline-size: auto;
     block-size: calc(var(--apex-px32) + var(--apex-px12));
@@ -21,7 +14,6 @@
     gap: var(--apex-px12);
   }
 
-  /* The site name: the heading font (APEX's site-name list holds display faces only), bold and slightly tight, no heading margin in the bar. */
   .hx-sc-site-logo .site-name {
     margin: 0;
     letter-spacing: -0.03em;
@@ -29,13 +21,10 @@
     font-weight: var(--apex-font-bold);
   }
 
-  /* The bar is 84px high, as in the mockup. */
   .apex-header__inner {
     min-block-size: calc(var(--apex-px48) + var(--apex-px32) + var(--apex-px4));
   }
 
-  /* Under 621px a smaller brand (30px logo, 8px gaps; name size: the APEX setting typography__site_name_font_size_sm) keep brand, account button and menu
-   * button on one row (the slimmer "Start free": css/regions/main-menu.css), as in the mockup (@media max-width 620px). 38.75rem = 620px. */
   @media (max-width: 38.75rem) {
     .apex-header__inner {
       --apex-header-gap: var(--apex-px8);

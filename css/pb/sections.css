@@ -1,29 +1,8 @@
 /**
  * @file
- * APEX SaaS: the home page content sections, layout and type only (sections round 1).
- *
- * Source: mockups/view/saas/v001/home.html, its .sec, h1, h2, .links, .tiers, .tier,
- * .closing and .close-in rules and the @media blocks (max-width 991px and 620px).
- * Colors are in css/scheme/apex_saas-scheme.css (CSS-87).
- * Outside any cascade layer because Paragraphs Bundles' own CSS is outside any layer and
- * resets links and buttons inside `.paragraphs-bundles` with `all: unset`
- * (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99). Every selector names
- * the hx-sc section class and PB classes; only the action band is stronger than 0,2,0,
- * because its pattern CSS (paragraphs_bundles_patterns/patterns/simple_bundle/action_band/
- * pb-pattern-simple-action-band.css) uses four classes (CSS-88 exception for css/pb/).
- * The mockup's literal lengths have no token in apex_theme (apex-variables.css has
- * fixed 2 to 48px steps), so its clamp() values are kept; fixed steps use --apex-px*.
- * Verdicts (CSS-10): SUB. Not here (PB settings or content): hero height (pb-hero--h800),
- * column ratios (pb-two-columns--l6-l6), the hero picture beside the text, the FAQ side
- * panel beside the questions.
+ * APEX SaaS: the home page content sections, layout and type only.
  */
 
-/*
- * Round 2: the PB pattern rules read these size tokens for their titles, so the section
- * sets them (CSS-88 option a). Beaten rules:
- * apex_patterns/css/pb-sl-hero.css:42-49 and :58-61 (hero title, --apex-text-2xl and -3xl)
- * apex_patterns/css/pb-sl-two-col.css:34-39 (--apex-text-xl) and :165-168 (--apex-text-2xl).
- */
 .hx-sc-hero-left-panel {
   --apex-text-2xl: clamp(2.35rem, 1.3rem + 3.5vw, 4.1rem);
   --apex-text-3xl: clamp(2.35rem, 1.3rem + 3.5vw, 4.1rem);
@@ -34,13 +13,7 @@
   --apex-text-2xl: clamp(1.85rem, 1.35rem + 1.7vw, 2.9rem);
 }
 
-/*
- * Section titles: the base h2 rule reads --apex-h2-font-size (apex_theme
- * css/typography/apex-typography-base.css:166-167, layer apex.tokens), and inside a .pb-sl section
- * the nested rule `:is(h2, h2.pb-content__title) { font-size: var(--apex-text-2xl) }`
- * (apex_patterns css/pb-sl-base.css:146-149, outside any layer) wins. The lead proved it on
- * 2026-12-12 by disabling pb-sl-base.css (35px -> 46px). The section sets both variables.
- */
+/* Both title variables are set because pb-sl-base.css, outside any layer, overrides the base h2 size. */
 .hx-sc-features-two-columns-facing,
 .hx-sc-band-carousel-switchboard,
 .hx-sc-features-grid-tiers {
@@ -48,26 +21,18 @@
   --apex-text-2xl: clamp(1.85rem, 1.35rem + 1.7vw, 2.9rem);
 }
 
-/*
- * The 3D showcase title is sized by apex_patterns/css/patterns/pb-sl-carousel-3d/pb-sl-carousel-3d--showcase.css:70-78
- * (--apex-text-4xl, 55px at 1440); the mockup's is 49px. Only that title reads this token in the pattern CSS.
- */
+/* The 3D showcase title reads --apex-text-4xl, and only that title does. */
 .hx-sc-gallery-carousel-three-d-showcase {
   --apex-text-4xl: clamp(1.9907rem, 1.2rem + 2.07vw, 3.0518rem);
 }
 
-/*
- * Heading color: paragraphs_bundles css/paragraphs-bundles-custom.css:119-121 (0,2,0, no layer) makes
- * headings inherit the section text color. Named sections only: the hero and the signal tabs set no
- * --r-heading of their own here, so a page-wide rule would paint their heading in the page accent.
- */
 .hx-pg-home .hx-sc-features-two-columns-facing .pb-ui-inner h2,
 .hx-pg-home .hx-sc-band-carousel-switchboard .pb-ui-inner h2,
 .hx-pg-home .hx-sc-prose-simple .pb-ui-inner h2 {
   color: var(--r-heading);
 }
 
-/* Section headings: Sora (the heading font), 46px at 1440, weight 650. */
+/* Section headings. */
 .hx-sc-features-two-columns-layout h2,
 .hx-sc-features-grid-tiers > .pb-ui-inner h2,
 .hx-sc-prose-simple h2,
@@ -81,7 +46,7 @@
   line-height: 1.12;
 }
 
-/* Hero heading: 66px at 1440, bold and tight. */
+/* Hero heading. */
 .hx-sc-hero-left-panel h1 {
   margin: 0;
   letter-spacing: -0.035em;
@@ -91,7 +56,6 @@
   line-height: 1.06;
 }
 
-/* Hero lede and buttons: 23px lede; the two links are 52px buttons side by side. */
 .hx-sc-hero-left-panel .field > p:first-child {
   font-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
   line-height: 1.45;
@@ -116,11 +80,7 @@
   font-weight: 650;
 }
 
-/* The two content bands (dark board, tinted code): the mockup's .sec padding. */
-/*
- * pb-sl-base.css has `.pb-sl + .pb-sl { padding-block-start: 0 }` (0,4,0), so these name
- * `.hx-pg-home.node` and `.pb-sl` (0,5,0) to keep the top padding.
- */
+/* The two content bands. */
 .hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-layout,
 .hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-grid-tiers {
   padding-block: clamp(56px, 6.6vw, 100px);
@@ -130,10 +90,7 @@
   gap: clamp(32px, 5vw, 80px);
 }
 
-/*
- * The board: columns are the mockup's .8fr/1.2fr with its clamp gap (core 1fr/2fr + 16px gap at 0,5,0 in a 62rem query gave 443/886),
- * and the lead paragraph keeps the mockup's 20.8px (pb-sl-two-col's base size beat the 1.3rem rule below).
- */
+/* Same specificity as Paragraphs Bundles' two-column grid, which wins at this width otherwise. */
 @media (min-width: 62rem) {
   .hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-layout.pb-layout.pb__992 .pb-two-columns.pb-two-columns--l4-l8 {
     grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
@@ -141,12 +98,13 @@
   }
 }
 
+/* Specific enough to beat pb-sl-two-col's base paragraph size. */
 .hx-pg-home.node .paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-layout .hx-it-content-home-band-board-i1 .field--name-pb-content-body > p:first-of-type {
   font-size: 1.3rem;
   line-height: 1.5;
 }
 
-/* The code band: the mockup's .two-code is two equal columns with the clamp gap (PB's 16px gap won at 0,5,0). */
+/* Same specificity as Paragraphs Bundles' two-column grid, which wins at this width otherwise. */
 @media (min-width: 62rem) {
   .hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-layout.pb-layout.pb__992 .pb-two-columns.pb-two-columns--l6-l6 {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -154,10 +112,7 @@
   }
 }
 
-/*
- * The 3D fan (cards-teams): the words stand beside it on desktop, as in the mockup's own page CSS
- * (4fr / 9fr grid, title and lede in the middle rows, the ring pulled up 72px). The far card waits behind.
- */
+/* The 3D fan: the words stand beside it on desktop. */
 .hx-pg-home.node .paragraphs-bundles.pb-sl-carousel-3d--showcase.hx-sc-gallery-carousel-three-d-showcase .pb-3d-carousel__slide:is(.pb-is-active + * + * + *, :has(+ * + * + .pb-is-active)) {
   visibility: hidden;
 }
@@ -201,12 +156,10 @@
   }
 }
 
-/* The board flipbox: the mockup sets padding 0 on it; vvjf-board.css gives 14px at the same weight, which added 28px. */
 .hx-pg-home.node .hx-sc-features-two-columns-layout .vvj-pattern.vvjf.vvj-pattern--vvjf-board {
   padding: 0;
 }
 
-/* The board's link list: 64px rows with a rule under each, Sora 600, the arrow at the end. */
 .hx-it-content-home-band-board-i1 .field--name-pb-content-body ul {
   margin: var(--apex-px24) 0 0;
   padding: 0;
@@ -237,12 +190,8 @@
   line-height: 1.5;
 }
 
-/*
- * Plans: the grid's own rules (.paragraphs-bundles.pb-grid .pb-grid__wrapper[class*="col-"] in
- * paragraph-bundle-grid-pb-992.css) and the per-paragraph #pb-grid-<id> .pb-grid__wrapper gap
- * (generated CSS, id specificity) beat a class-only selector, so the wrapper rules name #main-content.
- */
-/* Plans: three columns 1 : 1.12 : 1, 40px padding, 44px under the heading. */
+/* The grid's own rules and the per-paragraph #pb-grid-<id> gap beat a class-only selector, so these name #main-content. */
+/* Plans: three columns, the middle one wider. */
 .hx-pg-home.node .paragraphs-bundles.hx-sc-features-grid-tiers .pb-grid__wrapper[class*="col-"] {
   grid-template-columns: 1fr 1.12fr 1fr;
   align-items: center;
@@ -285,7 +234,6 @@
   padding-block: var(--apex-px12);
 }
 
-/* Closing band: full-width, square, 48 to 76px tall; words left, buttons right, 52px buttons. */
 .hx-sc-prose-simple-action-band.paragraphs-bundles.pb-pattern--simple-action-band > .pb-ui-inner {
   padding-block: clamp(48px, 5vw, 76px);
   padding-inline: 0;
@@ -313,7 +261,6 @@
 }
 
 @media (max-width: 61.9988rem) {
-  /* 991px: the buttons of the closing band stand under the words. */
   .hx-sc-prose-simple-action-band.paragraphs-bundles.pb-pattern--simple-action-band .pb-content__full {
     row-gap: 26px;
   }
@@ -329,7 +276,6 @@
 }
 
 @media (max-width: 38.75rem) {
-  /* 620px: one plan under another, 16px apart; the hero buttons fill the line. */
   .hx-pg-home.node .paragraphs-bundles.hx-sc-features-grid-tiers .pb-grid__wrapper[class*="col-"] {
     grid-template-columns: 1fr;
     gap: var(--apex-px16);
@@ -343,11 +289,6 @@
   }
 }
 
-/*
- * Round 5, hero: picture right of the text (mockup .hero-in, columns 1.02fr 1fr, 720px).
- * The pattern lays the text panel over the picture (apex_patterns pb-sl-hero--left-panel.css), so from 62rem the
- * hero box becomes a two-column grid and the panel leaves the picture. Below 62rem the pattern's own stacking stays.
- */
 @media (min-width: 62rem) {
   .hx-sc-hero-left-panel .hero-bundle-inner {
     display: grid;
@@ -393,10 +334,6 @@
     border-radius: 0;
   }
 
-  /*
-   * Home hero: Paragraphs Bundles pulls a full-width picture out to the window edges (margin-inline calc(50% - 50vw))
-   * and lays the hero text over it (position absolute); both outrank the grid above, so the drawing ran under the heading.
-   */
   .hx-pg-home .paragraphs-bundles.pb-hero.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full {
     margin-inline: 0;
     inline-size: auto;
@@ -414,7 +351,6 @@
     padding-inline: 0;
   }
 
-  /* The mockup's .hero-in keeps the page's 40px side margins and one full-height row: text centered, drawing top to bottom. */
   .hx-pg-home .paragraphs-bundles.pb-hero.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
     grid-template-rows: minmax(0, 1fr);
     align-content: stretch;
@@ -426,13 +362,12 @@
   }
 }
 
-/* Round 5, FAQ: the indigo side panel (mockup .faq-side): padding, 16px corners, the button under the words. */
 .hx-it-content-home-faq-main-i1 {
   padding: clamp(28px, 3vw, 44px);
   border-radius: 16px;
 }
 
-/* Round 13, FAQ: the accordion sits flush in its column (mockup .qs has no padding) and a closed row is 72px (mockup button: 12px padding around a 48px line; the built 44px chevron needs 14px). */
+/* The accordion sits flush in its column. */
 .hx-pg-home.node .hx-sc-features-two-columns-layout .vvj-pattern.vvja.vvj-pattern--vvja-faq {
   padding: 0;
 }
@@ -441,7 +376,6 @@
   padding-block: 14px;
 }
 
-/* Round 13, code band definition list: the mockup's rows are a 9.5rem term column and a 16px gap with 16px above and below each row; the built list is flat dt/dd pairs, so the grid places them. */
 .hx-pg-home.node .hx-sc-features-two-columns-layout dl {
   display: grid;
   grid-template-columns: 9.5rem minmax(0, 1fr);
@@ -454,14 +388,12 @@
   padding-block: 16px;
 }
 
-/* Round 5, signal tabs: its h2 and tab labels read the section's own ink. */
+/* Its h2 and tab labels read the section's own ink. */
 .hx-sc-tabs-signal {
   --pb-sl-band: clamp(56px, 6.6vw, 100px);
 }
 
-/* Footer legal and social text lines (outside any layer, because Paragraphs Bundles styles them outside any layer): each legal and social text line is a 40px row, a 1.2em icon 10px before
- * the words, no paragraph spacing, as in the mockup (.legal a: flex, gap 10px, min-height 40px; .i: 1.2em). The
- * paragraph's own icon size rule (#pb-icon-N, 1rem) sets the font size, so the icon size is fixed at 1.35rem. */
+/* Outside any layer, because Paragraphs Bundles styles these footer lines outside any layer. */
 :where(.hx-sc-footer-block-block-footer-second-one, .hx-sc-footer-block-block-socialicons-text) > .paragraph {
   margin: 0;
 }
@@ -483,7 +415,6 @@
   margin: 0;
 }
 
-/* Footer company paragraph: no paragraph margins; the verify link is its own inline row, as in the mockup (.foot p a: inline-flex). */
 .hx-sc-footer-block-block-footer-first-one .field p {
   margin: 0;
 }
@@ -493,10 +424,6 @@
   align-items: center;
 }
 
-/*
- * Hero: the mockup's .hero has no section padding and its .hero-in is min(720px, 100vh - 122px) tall
- * on wide screens; the PB band padding (.paragraphs-bundles.pb-sl, --pb-sl-band) added 108px.
- */
 .hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel {
   padding-block: 0;
 }
@@ -507,10 +434,6 @@
   }
 }
 
-/*
- * Facing columns (mockup .sec[data-section=compare-sides], .face2, .side, .side ul, .side li):
- * band padding 50 / 64px, 40px under the heading, no gap between the two sides, 2-column tiles 76px tall.
- */
 .hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-facing {
   padding-block: clamp(32px, 3.4vw, 50px) clamp(40px, 4.4vw, 64px);
 }
@@ -525,12 +448,11 @@
   gap: 0;
 }
 
-/* Each side's colored inner box carries the 64px inset (see "Your code stays" below); the item around it has none, so the two panels meet. */
 .hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-facing .pb-layout-col__content > .paragraphs-bundles {
   padding: 0;
 }
 
-/* pb-sl-two-col.css sets the title size at (0,5,0) and --facing sets ul to flex at (0,3,1): these are higher. */
+/* Higher than pb-sl-two-col.css's title size and the --facing list rule. */
 .hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-facing .pb-layout-col__content h3.pb-content__title {
   margin: 0 0 26px;
   font-size: clamp(1.8rem, 1.2rem + 2vw, 2.75rem);
@@ -565,12 +487,6 @@
   }
 }
 
-/*
- * Facing columns and plans: the mockup's content is 1440px wide inside its 40px gutter; PB's
- * .pb-content__full is capped at 1440px including the gutter (1360px of content), so the cap is
- * raised by the gutter. The simple-pattern inner of each side carries 36px padding the mockup
- * does not have; the side's own padding (64px) is the whole inset.
- */
 .hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-facing > .pb-ui-inner > .pb-content__full,
 .hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-grid-tiers > .pb-ui-inner > .pb-content__full {
   max-inline-size: 1520px;
@@ -580,10 +496,6 @@
   padding: 0;
 }
 
-/*
- * Steps (tabs--signal): from 62rem the mockup lays each panel out as a row (text beside the
- * image, 48px gap, image 1.35 parts to the text's 1); PB's panel is a column.
- */
 @media (min-width: 62rem) {
   .hx-pg-home .paragraphs-bundles.hx-sc-tabs-signal .pb-tabs__panels > .pb-tabs__panel {
     flex-direction: row;
@@ -601,13 +513,7 @@
   }
 }
 
-/*
- * Code card (tabs-code, right side): the mockup's tabs sit in a 48px band, 12px tab buttons,
- * a 32px panel, and the code block has no padding or margin at 16px/28px. PB gives 54px,
- * 13.5px, 36px and a padded 18px block.
- */
 .hx-pg-home.node .hx-sc-features-two-columns-layout .pb-col-right .paragraphs-bundles.pb-tabs {
-  /* 48px band plus the mockup column's own 12px above and 20px below (.col.code), which the built column lacks. */
   padding-block: 59px 68px;
 }
 
@@ -626,11 +532,6 @@
   line-height: 28px;
 }
 
-/*
- * Tab blocks (steps, code card): the mockup reads apex_theme's module default type tokens
- * (apex-tokens.css, base 16px at 1440); this site's .apex-page sets a 1.125 larger scale, so
- * the tab buttons (--apex-text-xl) and text ran 25px vs 28px. The tab blocks take the mockup values.
- */
 .hx-pg-home .paragraphs-bundles.hx-sc-tabs-signal,
 .hx-pg-home.node .hx-sc-features-two-columns-layout .pb-col-right .paragraphs-bundles.pb-tabs {
   --apex-text-xs: 0.875rem;
@@ -642,7 +543,7 @@
   --apex-text-4xl: clamp(1.9907rem, 1.6763rem + 1.572vw, 3.0518rem);
 }
 
-/* Round 14, code card: PB's tabs text rule (.pb-sl-tabs--text ... .pb-tabs__panel, 0,7,0) beat the 32px panel and 12px tab padding above, so they are restated one step higher; the copy button leaves the flow (the mockup panel is the 8 code lines only) and sits in the panel's top corner. */
+/* PB's tabs text rule is more specific than the panel and tab padding above, so they are restated one step higher. */
 .hx-pg-home.hx-pg-home.node .hx-sc-features-two-columns-layout .pb-col-right .pb-sl .pb-tabs__panels > .pb-tabs__panel {
   position: relative;
   padding: 32px;
@@ -659,13 +560,7 @@
   margin: 0;
 }
 
-/*
- * Site map (round 5, 2026-12-14): the mockup wraps the contents lists in `.sys-map`
- * (`columns: 3 19rem; column-gap: 3rem`, title 1.25rem with .5rem below, each list 2rem
- * below, never split across columns; mockups/view/saas/v001/sitemap.html). The built page has
- * no wrapper, so the columns sit on the node's content row and the intro spans all of them.
- * Source of the page class: the article's `hx-pg-page-sitemap`. Repeated class beats the PB gutter rules.
- */
+/* Site map. */
 .hx-pg-page-sitemap.hx-pg-page-sitemap .node__content {
   columns: 3 19rem;
   column-gap: 3rem;
@@ -691,13 +586,7 @@
   font-size: 1.25rem;
 }
 
-/*
- * System pages, the shared `.sys` block of the mockups (round 5): grid gap clamp(1.5rem, 1rem + 1.5vw, 2.5rem), page
- * top padding clamp(1.5rem, 1rem + 2vw, 3rem) plus the intro's own 33px, intro margin 0, copy 1.0625rem at 70ch, the
- * title 12px above the copy, links 1.125rem (sitemap.html `.sys`, `.sys :is(p,ul)`, `.pb-link-section a`).
- */
 :is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found):is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .node__content > .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro {
-  /* 33px / 32px at 1440, 27px / 26px at 390: the mockup's own steps, fitted to 1.5625rem + .56vw and 1.5rem + .56vw. */
   padding-block: calc(clamp(1.5rem, 1rem + 2vw, 3rem) + 1.5625rem + 0.56vw) 0;
   margin-block-end: calc(1.5rem + 0.56vw + clamp(1.5rem, 1rem + 1.5vw, 2.5rem));
 }
@@ -721,7 +610,7 @@
   font-size: 1.125rem;
 }
 
-/* Site map lists: the contents pattern sets two columns inside each list; the mockup resets it (`.sys-map .pb-content__full{columns:auto}`) and pads each link row 12px. */
+/* Site map lists: the contents pattern sets two columns inside each list; reset to one. */
 .hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links .pb-content__full {
   columns: auto;
 }
@@ -740,14 +629,7 @@
   padding-block-end: clamp(2.5rem, 2rem + 2vw, 4rem);
 }
 
-/*
- * System pages, round 6 (2026-12-14): contact, login, error page. The mockups' shared `.sys` block
- * (mockups/view/saas/v001/login.html, error-page.html, contact.html) is a bordered two-pane split: a tone pane (heading color
- * ground, background-color text) with the intro, and a pane with the form or the links; each pane pads clamp(1.5rem, 1rem + 2.5vw, 4rem)
- * and the split is at least 24rem tall. The built pages stack the intro and the form/links in one narrow column, and the login
- * is capped at --apex-auth-max-width (700px, apex_style login-centered.css, a `:where` rule that this property overrides).
- * Page classes read from the built bodies: hx-pg-error-page, path-user-login, hx-pg-contact.
- */
+/* System pages: contact, login, error page. */
 .path-user-login.path-user-login {
   --apex-auth-max-width: none;
 }
@@ -809,7 +691,6 @@
   margin-block-end: 0.35rem;
 }
 
-/* Contact: the sticky-aside pair is 1fr 2fr with a 48px gap, in a band of clamp(56px, 6.6vw, 100px) (contact.html `.sec`). */
 @media (min-width: 992px) {
   .hx-pg-contact.hx-pg-contact .pb-sl-two-col--sticky-aside .pb-two-columns {
     grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
@@ -826,7 +707,6 @@
   font-size: 1.75rem;
 }
 
-/* Error page links: the mockup's quick-links in the form pane are one column, each link first and its sentence below it (error-page.html `.pb-sl-links--quick`). */
 .hx-pg-error-page.hx-pg-error-page .node__content > .paragraphs-bundles.pb-sl-links .pb-content__full {
   grid-template-columns: minmax(0, 1fr);
   padding: 0;
@@ -847,7 +727,6 @@
   font-size: 1.0625rem;
 }
 
-/* The mockup's `.sys` section: the split sits in the 1440px wrap (gutter clamp(16px, 3vw, 40px)) with padding clamp(1.5rem, 1rem + 2vw, 3rem) above and clamp(2.5rem, 2rem + 2vw, 4rem) below; inputs and the button are 48px tall. */
 .hx-pg-error-page.hx-pg-error-page .node__content {
   margin-block: clamp(1.5rem, 1rem + 2vw, 3rem) clamp(2.5rem, 2rem + 2vw, 4rem);
   margin-inline: clamp(16px, 3vw, 40px);
@@ -857,13 +736,13 @@
   min-height: 48px;
 }
 
-/* Search results (round 9): the mockup's `.sys-rows` list. Each result is one row, padding-block 1.25rem, a 1px --r-border line under it, title (and the address) on the left third, snippet on the right (2fr / 3fr from 48rem), about 94px tall. Built rows were the full card image (681px) or a 33px title above a stack of field output. Scoped to the search page body class (path /search is the apex_search view). */
+/* Search results. */
 .page-view-apex-search .view-apex-search {
   display: flex;
   flex-direction: column;
 }
 
-/* The mockup puts the search form first and the "N results" line under it; the view prints the line first. */
+/* The search form comes first and the results line under it; the view prints the line first. */
 .page-view-apex-search .view-apex-search .view-filters {
   order: -1;
 }
@@ -876,7 +755,7 @@
 .page-view-apex-search .view-apex-search .view-content .apex-search-result {
   margin: 0;
   border-block-end: 1px solid var(--r-border);
-  font-size: 1.0625rem; /* the mockup's .sys type size */
+  font-size: 1.0625rem;
   padding-block: 1.25rem;
   padding-inline: 0;
 }
@@ -914,7 +793,6 @@
   line-height: 1.3;
 }
 
-/* Landing-page result: the featured image becomes the same 4rem thumbnail as a card result. */
 .page-view-apex-search .view-apex-search .apex-search-result .node--type-apex-landing-page .apex-field--media {
   min-block-size: 0;
 }
@@ -926,7 +804,6 @@
   object-fit: cover;
 }
 
-/* Card result (apex_* content): a small square thumbnail, then the same title / summary pair. */
 .page-view-apex-search .view-apex-search .apex-search-result .apex-ct {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -934,7 +811,6 @@
   gap: 0.25rem 1.5rem;
 }
 
-/* Only a result that has a thumbnail gets the 4rem column; an FAQ card has none and its body would be squeezed into it. */
 .page-view-apex-search .view-apex-search .apex-search-result .apex-ct:has(> .apex-ct__media) {
   grid-template-columns: 4rem minmax(0, 1fr);
 }
@@ -984,12 +860,10 @@
   }
 }
 
-/* "Try these instead": the mockup's `.sys` links are a single column, each link a 50px row. */
 .page-view-apex-search .pb-sl-links--quick .pb-content__full {
   grid-template-columns: minmax(0, 1fr);
 }
 
-/* The mockup's search form is 78px: label, 6px gap, 48px field, with the button level with the field; the built form carried 17px above the button and 16px below. */
 .page-view-apex-search .view-apex-search .view-filters .form-actions {
   padding-block-start: 0;
 }
@@ -1001,10 +875,9 @@
 }
 
 .page-view-apex-search .view-apex-search .view-header .apex-search-summary {
-  margin: clamp(1.5rem, 1rem + 1.5vw, 2.5rem) 0 0; /* the mockup's .sys grid gap above the results line */
+  margin: clamp(1.5rem, 1rem + 1.5vw, 2.5rem) 0 0;
 }
 
-/* "Latest" card lists on every page (customers index): the mockup prints ONE `.views-row` holding three `.views-col` cards in a 3-column grid (36px row gap, 24px column gap, 4:3 image, one column below 48rem). The built view prints one `.views-row` per item, so the grid sits on `.view-content` and each row becomes a block card, overriding the pattern's ledger rule (a 9rem date column). Scoped to the section class so every page using it gets it. */
 .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
   grid-template-columns: minmax(0, 1fr);
   gap: 2.25rem 1.5rem;
@@ -1029,7 +902,6 @@
   object-fit: cover;
 }
 
-/* The mockup's "N results" line is body size, and its page-head band has no bottom padding (the section grid gap does the spacing). */
 .page-view-apex-search .view-apex-search .view-header .apex-search-summary {
   font-size: 1.0625rem;
   line-height: inherit;
@@ -1039,19 +911,14 @@
   padding-block-end: 0;
 }
 
-/* The mockup's page-head copy is body size (1.0625rem, from the .sys block); the intro pattern sets its first paragraph to the large lede size (22.5px). */
 .page-view-apex-search .hx-sc-intro-block-above-search .paragraphs-bundles.pb-sl-text--intro .field--name-pb-content-body > p:first-child {
   font-size: 1.0625rem;
 }
 
-/* The mockup's .sys grid puts one gap between the page head and the search form; the head is its own block here, so the gap is its bottom margin (measured 16px short at 1440). */
 .page-view-apex-search .hx-sc-intro-block-above-search {
   margin-block-end: 1rem;
 }
 
-/* Phone text size (round 17): below the desktop breakpoint the mockups set body text to 18px, while APEX's fluid
-   --apex-text-base gives about 14px at 390 and the patterns read either that token or 1em. Setting both on main fixes
-   each kind; the header and footer keep their own sizes. Page rules above still win. Measured 2026-12-15 on all pages. */
 @media (max-width: 61.99rem) {
   main {
     --apex-text-base: 1.125rem;
@@ -1060,9 +927,7 @@
   }
 }
 
-/* Customers page, six team cards (round 17): the mockup's page CSS gives each flip scene a 4/5 box and lets the drawing fill all of it above a solid caption.
-   The built scene gets height: 320px from the per-paragraph rule "#pb-3d-flip-box-N .pb-3d-flip-box__scene" (field pb_display_3d_height), which no
-   selector without an id can beat, so the 4/5 box is set as a minimum height read from the card's own width. Package cause: see the report. */
+/* Customers team cards: the 4/5 scene uses min-height, because the per-paragraph id rule fixes the height at 320px. */
 @media (min-width: 62rem) {
   .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box > .pb-ui-inner > .pb-content__full {
     container-type: inline-size;
@@ -1095,7 +960,6 @@
     padding-block: 0.75rem;
   }
 
-  /* The mockup's .sec band pads 95px above and below (the built .pb-sl pads 54px, and nothing above the second band), the heading sits 34.56px above the cards and the cards have a 16px gap. */
   .hx-pg-listing-customers .pb-sl.pb-sl.pb-sl.hx-sc-features-grid-flip-boxes,
   .hx-pg-listing-customers .pb-sl.pb-sl.pb-sl.hx-sc-rows-views-latest {
     padding-block: 5.94rem;
@@ -1112,7 +976,6 @@
   }
 }
 
-/* Customers page, six team cards on the phone: same 4/5 card box and drawing fill as the wide layout (the pb_display_3d_height rule gives 320px). */
 @media (max-width: 61.99rem) {
   .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box > .pb-ui-inner > .pb-content__full {
     container-type: inline-size;
@@ -1136,7 +999,6 @@
   }
 }
 
-/* Platform page, round 18: the mockup's head band (.g-indigo .page-hero) is an indigo ground with the picture 3:1 inside the 40px page margin, then the heading and, beside each other, the text and the button. Source: mockups/view/saas/v001/landing-platform.html lines 42, 147 to 149. */
 .hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead {
   --r-background: #3449de;
   --r-text: #fff;
@@ -1193,7 +1055,6 @@
   }
 }
 
-/* Platform page, round 18 (2): the head text starts at the picture's edge, the text and the button are drawn as in the mockup, the run steps use the full 40px page width, and the tools band is the mockup's ink ground (.g-ink, line 44). */
 .hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead .pb-hero__text-wrapper.pb-content__full.pb-content__full {
   padding-inline: 0;
 }
@@ -1242,8 +1103,6 @@
   color: #fff;
 }
 
-/* Shared look (round 19): VVJ patterns use this theme's fonts, as the mockups do; their own stacks are a system serif
-   for titles and the system font for text. */
 .apex-page .vvj-pattern.vvj-pattern.vvj-pattern {
   --vvj-font-display: var(--apex-font-heading), var(--apex-font-heading-fallback, sans-serif);
   --vvj-font-ui: var(--apex-font-global);
@@ -1256,13 +1115,10 @@
   display: none;
 }
 
-/* Accordion spacing (round 19): the mockups' own values; the pattern pads its frame and its rows for a card. */
 .apex-page .vvj-pattern.vvja.vvj-pattern--vvja-faq {
   padding: 0;
 }
 
-/* Section spacing and heads of the inner pages (round 19), generated from the mockups by lead_tones.py.
-   Each section starts and ends at the distance its mockup section has. */
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3),
 .apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
 .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
@@ -1610,9 +1466,6 @@
   }
 }
 
-/* End of the generated section spacing. */
-
-/* Type of the sections (round 22), taken from the mockups by lead_type.py. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail h3.pb-content__title > .field--name-pb-content-title {
   font-family: var(--apex-font-heading);
   font-size: clamp(1.35rem, 1.1957rem + 0.633vw, 1.7653rem);
@@ -1849,11 +1702,7 @@
   line-height: 1.75;
 }
 
-/* End of the type of the sections. */
-
-/* Round 22, home page by its mockup (home.html). */
-
-/* Buttons: 10px corners, 52px high. */
+/* Buttons. */
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .field--name-pb-content-link a,
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .field--name-pb-content-link a {
   display: inline-flex;
@@ -2068,7 +1917,6 @@
   }
 }
 
-/* Round 26, inner pages by their mockups */
 @media (min-width: 62rem) {
   .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner.pb-hero__text-inner {
     margin-inline: 0 auto;
@@ -2103,7 +1951,6 @@
   }
 }
 
-/* Parcels story head: picture 3:1 edge to edge, then the words inside the 40px margin. */
 .apex-page .apex-main :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
   padding-block: 0 3rem;
   padding-inline: 0;
@@ -2155,8 +2002,6 @@
   }
 }
 
-/* Inner pages, round 29: by their mockups. */
-/* Openings with a wide drawing: the drawing over the words, inside the margins. */
 .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
   padding-block: 0 24px;
   padding-inline: 0;
@@ -2291,7 +2136,7 @@
   font-size: 1.125rem;
 }
 
-/* Below the two-column width the code runs the full card, so its first line starts under the copy button's row, never beneath the button (owner: buttons never on text). */
+/* Below the two-column width the code starts under the copy button's row, never beneath it (buttons never on text). */
 @media (max-width: 61.99rem) {
   .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top .field--name-pb-content-body:has(> .apex-copy) > pre {
     padding-block-start: calc(var(--apex-interactive-min-size) + 16px);
@@ -2317,7 +2162,6 @@
     margin-block-end: 0;
   }
 
-  /* Tab names share the height of the picture. */
   .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tablist > .pb-tabs__tab {
     flex: 1 1 auto;
   }
@@ -2378,7 +2222,6 @@
   }
 }
 
-/* Hand of cards: the figure stands where a picture would be, and the cards fan evenly. */
 .apex-page .apex-main .hx-sc-rows-vvjf-hand .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .flipbox-front .vvj-media.vvj-media {
   display: flex;
   align-items: flex-end;
@@ -2552,7 +2395,6 @@ body.hx-pg-landing-platform .apex-page .apex-main .pb-sl-grid--flip.pb-grid .pb-
   translate: -50% 0;
 }
 
-/* Guide: the side list and the text sit inside the margins on one tinted ground. */
 @media (min-width: 62rem) {
   body.hx-pg-guide-quickstart .apex-page .apex-main .pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked {
     padding: 24px 40px 96px;
@@ -2918,7 +2760,6 @@ body.hx-pg-contact-signup .apex-page .apex-main .pb-sl.paragraphs-bundles.hx-sc-
   }
 }
 
-/* Comparison tables become cards on a narrow screen, each answer under its label. */
 @media (max-width: 47.99rem) {
   .apex-page .apex-main :is(.hx-pg-landing-platform, .hx-pg-landing-security) .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table thead {
     position: absolute;
@@ -2960,10 +2801,7 @@ body.hx-pg-contact-signup .apex-page .apex-main .pb-sl.paragraphs-bundles.hx-sc-
   }
 }
 
-/*
- * Tablets: the pattern lays the words over the drawing; the mockup stacks them, words first, drawing 600px tall.
- * The picture box keeps min-height 100% and the text box shrinks to nothing, so both are reset here.
- */
+/* Tablets: the pattern lays the words over the drawing; here they stack, words first. */
 @media (min-width: 48rem) and (max-width: 61.99rem) {
   body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
     display: flex;
@@ -2996,7 +2834,6 @@ body.hx-pg-contact-signup .apex-page .apex-main .pb-sl.paragraphs-bundles.hx-sc-
   }
 }
 
-/* Phones: the mockup puts the hero words first and the drawing under the buttons. */
 @media (max-width: 47.9375rem) {
   body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
     display: flex;
@@ -3008,7 +2845,6 @@ body.hx-pg-contact-signup .apex-page .apex-main .pb-sl.paragraphs-bundles.hx-sc-
   }
 }
 
-/* Log in, round 32: the words in a full panel at the left, the form at the right, the other account page under it. */
 .path-user-login.path-user-login {
   --apex-auth-max-width: none;
 }
@@ -3151,7 +2987,6 @@ body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .
   }
 }
 
-/* Search results: plain rows, every title at the left, every summary at the right, a card's picture at the end. */
 body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-search-result__excerpt,
 body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .node__content {
   padding: 0;
@@ -3209,9 +3044,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
   text-underline-offset: 0.2em;
 }
 
-/* End of log in. */
-
-/* Last details, round 37. */
 /* Site map: the title has no frame and starts on the page margin. */
 body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
   padding-block-start: 48px;
@@ -3224,13 +3056,11 @@ body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bu
   border: 0;
 }
 
-/* Round 38, pages by their mockups */
-/* Customers: the flip-box scene had a fixed pixel height from the wide layout; cap it to the card ratio. */
 body .apex-page .apex-main .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__scene.pb-3d-flip-box__scene {
   max-block-size: 125cqw;
 }
 
-/* Guide, phone: section rhythm of 56px like the mockup. */
+/* Guide, phone: section rhythm. */
 @media (max-width: 61.99rem) {
   body.hx-pg-guide-quickstart .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
     padding-block-start: 56px;
@@ -3247,7 +3077,6 @@ body .apex-page .apex-main .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .p
   }
 }
 
-/* Round 50, pages by their mockups */
 @media (min-width: 62rem) {
   body.path-user-login.path-user-login .apex-page .apex-main .apex-main__inner.apex-main__inner {
     padding-block: 0;
@@ -3295,7 +3124,6 @@ body .apex-page .apex-main .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .p
   }
 }
 
-/* Round 70, no empty gaps: the retries guide gets the quickstart guide's docked ground, so no 100px band opens above the side list. */
 @media (min-width: 62rem) {
   body.hx-pg-page-retries-and-backoff .apex-page .apex-main .pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked {
     padding: 24px 40px 96px;

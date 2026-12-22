@@ -2,16 +2,9 @@
  * @file
  * APEX SaaS: a link to its own section on each documentation heading.
  *
- * Every h2 and h3 with an id in the main content's formatted text gets one
- * link to `#id`, placed inside the heading at its end. The link is a real
- * link: it moves to the section and puts it in the address bar like any
- * other. A plain click also copies the section's full address, through the
- * parent's one copy routine (apex/js/apex-clipboard.js, library
- * apex/clipboard), which shows the check glyph and announces the result.
- *
- * Only the heading is read and changed. Headings inside Paragraphs Bundles
- * tab panels get their link the same way, and the tab markup around them is
- * never read or touched. Without JavaScript the headings are as they are.
+ * Each h2 and h3 with an id gets a real link to `#id` at its end; a plain
+ * click also copies the full address through the parent's library
+ * apex/clipboard. Only the heading is changed; without JavaScript nothing is.
  *
  * @license   SPDX-License-Identifier: GPL-2.0-or-later
  *

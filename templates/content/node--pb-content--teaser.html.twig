@@ -1,14 +1,10 @@
 {#
 /**
  * @file
- * APEX Saas: PB Content in the teaser view mode (search results).
+ * APEX SaaS: PB Content in the teaser view mode (search results).
  *
- * PB Content is an open-layout content type: all of its content is the
- * pb_content_type_body paragraphs field, and Paragraphs Bundles ships its
- * teaser display disabled, so a teaser fell back to the whole page. This
- * prints the same markup as apex_theme's node.html.twig, but its content is
- * only the apex_search excerpt: PB Content's display fields (width, opacity,
- * background) and links are layout settings, not text for a result row.
+ * Paragraphs Bundles ships the PB Content teaser display disabled, so this
+ * prints only the apex_search excerpt, not the layout fields or links.
  */
 #}
 {% set classes = [

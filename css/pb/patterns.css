@@ -1,12 +1,7 @@
 /* cspell:ignore vvja vvjb vvjf vvjh vvjl vvjp vvjr vvjs vvjt */
 /**
  * @file
- * APEX Saas: how the approved mockups set the Paragraphs Bundles and VVJ patterns.
- *
- * Ported from the mockup pages' own style rules on 2026-12-15 (round 21): the mockup wrapper classes are left out, the
- * mockup variables are written as values, fonts stay the site's font settings. Each rule was kept only when it brought
- * the built pages nearer to their mockups at 1440 and 390 pixels. Colors are in css/scheme. Loaded before
- * sections.css, which holds the site's own sections and wins where both speak.
+ * APEX SaaS: Paragraphs Bundles and VVJ pattern styling.
  */
 
 @media (min-width: 62rem) {
@@ -218,7 +213,6 @@ body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article
 
 @media (max-width: 61.99rem) {
   body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .apex-main .pb-pattern--hero-keyline.pb-hero.pb-pattern:is(.hx-sc-hero-keyline, .hx-sc-hero-keyline *) .pb-svg svg {
-    /* The art keeps its own proportions on one column; 100% of an image row with no height collapsed it to 0px. */
     position: static;
     height: auto;
   }

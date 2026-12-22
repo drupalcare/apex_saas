@@ -1,25 +1,15 @@
 /**
  * @file
- * APEX SaaS: the footer columns (headings, menus, social links), layout and type only.
- *
- * Source: the approved mockup, mockups/view/saas/v001/home.html.
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, SaaS's own look; APEX has no setting for the footer
- * heading style or a menu shown as a column. The column widths are the APEX setting
- * layout__footer_3col, written by mockup-to-spec.py. Contact lines drawn with icons
- * are Paragraphs Bundles icons whose size is a field, never CSS (the icon list
- * in Paragraphs Bundles replaces them).
+ * APEX SaaS: the footer columns, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* These regions keep the mockup's 1.125rem text on a phone (its body size at every width); APEX's fluid base would make it smaller. */
   :where(.apex-footer) {
     --apex-text-base: 1.125rem;
 
     font-size: 1.125rem;
   }
 
-  /* Footer box: 56px above and 36px below the three columns, 48px between them (mockup .foot-in); the slots add no block padding of their own. */
   .apex-footer__inner {
     padding-block: calc(var(--apex-px48) + var(--apex-px8)) calc(var(--apex-px32) + var(--apex-px4));
     gap: var(--apex-px48);
@@ -29,7 +19,6 @@
     padding-block: 0;
   }
 
-  /* Column headings: the heading font at 1.4 times 16px (22.4px, as the mockup), semibold and slightly tight, 14px above the lines. */
   :where(.hx-sc-footer-block-block-footer-first-one, .hx-sc-footer-block-block-footer-second-one, .hx-sc-social-links) h2 {
     margin: 0 0 var(--apex-px14);
     letter-spacing: -0.025em;
@@ -38,7 +27,6 @@
     font-weight: var(--apex-font-semibold);
   }
 
-  /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: 0;
@@ -50,7 +38,7 @@
     block-size: calc(var(--apex-px20) + var(--apex-px2));
   }
 
-  /* Social links: one per line, 40px lines, as in the mockup. */
+  /* Social links: one per line. */
   .hx-sc-social-links .apex-social__list {
     flex-direction: column;
     align-items: flex-start;
@@ -62,19 +50,16 @@
     padding: 0;
   }
 
-  /* The names at the footer's text size, as in the mockup (APEX sets them smaller). */
   .hx-sc-social-links .apex-social__label {
     font-size: inherit;
   }
 
-  /* The footer menus: Product, Developers and Company side by side in three columns that line up with the row above, one under another on narrow screens, as in the mockup. */
   .apex-region--nav-footer:has(> [id^="block-apex-saas-footer-"]) {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
     gap: var(--apex-px32);
   }
 
-  /* Footer menu headings: 1.1 times 16px (17.6px, as the mockup), semibold; the links carry no block padding so the 40px minimum sets the line height. */
   :where([id^="block-apex-saas-footer-"]) h2 {
     margin: 0 0 var(--apex-px8);
     font-family: var(--apex-font-heading, inherit);
@@ -87,7 +72,6 @@
     --apex-menu-padding-block: 0;
   }
 
-  /* Footer menus: one link per line, 40px lines, the icon before its words, as in the mockup. */
   :where([id^="block-apex-saas-footer-"]) .apex-menu__menubar {
     flex-direction: column;
     align-items: flex-start;
@@ -99,13 +83,11 @@
     font-weight: var(--apex-font-normal);
   }
 
-  /* The footer menu row: a 1px rule above it, 36px above and 48px below the links, 32px between the columns (mockup .fm>ul). */
   .apex-nav-footer__inner {
     padding-block: calc(var(--apex-px32) + var(--apex-px4)) var(--apex-px48);
     border-block-start: 1px solid var(--r-border);
   }
 
-  /* The copyright line: 16px type (the link inherits it), 18px above and below (mockup .copy). */
   .apex-copyright {
     font-size: var(--apex-px16);
   }
@@ -122,7 +104,6 @@
     padding-block: calc(var(--apex-px16) + var(--apex-px2));
   }
 
-  /* Phone (mockup max-width 620px): the three menus 24px apart, each menu's links in two columns, 16px labels with no side padding. */
   @media (max-width: 38.75rem) {
     .apex-region--nav-footer:has(> [id^="block-apex-saas-footer-"]) {
       gap: var(--apex-px24);
@@ -139,7 +120,6 @@
     }
   }
 
-  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
   @media (max-width: 47.99rem) {
     .hx-sc-copyright .apex-copyright-block {
       text-align: start;
@@ -160,9 +140,7 @@
   }
 }
 
-/* Outside the layer: css/pb/sections.css `.hx-sc-prose-simple h2` (no layer, 0,1,1) styles these headings, and a rule
- * outside a layer beats the layer above. This file is attached after sections.css (apex_saas.libraries.yml) so equal
- * specificity wins by order. Mockup .foot h2: 1.4rem, 14px below, Sora 650 tight. */
+/* Outside the layer: `.hx-sc-prose-simple h2` styles these headings, and a rule outside a layer beats the layer above. */
 .hx-sc-footer-block-block-footer-first-one h2,
 .hx-sc-footer-block-block-footer-second-one h2,
 .hx-sc-social-links h2 {
@@ -173,15 +151,13 @@
   line-height: 1.12;
 }
 
-/* Outside the layer: Paragraphs Bundles sets link color with a rule outside any layer, `.paragraphs-bundles .pb-ui-inner :where(a)` (0,2,0).
- * Mockup .legal a: the region text color, no underline; the icon takes the scheme accent. */
+/* Outside the layer: Paragraphs Bundles sets link color with a rule outside any layer, `.paragraphs-bundles .pb-ui-inner :where(a)`. */
 .hx-sc-footer-block-block-footer-second-one .pb-icon :where(a),
 .hx-sc-footer-block-block-socialicons-text .pb-icon :where(a) {
   text-decoration: none;
   color: var(--r-text);
 }
 
-/* The footer text runs at the mockup's 1.55 line height (body: 1.125rem/1.55). */
 .apex-footer {
   line-height: 1.55;
 }

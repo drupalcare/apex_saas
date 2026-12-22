@@ -1,22 +1,10 @@
 /**
  * @file
  * APEX SaaS: the section link at the end of each documentation heading.
- *
- * The glyph (copy, then check once copied), its forced-colors rule and its
- * reduced-motion answer come from the parent (apex/css/components/
- * apex-icon-button.css, library apex/clipboard). This file only sizes and
- * places the link (the link's own box is in css/pb/section-links.css, because
- * Paragraphs Bundles resets links outside a layer): a 44px target (WCAG 2.5.5) beside the heading text. With a
- * mouse it shows while the heading is hovered and always on keyboard focus;
- * on touch screens it is always shown. Every rule is keyed on
- * `apex-saas-section-link`, a class only js/section-links.js adds, so nothing
- * else on any page or in admin is reached. No color values here: the glyph
- * takes the heading's text color, the focus ring is the theme's own link
- * focus ring, and the scheme file owns any color (CSS-87).
  */
 
 @layer apex.subtheme {
-  /* The glyph: 20px in the middle of the 44px target. */
+  /* The glyph sits in the middle of the touch target. */
   .apex-saas-section-link .apex-copy__icon {
     inline-size: var(--apex-px20);
     block-size: var(--apex-px20);

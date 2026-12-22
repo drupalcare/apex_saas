@@ -1,12 +1,9 @@
 /**
  * @file
- * APEX SaaS: color declarations of the theme's own CSS (website rule CSS-87).
- *
- * Only the scheme's own variables are read here; no color value and no new
- * color variable (CSS-98). Attached last, as the apex_saas/scheme library.
+ * APEX SaaS: color declarations of the theme's own CSS.
  */
 
-/* Main menu: icons in the region's link color, a light tint on hover, as in the mockup. */
+/* Main menu: icons in the region's link color, a light tint on hover. */
 .hx-sc-main-menu .apex-menu__icon {
   color: var(--r-link);
 }
@@ -16,7 +13,6 @@
   background-color: var(--apex-scheme-ink-light);
 }
 
-/* "Start free": the region's button colors, as the mockup's filled button. */
 .apex-header .hx-sc-menu-call {
   color: var(--r-button-text);
   background-color: var(--r-button-background);
@@ -27,22 +23,17 @@
   background-color: var(--r-button-background-hover);
 }
 
-/* The label span takes APEX's menu text color (var(--r-menu-text)); it follows the button's own color instead. */
 .apex-header .hx-sc-menu-call .apex-menu__url-title {
   color: inherit;
 }
 
-/* The open phone menu drops under the header (css/regions/main-menu.css), so it carries the header's own ground. */
 @media (max-width: 74.9988rem) {
   .hx-sc-main-menu .apex-menu__responsive {
     background-color: var(--r-background);
   }
 }
 
-/* Home page content sections (css/pb/sections.css sets their layout). The dark board band uses the scheme's ink
-   pair (mockup .g-ink #121517 with light text; the scheme's light ink is #f1f1fc, the mockup's text #e4e6f2). The
-   tinted code band uses the scheme's light ink as its ground (mockup .g-tint #f1f1fc, the same value) with dark ink
-   headings and text. The ground runs past the container edges through a spread shadow. */
+/* Home page content sections. */
 .hx-sc-features-two-columns-layout:has(.hx-it-content-home-band-board-i1) {
   --r-background: var(--apex-scheme-ink-dark);
   --r-text: var(--apex-scheme-ink-light);
@@ -77,7 +68,7 @@
   color: var(--r-heading);
 }
 
-/* Light content sections: the mockup's heading ink (#121517, the scheme's dark ink) on the tinted ground. */
+/* Light content sections: heading ink on the tinted ground. */
 .hx-sc-features-two-columns-facing,
 .hx-sc-band-carousel-switchboard,
 .hx-sc-gallery-carousel-three-d-showcase,
@@ -85,7 +76,6 @@
   --r-heading: var(--apex-scheme-ink-dark);
 }
 
-/* The board's link rows: a rule under each, the heading color, the accent on hover (mockup .links). */
 .hx-it-content-home-band-board-i1 .field--name-pb-content-body ul {
   border-block-start: 1px solid var(--r-border);
 }
@@ -102,7 +92,7 @@
   color: var(--apex-scheme-accent);
 }
 
-/* Plans: each plan on the form ground, a rule above each list line (mockup .tier). */
+/* Plans: each plan on the form ground, a rule above each list line. */
 .hx-sc-features-grid-tiers .pb-grid__wrapper > .paragraphs-bundles {
   background-color: var(--apex-scheme-ink-light);
 }
@@ -111,8 +101,6 @@
   border-block-start: 1px solid var(--apex-scheme-primary);
 }
 
-/* Round 5, the mockup's own colors as named roles (mockup home.html :44-45 .g-indigo, .g-blue, .tier). Scoped to the
-   home page sections that use them. */
 .hx-pg-home .hx-sc-hero-left-panel,
 .hx-pg-home .hx-sc-features-two-columns-layout:has(.hx-it-content-home-faq-main-i1),
 .hx-pg-home .hx-sc-prose-simple-action-band,
@@ -122,7 +110,7 @@
   --hx-saas-plan: #fff;
 }
 
-/* Hero: indigo ground, white words, white buttons (mockup .g-indigo). */
+/* Hero: indigo ground, white words, white buttons. */
 .hx-pg-home .hx-sc-hero-left-panel {
   --r-background: var(--hx-saas-indigo);
   --r-text: #fff;
@@ -152,7 +140,7 @@
   box-shadow: inset 0 0 0 2px #fff;
 }
 
-/* FAQ: the side panel is indigo (mockup .faq-side.g-indigo), the questions stay on the page ground. */
+/* FAQ: the side panel is indigo, the questions stay on the page ground. */
 .hx-pg-home .hx-it-content-home-faq-main-i1 {
   --r-background: var(--hx-saas-indigo);
   --r-text: #fff;
@@ -167,7 +155,7 @@
   color: #fff;
 }
 
-/* Closing band: blue ground (mockup .g-blue). */
+/* Closing band: blue ground. */
 .hx-pg-home .hx-sc-prose-simple-action-band {
   --r-background: var(--hx-saas-blue);
   --r-heading: #fff;
@@ -181,7 +169,7 @@
   color: #fff;
 }
 
-/* Plans: white plan ground; the middle plan indigo (mockup .tier, .tier.g-indigo). */
+/* Plans: white plan ground; the middle plan indigo. */
 .hx-pg-home .hx-sc-features-grid-tiers .pb-grid__wrapper > .paragraphs-bundles {
   background-color: var(--hx-saas-plan);
 }
@@ -195,21 +183,19 @@
   color: #fff;
 }
 
-/* Signal tabs: the dark ink ground (mockup :root --r-heading #121517), light words. */
+/* Signal tabs: the dark ink ground, light words. */
 .hx-pg-home .hx-sc-tabs-signal {
   --pb-sl-ground-bg: var(--apex-scheme-ink-dark);
   --pb-sl-ground-ink: var(--apex-scheme-ink-light);
 }
 
-/* Footer link icons take the scheme accent (mockup .legal .i, .fm .i). */
+/* Footer link icons take the scheme accent. */
 .apex-footer .pb-icon .pb-svg,
 .apex-nav-footer .apex-menu__icon {
   color: var(--apex-scheme-accent);
 }
 
-/* Shared look (round 19): VVJ accordion and tab controls. apex_form's apex-form-pb-button-revert.css gives every .button
-   inside a Paragraphs Bundles paragraph the theme's button surface (0,4,0, outside the layers), which also painted these
-   controls solid. Each rule below restores what the pattern's own stylesheet sets. */
+/* Restores the pattern's own look; the form module's button revert (0,4,0, outside layers) painted these solid. */
 .apex-page .paragraphs-bundles .vvj-pattern .vvja-button.vvja-button {
   color: inherit;
   background-color: transparent;
@@ -239,22 +225,18 @@
   }
 }
 
-/* A heading's own field wrapper takes the heading's color; the bridge file gives a section's text color to every div. */
 .apex-page .paragraphs-bundles.paragraphs-bundles :is(h1, h2, h3, h4) :where(.apex-field, .field, .field__item) {
   color: inherit;
 }
 
-/* Section headings take the heading role, as in the mockups; Paragraphs Bundles sets them to the text color. */
 .apex-page .apex-main .paragraphs-bundles .pb-ui-inner :where(h2, h3, h4) {
   color: var(--r-heading);
 }
 
-/* Flip card figures take the pattern's own color for its dark ground, not the page's text color. */
 .apex-page .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures :is(.flipbox-front, .flipbox-back, .vvj-count) {
   color: var(--vvj-stage-color);
 }
 
-/* Pattern colors of the inner pages (round 21), ported from the mockups by lead_port2.py. */
 body:is(.hx-pg-about, .hx-pg-page-about-this-design) .apex-main .paragraphs-bundles.pb-sl-two-col--picture-text.pb-sl:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) .pb-simple__inner a {
   color: var(--r-button-text);
   background: var(--r-button-background);
@@ -438,10 +420,7 @@ body.hx-pg-contact-signup .apex-main .pb-col-left .pb-ui-inner.pb-ui-inner.pb-ui
 body.hx-pg-contact-signup .apex-main .paragraphs-bundles:is(.hx-sc-features-two-columns-signup, .hx-sc-features-two-columns-signup *) .pb-default__inner.pb-default__inner.pb-default__inner {
   background: var(--r-form-background);
 }
-/* End of the ported pattern colors. */
 
-/* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
-   as the region's own roles on that section; the ground runs to both screen edges. */
 .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-prose-simple-action-band,
 .apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-changelog .hx-sc-prose-simple-action-band,
@@ -563,9 +542,6 @@ body.hx-pg-contact-signup .apex-main .paragraphs-bundles:is(.hx-sc-features-two-
   clip-path: inset(0 -100vmax);
 }
 
-/* End of the generated band grounds. */
-
-/* Round 22, home page by its mockup (home.html). */
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .field--name-pb-content-link a,
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .field--name-pb-content-link a {
   color: #fff;
@@ -697,7 +673,6 @@ body.hx-pg-contact-signup .apex-main .paragraphs-bundles:is(.hx-sc-features-two-
   }
 }
 
-/* Round 26, inner pages by their mockups */
 body:is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture {
   --r-background: var(--apex-scheme-ink-dark);
   --r-text: #fff;
@@ -730,7 +705,6 @@ body:is(.hx-pg-listing-changelog, .hx-pg-article-bulk-runs, .hx-pg-article-audit
   background-color: #f1f1fc;
 }
 
-/* Inner pages, round 29: by their mockups. */
 .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
   --r-background: #3449de;
   --r-text: #fff;
@@ -973,7 +947,7 @@ body.hx-pg-contact-signup .apex-page .apex-main .pb-sl.paragraphs-bundles.hx-sc-
   }
 }
 
-/* Log in, round 32: the panel wears the heading color, its words the page ground. */
+/* Log in: the panel wears the heading color, its words the page ground. */
 body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
   border-color: var(--r-border);
 }
@@ -1009,5 +983,3 @@ body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .
 body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct h3.apex-listing__heading a {
   color: var(--r-link);
 }
-
-/* End of log in. */
