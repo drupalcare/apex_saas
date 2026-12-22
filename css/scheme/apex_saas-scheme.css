@@ -58,7 +58,6 @@
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .hx-sc-features-two-columns-layout:has(.hx-it-content-home-band-board-i1) h2,
@@ -446,7 +445,6 @@ body.hx-pg-contact-signup .apex-main .paragraphs-bundles:is(.hx-sc-features-two-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-intro-simple-essay,
@@ -478,7 +476,6 @@ body.hx-pg-contact-signup .apex-main .paragraphs-bundles:is(.hx-sc-features-two-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .hx-sc-tabs-text-top,
@@ -501,7 +498,6 @@ body.hx-pg-contact-signup .apex-main .paragraphs-bundles:is(.hx-sc-features-two-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-listing-integrations .hx-sc-features-two-columns-media-row {
@@ -520,7 +516,6 @@ body.hx-pg-contact-signup .apex-main .paragraphs-bundles:is(.hx-sc-features-two-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-page-status .hx-sc-intro-simple-inset {
@@ -539,7 +534,6 @@ body.hx-pg-contact-signup .apex-main .paragraphs-bundles:is(.hx-sc-features-two-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .field--name-pb-content-link a,
@@ -900,7 +894,6 @@ body:is(.hx-pg-contact, .hx-pg-contact-signup) .apex-page .apex-main form.webfor
 
 .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline {
   box-shadow: 0 0 0 100vmax var(--apex-scheme-ink-light);
-  clip-path: inset(0 -100vmax);
 }
 
 body.hx-pg-contact-signup .apex-page .apex-main .pb-sl.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-two-columns .pb-col-right .pb-layout-col__content {

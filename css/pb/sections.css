@@ -920,7 +920,7 @@
 }
 
 @media (max-width: 61.99rem) {
-  main {
+  body:not(.path-admin) .apex-page main.apex-main__slot--content {
     --apex-text-base: 1.125rem;
 
     font-size: var(--apex-text-base);
@@ -1585,6 +1585,13 @@
 
 .apex-page .apex-main .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress .pb-ui-row.pb-slideshow__slide-inner > .pb-ui-row.pb-slideshow__title {
   font-size: clamp(1.125rem, 0.9857rem + 0.571vw, 1.5rem);
+}
+
+/* The module clamps this title to two lines; the step text must show in full. */
+body:not(.path-admin) .apex-page .apex-main .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress .pb-slideshow__title {
+  display: block;
+  overflow: visible;
+  -webkit-line-clamp: unset;
 }
 
 .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture .field--name-pb-content-title > .pb-pattern-word > span {
@@ -3138,4 +3145,44 @@ body.hx-pg-page-retries-and-backoff .apex-page .apex-main .pb-sl.pb-sl.paragraph
   body.hx-pg-page-retries-and-backoff .apex-page .apex-main .pb-sl.pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked {
     padding-block: 24px 56px;
   }
+}
+
+/* Full-bleed bands: the band background bleeds to the viewport edges, so the clip keeps the shadow from adding page width. */
+
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-band-board-i1),
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-tabs-code-i1),
+.hx-sc-features-grid-tiers,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-listing-changelog .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-listing-customers .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-developers .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-platform .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-pricing .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-home .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-intro-simple-essay,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-facts-widget-spec,
+.apex-page .hx-pg-listing-customers .hx-sc-rows-views-latest,
+.apex-page .hx-pg-guide-quickstart .hx-sc-features-two-columns-docked,
+.apex-page .hx-pg-landing-platform .hx-sc-band-slideshow-ledger,
+.apex-page .hx-pg-landing-pricing .hx-sc-faq-accordion-faq,
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .hx-sc-band-tabs-contents,
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .hx-sc-cards-card-pair,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .hx-sc-gallery-slideshow-progress,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .hx-sc-features-grid-text-cards,
+.apex-page .hx-pg-contact-signup .hx-sc-features-two-columns-signup,
+.apex-page .hx-pg-page-status .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-landing-security .hx-sc-intro-simple-table,
+.apex-page .hx-pg-home .hx-sc-gallery-carousel-three-d-showcase,
+.apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .hx-sc-tabs-text-top,
+.apex-page .hx-pg-landing-developers .hx-sc-tabs-text-top,
+.apex-page .hx-pg-landing-pricing .hx-sc-tabs-image-side,
+.apex-page .hx-pg-listing-integrations .hx-sc-band-carousel-dockrail,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .hx-sc-tabs-text-top,
+.apex-page .hx-pg-listing-integrations .hx-sc-features-two-columns-media-row,
+.apex-page .hx-pg-page-status .hx-sc-intro-simple-inset,
+.apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline {
+  clip-path: inset(0 -100vmax);
 }
