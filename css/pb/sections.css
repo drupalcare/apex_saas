@@ -1264,7 +1264,7 @@
 /* Section spacing and heads of the inner pages (round 19), generated from the mockups by lead_tones.py.
    Each section starts and ends at the distance its mockup section has. */
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3),
-.apex-page .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
+.apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
 .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
   padding-block-end: 0;
 }
@@ -1276,36 +1276,36 @@
 
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead,
-.apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
   padding-block-end: 1.5rem;
 }
 
 .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
-.apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents {
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents {
   padding-block-end: 2rem;
 }
 
 .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
 .apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-rows-vvjf-plans.hx-sc-rows-vvjf-plans.hx-sc-rows-vvjf-plans,
-.apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress,
-.apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress,
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress,
 .apex-page .hx-pg-page-status .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4) {
   padding-block-end: 2.5rem;
 }
 
 .apex-page .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked,
-.apex-page .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand,
-.apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand,
-.apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand,
+.apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand,
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand,
 .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
   padding-block-end: 3rem;
 }
 
 .apex-page .hx-pg-listing-customers .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
-.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
 .apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
-.apex-page .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+.apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
 .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq,
 .apex-page .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
 .apex-page .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps,
@@ -1323,12 +1323,12 @@
 
 .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
 .apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
-.apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
-.apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards {
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards {
   padding-block-end: 6rem;
 }
 
-.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec {
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec {
   padding-block-end: 6.5rem;
 }
 
@@ -1362,7 +1362,7 @@
   padding-block-start: 2rem;
 }
 
-.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
 .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro,
 .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq {
@@ -1372,19 +1372,19 @@
 .apex-page .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked,
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
 .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
-.apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents,
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents,
 .apex-page .hx-pg-landing-security .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
 .apex-page .hx-pg-listing-customers .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
 .apex-page .hx-pg-listing-customers .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
-.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec,
-.apex-page .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
-.apex-page .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec,
+.apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
 .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents,
 .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
 .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents,
 .apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
-.apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
-.apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-page-status .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-page-status .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4),
 .apex-page .hx-pg-landing-security .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table {
@@ -1404,15 +1404,15 @@
   padding-block-start: 5.5rem;
 }
 
-.apex-page .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
+.apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
 .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
 .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
 .apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
 .apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
 .apex-page .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
-.apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
-.apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
-.apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards {
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards {
   padding-block-start: 6rem;
 }
 
@@ -1422,7 +1422,7 @@
   padding-block-start: 7rem;
 }
 
-.apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
   padding-block-start: 8rem;
 }
 
@@ -1430,7 +1430,7 @@
   padding-block-start: 9rem;
 }
 
-.apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
   padding-block-start: 10rem;
 }
 
@@ -1439,9 +1439,9 @@
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(8),
   .apex-page .hx-pg-contact-signup .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
   .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead,
-  .apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead,
-  .apex-page .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
-  .apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
+  .apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead,
+  .apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
+  .apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
     padding-block-end: 0;
   }
 
@@ -1473,20 +1473,20 @@
     padding-block-end: 3.5rem;
   }
 
-  .apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents {
+  .apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents {
     padding-block-end: 4.5rem;
   }
 
   .apex-page .hx-pg-listing-changelog .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog,
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
-  .apex-page .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+  .apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
   .apex-page .hx-pg-page-status .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4) {
     padding-block-end: 5rem;
   }
 
   .apex-page .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked,
-  .apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress,
-  .apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress,
+  .apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress,
+  .apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress,
   .apex-page .hx-pg-landing-security .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
     padding-block-end: 5.5rem;
@@ -1494,13 +1494,13 @@
 
   .apex-page .hx-pg-listing-customers .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(2),
-  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
-  .apex-page .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand,
+  .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand,
   .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
   .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
   .apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
-  .apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand,
-  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec,
+  .apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand,
+  .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec,
   .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents,
   .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq,
   .apex-page .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
@@ -1509,7 +1509,7 @@
     padding-block-end: 6rem;
   }
 
-  .apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand {
+  .apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand {
     padding-block-end: 6.5rem;
   }
 
@@ -1520,8 +1520,8 @@
 
   .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
   .apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
-  .apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
-  .apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards {
+  .apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
+  .apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards {
     padding-block-end: 9rem;
   }
 
@@ -1546,7 +1546,7 @@
     padding-block-start: 3rem;
   }
 
-  .apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture,
+  .apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture,
   .apex-page .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-page-status .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline {
     padding-block-start: 3.5rem;
@@ -1557,25 +1557,25 @@
     padding-block-start: 5.5rem;
   }
 
-  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
   .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
   .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
-  .apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents,
+  .apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents.hx-sc-band-tabs-contents,
   .apex-page .hx-pg-landing-security .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-listing-customers .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
   .apex-page .hx-pg-listing-customers .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
-  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec,
-  .apex-page .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
-  .apex-page .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+  .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec,
+  .apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
   .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents,
   .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
   .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents,
   .apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
-  .apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
-  .apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress,
-  .apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress,
-  .apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress,
+  .apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress.hx-sc-gallery-slideshow-progress,
+  .apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-page-status .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
   .apex-page .hx-pg-page-status .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4),
   .apex-page .hx-pg-landing-security .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table {
@@ -1592,15 +1592,15 @@
     padding-block-start: 8.5rem;
   }
 
-  .apex-page .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
+  .apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
   .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
   .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
   .apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
   .apex-page .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
-  .apex-page .hx-pg-project-parcels .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
-  .apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
-  .apex-page .hx-pg-service-workflows .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards {
+  .apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
+  .apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
+  .apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards {
     padding-block-start: 9rem;
   }
 
@@ -1672,8 +1672,8 @@
 
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards .pb-content__full > .field--name-pb-content-body > p:first-child,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-ui-btn > .field--name-pb-content-modal-button,
-.apex-page .hx-pg-article-bulk-runs.hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top .pb-ui-bar.pb-tabs__tablist > .pb-ui-btn.pb-tabs__tab > span,
-.apex-page .hx-pg-service-workflows.hx-pg-service-workflows .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top .pb-ui-bar.pb-tabs__tablist > .pb-ui-btn.pb-tabs__tab > span {
+.apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix):is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top .pb-ui-bar.pb-tabs__tablist > .pb-ui-btn.pb-tabs__tab > span,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules):is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top .pb-ui-bar.pb-tabs__tablist > .pb-ui-btn.pb-tabs__tab > span {
   font-size: clamp(0.9375rem, 0.9143rem + 0.0952vw, 1rem);
 }
 
@@ -1777,9 +1777,9 @@
   font-weight: 600;
 }
 
-.apex-page .hx-pg-article-bulk-runs.hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > p:first-child,
-.apex-page .hx-pg-project-parcels.hx-pg-project-parcels .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > p:first-child,
-.apex-page .hx-pg-service-workflows.hx-pg-service-workflows .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > p:first-child {
+.apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix):is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab):is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules):is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > p:first-child {
   font-size: clamp(1.2rem, 1.1071rem + 0.381vw, 1.45rem);
 }
 
@@ -2076,79 +2076,79 @@
 }
 
 @media (min-width: 62rem) {
-  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-project-parcels, .hx-pg-article-bulk-runs).apex-ct-sections > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles {
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix).apex-ct-sections > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles {
     margin-inline: -40px;
     padding-inline: 40px;
   }
 
-  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-project-parcels, .hx-pg-article-bulk-runs).apex-ct-sections > .paragraphs-bundles.paragraphs-bundles:first-child {
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix).apex-ct-sections > .paragraphs-bundles.paragraphs-bundles:first-child {
     margin-block-start: -24px;
   }
 }
 
 @media (min-width: 62rem) {
-  .apex-page .apex-main .hx-pg-service-workflows .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-inner.pb-hero__text-inner {
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-inner.pb-hero__text-inner {
     padding-inline: 0;
   }
 }
 
 @media (min-width: 62rem) {
-  .apex-page .apex-main .hx-pg-service-workflows .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
     padding-block-start: 0;
   }
 
-  .apex-page .apex-main .hx-pg-service-workflows .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__action > .pb-hero__button {
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__action > .pb-hero__button {
     padding: 12px 24px;
     border-radius: 8px;
   }
 }
 
 /* Parcels story head: picture 3:1 edge to edge, then the words inside the 40px margin. */
-.apex-page .apex-main .hx-pg-project-parcels .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+.apex-page .apex-main :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
   padding-block: 0 3rem;
   padding-inline: 0;
 }
 
-.apex-page .apex-main .hx-pg-project-parcels .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .hero-bundle-inner {
+.apex-page .apex-main :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .hero-bundle-inner {
   display: block;
   padding: 0;
 }
 
-.apex-page .apex-main .hx-pg-project-parcels .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full.pb-ui-row {
+.apex-page .apex-main :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full.pb-ui-row {
   inline-size: 100%;
   aspect-ratio: 3 / 1;
 }
 
-.apex-page .apex-main .hx-pg-project-parcels .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-wrapper.pb-content__full {
+.apex-page .apex-main :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-wrapper.pb-content__full {
   padding-inline: 40px;
 }
 
-.apex-page .apex-main .hx-pg-project-parcels .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner {
+.apex-page .apex-main :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner {
   padding: 1.5rem 0 0;
 }
 
 @media (min-width: 62rem) {
-  .apex-page .apex-main .hx-pg-project-parcels .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner {
+  .apex-page .apex-main :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner {
     display: grid;
     grid-template-columns: 1fr auto;
     align-items: center;
   }
 
-  .apex-page .apex-main .hx-pg-project-parcels .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner > .pb-content__title {
+  .apex-page .apex-main :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner > .pb-content__title {
     grid-column: 1 / -1;
   }
 
-  .apex-page .apex-main .hx-pg-project-parcels .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__action {
+  .apex-page .apex-main :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__action {
     margin-block: 0;
   }
 }
 
-.apex-page .apex-main .hx-pg-project-parcels .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+.apex-page .apex-main :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
   padding-block-end: 1rem;
 }
 
 @media (min-width: 62rem) {
-  .apex-page .apex-main .hx-pg-about .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
+  .apex-page .apex-main :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
   .apex-page .apex-main .hx-pg-listing-changelog .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog,
   .apex-page .apex-main .hx-pg-landing-platform .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger {
     padding-inline: 40px;
@@ -2289,6 +2289,13 @@
 .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top .field--name-pb-content-body > dl > dd {
   margin: 4px 0 14px;
   font-size: 1.125rem;
+}
+
+/* Below the two-column width the code runs the full card, so its first line starts under the copy button's row, never beneath the button (owner: buttons never on text). */
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top .field--name-pb-content-body:has(> .apex-copy) > pre {
+    padding-block-start: calc(var(--apex-interactive-min-size) + 16px);
+  }
 }
 
 @media (min-width: 62rem) {
@@ -2640,7 +2647,7 @@ body.hx-pg-guide-quickstart .apex-page .apex-main .pb-sl.pb-sl.paragraphs-bundle
   body:is(.hx-pg-landing-developers, .hx-pg-guide-quickstart) .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
   body.hx-pg-guide-quickstart .apex-page .apex-main .pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked,
   .apex-page .apex-main .hx-pg-landing-platform .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
-  .apex-page .apex-main .hx-pg-about .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
+  .apex-page .apex-main :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
   .apex-page .apex-main .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-rows-vvjf-plans.hx-sc-rows-vvjf-plans.hx-sc-rows-vvjf-plans.hx-sc-rows-vvjf-plans {
     padding-inline: clamp(16px, 2.8vw, 40px);
   }
@@ -2869,7 +2876,7 @@ body.hx-pg-contact-signup .apex-page .apex-main .pb-sl.paragraphs-bundles.hx-sc-
 }
 
 /* About: the opening paragraph reads as plain text. */
-.apex-page .apex-main .hx-pg-about .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body p:first-child::first-letter {
+.apex-page .apex-main :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body p:first-child::first-letter {
   /* stylelint-disable-next-line property-disallowed-list -- undoes a float set by Paragraphs Bundles */
   float: none;
   padding: 0;
@@ -2877,35 +2884,35 @@ body.hx-pg-contact-signup .apex-page .apex-main .pb-sl.paragraphs-bundles.hx-sc-
   font: inherit;
 }
 
-.apex-page .apex-main .hx-pg-about .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body p:first-child::first-line {
+.apex-page .apex-main :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body p:first-child::first-line {
   letter-spacing: normal;
   font-variant: normal;
 }
 
-.apex-page .apex-main .hx-pg-about .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-link a {
+.apex-page .apex-main :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-link a {
   font-style: normal;
 }
 
 /* Service opening: the drawing runs to the right edge of the screen. */
-.apex-page .apex-main .hx-pg-service-workflows .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
+.apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
   padding: 0;
 }
 
-.apex-page .apex-main .hx-pg-service-workflows .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-wrapper {
+.apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-wrapper {
   padding-inline: clamp(16px, 2.8vw, 40px);
 }
 
 @media (max-width: 61.99rem) {
-  .apex-page .apex-main .hx-pg-service-workflows .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
     margin-inline: -16px;
   }
 
-  .apex-page .apex-main .hx-pg-service-workflows .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full {
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full {
     inline-size: 100%;
     aspect-ratio: 5 / 3;
   }
 
-  .apex-page .apex-main .hx-pg-service-workflows .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full .pb-svg > svg {
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full .pb-svg > svg {
     inline-size: 100%;
     block-size: 100%;
   }

@@ -27,6 +27,11 @@
   background-color: var(--r-button-background-hover);
 }
 
+/* The label span takes APEX's menu text color (var(--r-menu-text)); it follows the button's own color instead. */
+.apex-header .hx-sc-menu-call .apex-menu__url-title {
+  color: inherit;
+}
+
 /* The open phone menu drops under the header (css/regions/main-menu.css), so it carries the header's own ground. */
 @media (max-width: 74.9988rem) {
   .hx-sc-main-menu .apex-menu__responsive {
@@ -250,7 +255,7 @@
 }
 
 /* Pattern colors of the inner pages (round 21), ported from the mockups by lead_port2.py. */
-body.hx-pg-about .apex-main .paragraphs-bundles.pb-sl-two-col--picture-text.pb-sl:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) .pb-simple__inner a {
+body:is(.hx-pg-about, .hx-pg-page-about-this-design) .apex-main .paragraphs-bundles.pb-sl-two-col--picture-text.pb-sl:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) .pb-simple__inner a {
   color: var(--r-button-text);
   background: var(--r-button-background);
 }
@@ -269,7 +274,7 @@ body.hx-pg-about .apex-main .paragraphs-bundles.pb-sl-two-col--picture-text.pb-s
   background-color: transparent;
 }
 
-body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand {
+body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand {
   --vvj-stage-bg: #1f2c9e;
   --vvj-stage-color: #fff;
   --vvj-stage-muted: var(--apex-scheme-ink-light);
@@ -277,11 +282,11 @@ body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg
   background: none;
 }
 
-body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .vvj-media {
+body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .vvj-media {
   background: #3449de;
 }
 
-body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .flipbox-item:nth-child(even) .vvj-media {
+body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .flipbox-item:nth-child(even) .vvj-media {
   background: #0277ca;
 }
 
@@ -301,12 +306,12 @@ body.hx-pg-listing-customers .apex-main .pb-sl-grid--flip.pb-grid .pb-3d-flip-bo
   background: var(--r-background);
 }
 
-body:is(.hx-pg-landing-developers, .hx-pg-landing-platform, .hx-pg-landing-security, .hx-pg-project-parcels) .apex-main .pb-pattern--hero-masthead.pb-hero:is(.hx-sc-hero-masthead, .hx-sc-hero-masthead *) .hero-bundle-inner {
+body:is(.hx-pg-landing-developers, .hx-pg-landing-platform, .hx-pg-landing-security, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-pattern--hero-masthead.pb-hero:is(.hx-sc-hero-masthead, .hx-sc-hero-masthead *) .hero-bundle-inner {
   background: none;
 }
 
 @media (min-width: 48rem) {
-  body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-workflows) .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-aperture .pb-u-image-full.pb-ui-row::after {
+  body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-aperture .pb-u-image-full.pb-ui-row::after {
     background: linear-gradient(to right, var(--r-background) 20%, transparent 52%);
   }
 }
@@ -422,7 +427,7 @@ body.hx-pg-listing-integrations .apex-main .paragraphs-bundles.pb-sl-modal--guid
   background: none;
 }
 
-body.hx-pg-project-parcels .apex-main .pb-pattern--tabs-contents > .pb-ui-inner {
+body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-pattern--tabs-contents > .pb-ui-inner {
   background: none;
 }
 
@@ -437,15 +442,15 @@ body.hx-pg-contact-signup .apex-main .paragraphs-bundles:is(.hx-sc-features-two-
 
 /* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
    as the region's own roles on that section; the ground runs to both screen edges. */
-.apex-page .hx-pg-about .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-article-bulk-runs .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-changelog .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-customers .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-developers .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-platform .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-pricing .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-project-parcels .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-service-workflows .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-home .hx-sc-prose-simple-action-band {
   --r-background: #0277ca;
   --r-text: #fff;
@@ -465,16 +470,16 @@ body.hx-pg-contact-signup .apex-main .paragraphs-bundles:is(.hx-sc-features-two-
   clip-path: inset(0 -100vmax);
 }
 
-.apex-page .hx-pg-about .hx-sc-intro-simple-essay,
-.apex-page .hx-pg-about .hx-sc-facts-widget-spec,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-intro-simple-essay,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-facts-widget-spec,
 .apex-page .hx-pg-listing-customers .hx-sc-rows-views-latest,
 .apex-page .hx-pg-guide-quickstart .hx-sc-features-two-columns-docked,
 .apex-page .hx-pg-landing-platform .hx-sc-band-slideshow-ledger,
 .apex-page .hx-pg-landing-pricing .hx-sc-faq-accordion-faq,
-.apex-page .hx-pg-project-parcels .hx-sc-band-tabs-contents,
-.apex-page .hx-pg-project-parcels .hx-sc-cards-card-pair,
-.apex-page .hx-pg-service-workflows .hx-sc-gallery-slideshow-progress,
-.apex-page .hx-pg-service-workflows .hx-sc-features-grid-text-cards,
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .hx-sc-band-tabs-contents,
+.apex-page :is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .hx-sc-cards-card-pair,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .hx-sc-gallery-slideshow-progress,
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .hx-sc-features-grid-text-cards,
 .apex-page .hx-pg-contact-signup .hx-sc-features-two-columns-signup,
 .apex-page .hx-pg-page-status .hx-sc-prose-simple:nth-child(4),
 .apex-page .hx-pg-landing-security .hx-sc-intro-simple-table,
@@ -497,11 +502,11 @@ body.hx-pg-contact-signup .apex-main .paragraphs-bundles:is(.hx-sc-features-two-
   clip-path: inset(0 -100vmax);
 }
 
-.apex-page .hx-pg-article-bulk-runs .hx-sc-tabs-text-top,
+.apex-page :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .hx-sc-tabs-text-top,
 .apex-page .hx-pg-landing-developers .hx-sc-tabs-text-top,
 .apex-page .hx-pg-landing-pricing .hx-sc-tabs-image-side,
 .apex-page .hx-pg-listing-integrations .hx-sc-band-carousel-dockrail,
-.apex-page .hx-pg-service-workflows .hx-sc-tabs-text-top {
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .hx-sc-tabs-text-top {
   --r-background: var(--apex-scheme-ink-dark);
   --r-text: #e4e6f2;
   --r-heading: #fff;
@@ -693,7 +698,7 @@ body.hx-pg-contact-signup .apex-main .paragraphs-bundles:is(.hx-sc-features-two-
 }
 
 /* Round 26, inner pages by their mockups */
-body.hx-pg-service-workflows .apex-main .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture {
+body:is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture {
   --r-background: var(--apex-scheme-ink-dark);
   --r-text: #fff;
   --r-heading: #fff;
@@ -703,7 +708,7 @@ body.hx-pg-service-workflows .apex-main .paragraphs-bundles.hx-sc-hero-aperture.
   background-color: var(--apex-scheme-ink-dark);
 }
 
-body.hx-pg-project-parcels .apex-main .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead {
+body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead {
   --r-background: #3449de;
   --r-text: #fff;
   --r-heading: #fff;
@@ -717,11 +722,11 @@ body.hx-pg-project-parcels .apex-main .paragraphs-bundles.pb-hero.hx-sc-hero-mas
   background-color: #3449de;
 }
 
-body.hx-pg-project-parcels .apex-main .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner h1.pb-content__title {
+body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner h1.pb-content__title {
   color: #fff;
 }
 
-body:is(.hx-pg-listing-changelog, .hx-pg-article-bulk-runs) .apex-main .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline {
+body:is(.hx-pg-listing-changelog, .hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .apex-main .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline {
   background-color: #f1f1fc;
 }
 
@@ -953,7 +958,7 @@ body.hx-pg-contact-signup .apex-page .apex-main .pb-sl.paragraphs-bundles.hx-sc-
   }
 }
 
-.apex-page .apex-main .hx-pg-article-bulk-runs .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard > .pb-ui-inner.pb-ui-inner {
+.apex-page .apex-main :is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard > .pb-ui-inner.pb-ui-inner {
   background-color: #3449de;
 }
 

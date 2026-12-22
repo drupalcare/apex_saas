@@ -121,33 +121,33 @@
   margin-block: 0 clamp(20px, 2.4vw, 36px);
 }
 
-body.hx-pg-about .apex-main .paragraphs-bundles.pb-sl-text--essay {
+body:is(.hx-pg-about, .hx-pg-page-about-this-design) .apex-main .paragraphs-bundles.pb-sl-text--essay {
   margin: 0;
   padding-inline: 0;
 }
 
-body.hx-pg-about .apex-main .pb-sl-two-col--picture-text .pb-simple__inner.pb-simple__inner.pb-simple__inner {
+body:is(.hx-pg-about, .hx-pg-page-about-this-design) .apex-main .pb-sl-two-col--picture-text .pb-simple__inner.pb-simple__inner.pb-simple__inner {
   display: grid;
   align-content: center;
   padding: clamp(20px, 3vw, 48px);
 }
 
-body.hx-pg-about .apex-main .paragraphs-bundles.pb-sl-two-col--picture-text .pb-simple__inner.pb-simple__inner.pb-simple__inner p {
+body:is(.hx-pg-about, .hx-pg-page-about-this-design) .apex-main .paragraphs-bundles.pb-sl-two-col--picture-text .pb-simple__inner.pb-simple__inner.pb-simple__inner p {
   font-size: 1.25rem;
 }
 
-body.hx-pg-about .apex-main .paragraphs-bundles.pb-sl-two-col--picture-text.pb-sl:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) .pb-simple__inner a {
+body:is(.hx-pg-about, .hx-pg-page-about-this-design) .apex-main .paragraphs-bundles.pb-sl-two-col--picture-text.pb-sl:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) .pb-simple__inner a {
   display: inline-flex;
   padding: 0.5em 1.45em;
   text-decoration: none;
   border-radius: 10px;
 }
 
-body.hx-pg-about .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles .pb-simple__inner h2.pb-content__title.pb-content__title {
+body:is(.hx-pg-about, .hx-pg-page-about-this-design) .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles .pb-simple__inner h2.pb-content__title.pb-content__title {
   margin-bottom: 0;
 }
 
-body.hx-pg-about .apex-main .pb-sl-text--essay.pb-sl-text--essay h1.pb-content__title {
+body:is(.hx-pg-about, .hx-pg-page-about-this-design) .apex-main .pb-sl-text--essay.pb-sl-text--essay h1.pb-content__title {
   font-weight: 650;
 }
 
@@ -169,47 +169,47 @@ body.hx-pg-about .apex-main .pb-sl-text--essay.pb-sl-text--essay h1.pb-content__
   padding-inline: 0;
 }
 
-body:is(.hx-pg-article-bulk-runs, .hx-pg-home) .apex-main .pb-pattern--carousel-switchboard.pb-carousel .pb-image__desc p {
+body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix, .hx-pg-home) .apex-main .pb-pattern--carousel-switchboard.pb-carousel .pb-image__desc p {
   font-size: 1rem;
 }
 
-body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand {
+body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand {
   --vvj-raised: var(--apex-scheme-ink-light);
 
   max-width: none;
   padding: 0;
 }
 
-body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .flipbox-inner.flipbox-inner {
+body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .flipbox-inner.flipbox-inner {
   overflow: visible;
 }
 
-body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .flipbox-item.flipbox-item {
+body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .flipbox-item.flipbox-item {
   overflow: visible;
 }
 
-body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .vvj-media {
+body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .vvj-media {
   display: flex;
   align-items: flex-end;
   padding: 0 22px;
 }
 
-body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .vvj-title {
+body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .vvj-title {
   font-size: 1.45rem;
   font-weight: 650;
   line-height: 1.15;
 }
 
-body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .vvj-back-text {
+body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .vvj-back-text {
   font-size: 1.3rem;
 }
 
 @media (max-width: 47.99rem) {
-  body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .flipbox-inner.flipbox-inner {
+  body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .flipbox-inner.flipbox-inner {
     gap: 20px 0;
   }
 
-  body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .flipbox-item.flipbox-item {
+  body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-hand .flipbox-item.flipbox-item {
     flex-basis: 100%;
     height: 300px;
     margin: 0;
@@ -217,9 +217,15 @@ body:is(.hx-pg-article-bulk-runs, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg
 }
 
 @media (max-width: 61.99rem) {
-  body.hx-pg-article-bulk-runs .apex-main .pb-pattern--hero-keyline.pb-hero.pb-pattern:is(.hx-sc-hero-keyline, .hx-sc-hero-keyline *) .pb-svg svg {
+  body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .apex-main .pb-pattern--hero-keyline.pb-hero.pb-pattern:is(.hx-sc-hero-keyline, .hx-sc-hero-keyline *) .pb-svg svg {
+    /* The art keeps its own proportions on one column; 100% of an image row with no height collapsed it to 0px. */
     position: static;
-    height: 100%;
+    height: auto;
+  }
+
+  /* Its box joins the flow too, so the image row takes the art's height. */
+  body:is(.hx-pg-article-bulk-runs, .hx-pg-article-audit-streaming, .hx-pg-article-max-removed, .hx-pg-article-schedule-clock-fix) .apex-main .pb-pattern--hero-keyline.pb-hero.pb-pattern:is(.hx-sc-hero-keyline, .hx-sc-hero-keyline *) .pb-svg--art {
+    position: static;
   }
 }
 
@@ -287,18 +293,18 @@ body:is(.hx-pg-landing-platform, .hx-pg-listing-customers) .apex-main .paragraph
   content: none;
 }
 
-body:is(.hx-pg-landing-developers, .hx-pg-landing-platform, .hx-pg-landing-security, .hx-pg-project-parcels) .apex-main .pb-pattern--hero-masthead.pb-hero:is(.hx-sc-hero-masthead, .hx-sc-hero-masthead *) .pb-content__title {
+body:is(.hx-pg-landing-developers, .hx-pg-landing-platform, .hx-pg-landing-security, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-pattern--hero-masthead.pb-hero:is(.hx-sc-hero-masthead, .hx-sc-hero-masthead *) .pb-content__title {
   font-size: clamp(2.35rem, 5vw, 4.6rem);
   font-weight: 700;
 }
 
 @media (min-width: 48rem) {
-  body:is(.hx-pg-landing-developers, .hx-pg-landing-platform, .hx-pg-landing-security, .hx-pg-project-parcels) .apex-main .pb-pattern--hero-masthead .pb-hero__text-inner::before,
-  body:is(.hx-pg-landing-developers, .hx-pg-landing-platform, .hx-pg-landing-security, .hx-pg-project-parcels) .apex-main .pb-pattern--hero-masthead .pb-hero__text-inner::after {
+  body:is(.hx-pg-landing-developers, .hx-pg-landing-platform, .hx-pg-landing-security, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-pattern--hero-masthead .pb-hero__text-inner::before,
+  body:is(.hx-pg-landing-developers, .hx-pg-landing-platform, .hx-pg-landing-security, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-pattern--hero-masthead .pb-hero__text-inner::after {
     content: none;
   }
 
-  body:is(.hx-pg-landing-developers, .hx-pg-landing-platform, .hx-pg-landing-security, .hx-pg-project-parcels) .apex-main .pb-hero__action {
+  body:is(.hx-pg-landing-developers, .hx-pg-landing-platform, .hx-pg-landing-security, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-hero__action {
     margin-top: 0;
   }
 }
@@ -323,38 +329,38 @@ body.hx-pg-landing-developers .apex-main .pb-sl-links--contents.pb-sl-links.pb-s
   font-style: normal;
 }
 
-body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .paragraphs-bundles.pb-sl.pb-sl-slideshow--progress {
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .paragraphs-bundles.pb-sl.pb-sl-slideshow--progress {
   --pb-sl-prog-cap: 6.5rem;
 
   padding-inline: 0;
 }
 
-body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-workflows) .apex-main .pb-hero.pb-pattern--hero-aperture .pb-hero__text-inner > * {
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .pb-hero.pb-pattern--hero-aperture .pb-hero__text-inner > * {
   max-width: min(40rem, 100%);
 }
 
 @media (min-width: 48rem) {
-  body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-workflows) .apex-main .pb-hero.pb-pattern--hero-aperture .pb-hero__text-inner > * {
+  body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .pb-hero.pb-pattern--hero-aperture .pb-hero__text-inner > * {
     max-width: min(40rem, 44%);
   }
 }
 
 @media (max-width: 47.99rem) {
-  body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .paragraphs-bundles.pb-sl.pb-sl-slideshow--progress.pb-slideshow .pb-slideshow__slide > .pb-slideshow__slide-inner {
+  body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .paragraphs-bundles.pb-sl.pb-sl-slideshow--progress.pb-slideshow .pb-slideshow__slide > .pb-slideshow__slide-inner {
     padding-top: 64px;
   }
 
-  body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .pb-sl.pb-sl-slideshow--progress .pb-slideshow__slide-inner .pb-image__wrapper.pb-image__wrapper {
+  body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .pb-sl.pb-sl-slideshow--progress .pb-slideshow__slide-inner .pb-image__wrapper.pb-image__wrapper {
     border-radius: 0;
   }
 }
 
-body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .paragraphs-bundles.pb-slideshow.pb-sl.pb-sl-slideshow--progress.pb-sl-slideshow--progress .pb-ui-inner .pb-slideshow__stage > .pb-slideshow__nav .pb-nav__play.pb-nav__play {
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .paragraphs-bundles.pb-slideshow.pb-sl.pb-sl-slideshow--progress.pb-sl-slideshow--progress .pb-ui-inner .pb-slideshow__stage > .pb-slideshow__nav .pb-nav__play.pb-nav__play {
   inset: 1rem 8.5rem auto auto;
 }
 
 @media (max-width: 61.99875rem) {
-  body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-service-workflows) .apex-main .paragraphs-bundles.pb-slideshow.pb-sl.pb-sl-slideshow--progress .pb-ui-inner .pb-slideshow__stage > .pb-slideshow__nav.pb-slideshow__number {
+  body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab, .hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .apex-main .paragraphs-bundles.pb-slideshow.pb-sl.pb-sl-slideshow--progress .pb-ui-inner .pb-slideshow__stage > .pb-slideshow__nav.pb-slideshow__number {
     inset-inline: 0;
     inline-size: 100%;
     margin-inline: 0;
@@ -648,58 +654,58 @@ body.hx-pg-listing-integrations .apex-main .paragraphs-bundles.pb-sl-modal--guid
   text-align: start;
 }
 
-body.hx-pg-project-parcels .apex-main .pb-pattern--tabs-contents > .pb-ui-inner {
+body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-pattern--tabs-contents > .pb-ui-inner {
   padding: 0;
 }
 
-body.hx-pg-project-parcels .apex-main .pb-tabs.pb-pattern--tabs-contents .paragraph--type--simple-bundle .pb-content__title {
+body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-tabs.pb-pattern--tabs-contents .paragraph--type--simple-bundle .pb-content__title {
   margin-bottom: 14px;
   font-size: clamp(1.5rem, 2.2vw, 2rem);
 }
 
-body.hx-pg-project-parcels .apex-main .pb-tabs.pb-pattern--tabs-contents p {
+body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-tabs.pb-pattern--tabs-contents p {
   font-size: 1.2rem;
 }
 
-body.hx-pg-project-parcels .apex-main .pb-tabs.pb-pattern--tabs-contents .pb-image__wrapper {
+body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-tabs.pb-pattern--tabs-contents .pb-image__wrapper {
   display: block;
   height: 100%;
 }
 
 @media (max-width: 61.99rem) {
-  body.hx-pg-project-parcels .apex-main .pb-tabs.pb-pattern--tabs-contents .pb-tabs__tab.pb-ui-btn {
+  body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-tabs.pb-pattern--tabs-contents .pb-tabs__tab.pb-ui-btn {
     font-size: 1.2rem;
   }
 }
 
-body.hx-pg-project-parcels .apex-main .pb-sl-cards--pair .pb-card__image .pb-svg svg {
+body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-sl-cards--pair .pb-card__image .pb-svg svg {
   display: block;
   width: 100%;
   height: auto;
 }
 
-body.hx-pg-project-parcels .apex-main .pb-tabs.pb-pattern--tabs-contents .paragraph--type--simple-bundle p {
+body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-tabs.pb-pattern--tabs-contents .paragraph--type--simple-bundle p {
   font-size: 1.3rem;
 }
 
 @media (min-width: 68.75rem) {
-  body.hx-pg-project-parcels .apex-main .paragraphs-bundles.pb-tabs.pb-pattern--tabs-contents .pb-tabs__tabset.pb-u-vertical-tabs.pb-ui-row > .pb-tabs__tablist.pb-tabs__tablist {
+  body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .paragraphs-bundles.pb-tabs.pb-pattern--tabs-contents .pb-tabs__tabset.pb-u-vertical-tabs.pb-ui-row > .pb-tabs__tablist.pb-tabs__tablist {
     position: static;
     align-self: stretch;
   }
 
-  body.hx-pg-project-parcels .apex-main .pb-tabs.pb-pattern--tabs-contents .pb-tabs__tablist > button.pb-tabs__tab {
+  body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .pb-tabs.pb-pattern--tabs-contents .pb-tabs__tablist > button.pb-tabs__tab {
     flex: 1;
     align-items: center;
   }
 
-  body.hx-pg-project-parcels .apex-main .paragraphs-bundles.pb-tabs.pb-pattern--tabs-contents .pb-tabs__tabset.pb-u-vertical-tabs.pb-ui-row > .pb-tabs__tablist.pb-ui-bar {
+  body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .paragraphs-bundles.pb-tabs.pb-pattern--tabs-contents .pb-tabs__tabset.pb-u-vertical-tabs.pb-ui-row > .pb-tabs__tablist.pb-ui-bar {
     display: flex;
     align-self: stretch;
     height: auto;
   }
 
-  body.hx-pg-project-parcels .apex-main .paragraphs-bundles.pb-tabs.pb-pattern--tabs-contents .pb-tabs__tablist.pb-ui-bar > button.pb-ui-btn {
+  body:is(.hx-pg-project-parcels, .hx-pg-project-payments, .hx-pg-project-research-lab) .apex-main .paragraphs-bundles.pb-tabs.pb-pattern--tabs-contents .pb-tabs__tablist.pb-ui-bar > button.pb-ui-btn {
     flex: 1 1 0;
     align-content: center;
   }
