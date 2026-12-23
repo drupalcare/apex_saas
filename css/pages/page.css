@@ -1,0 +1,125 @@
+/**
+ * @file
+ * APEX Saas: Basic pages (legal, policy, sitemap and other plain pages).
+ */
+
+/* Site map. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content {
+  columns: 3 19rem;
+  column-gap: 3rem;
+  padding-inline: clamp(16px, 3vw, 40px);
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text {
+  column-span: all;
+  padding-inline: 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl .pb-ui-inner > .pb-content__full {
+  padding-inline: 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links {
+  break-inside: avoid;
+  padding-block: 0 2rem;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links .pb-content__title {
+  margin-block: 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links .pb-link-section a {
+  font-size: 1.125rem;
+}
+
+/* Site map lists: the contents pattern sets two columns inside each list; reset to one. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links .pb-content__full {
+  columns: auto;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links .pb-content__title {
+  column-span: none;
+  break-after: avoid;
+  line-height: 1.12;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links .pb-link-section {
+  padding-block: calc(0.5625rem + 0.21vw);
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content {
+  padding-block-end: clamp(2.5rem, 2rem + 2vw, 4rem);
+}
+
+/* Past incidents run along one dotted line. */
+.apex-page .apex-main .hx-pg-page-status .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple ol {
+  display: grid;
+  gap: 28px 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.apex-page .apex-main .hx-pg-page-status .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple ol > li {
+  position: relative;
+  margin: 0;
+  padding: 22px 16px 0 0;
+  border-block-start: 2px dashed;
+  font-weight: 700;
+}
+
+.apex-page .apex-main .hx-pg-page-status .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple ol > li::before {
+  position: absolute;
+  content: "";
+  border-radius: 50%;
+  inset-block-start: -6px;
+  inset-inline-start: 0;
+  inline-size: 10px;
+  block-size: 10px;
+}
+
+.apex-page .apex-main .hx-pg-page-status .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple ol > li > p {
+  margin-block: 4px 0;
+  font-weight: 400;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-page-status .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple ol {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Past incidents run along one dotted line. */
+.apex-page .apex-main .hx-pg-page-status .paragraphs-bundles.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset {
+  padding-inline: clamp(16px, 2.8vw, 40px);
+}
+
+/* Site map: the title has no frame and starts on the page margin. */
+body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  padding-block-start: 48px;
+  border: 0;
+}
+
+body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro :is(.pb-ui-inner, .pb-content__full, .pb-content__title, p, div) {
+  margin-inline: 0;
+  padding-inline: 0;
+  border: 0;
+}
+/* Guide, phone: section rhythm. */
+@media (min-width: 62rem) {
+  body.hx-pg-page-retries-and-backoff .apex-page .apex-main .pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked {
+    padding: 24px 40px 96px;
+  }
+}
+
+/* Guide, phone: section rhythm. */
+body.hx-pg-page-retries-and-backoff .apex-page .apex-main .pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked .pb-col-left .pb-content__title.pb-content__title {
+  font-size: 1.125rem;
+}
+
+@media (max-width: 61.99rem) {
+  body.hx-pg-page-retries-and-backoff .apex-page .apex-main .pb-sl.pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked {
+    padding-block: 24px 56px;
+  }
+}

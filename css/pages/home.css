@@ -1,0 +1,484 @@
+/**
+ * @file
+ * APEX Saas: The home page.
+ */
+
+/* The 3D showcase title reads --apex-text-4xl, and only that title does. */
+.hx-pg-home .hx-sc-features-two-columns-facing .pb-ui-inner h2,
+.hx-pg-home .hx-sc-band-carousel-switchboard .pb-ui-inner h2,
+.hx-pg-home .hx-sc-prose-simple .pb-ui-inner h2 {
+  color: var(--r-heading);
+}
+/* Same specificity as Paragraphs Bundles' two-column grid, which wins at this width otherwise. */
+@media (min-width: 62rem) {
+  .hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-layout.pb-layout.pb__992 .pb-two-columns.pb-two-columns--l4-l8 {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(32px, 5vw, 80px);
+  }
+}
+
+/* Specific enough to beat pb-sl-two-col's base paragraph size. */
+.hx-pg-home.node .paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-layout .hx-it-content-home-band-board-i1 .field--name-pb-content-body > p:first-of-type {
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+/* Same specificity as Paragraphs Bundles' two-column grid, which wins at this width otherwise. */
+@media (min-width: 62rem) {
+  .hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-layout.pb-layout.pb__992 .pb-two-columns.pb-two-columns--l6-l6 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(32px, 5vw, 80px);
+  }
+}
+
+/* The 3D fan: the words stand beside it on desktop. */
+.hx-pg-home.node .paragraphs-bundles.pb-sl-carousel-3d--showcase.hx-sc-gallery-carousel-three-d-showcase .pb-3d-carousel__slide:is(.pb-is-active + * + * + *, :has(+ * + * + .pb-is-active)) {
+  visibility: hidden;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home.node .paragraphs-bundles.pb-sl-carousel-3d--showcase.hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel {
+    display: grid;
+    grid-template-rows: 1fr auto auto 1fr;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 9fr);
+    column-gap: 32px;
+    text-align: start;
+    padding-inline: max(40px, (100% - 1440px) / 2);
+  }
+
+  .hx-pg-home.node .paragraphs-bundles.pb-sl-carousel-3d--showcase.hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel > :is(.pb-content__title, .pb-content__lede) {
+    text-align: start;
+    margin-inline: 0;
+  }
+
+  .hx-pg-home.node .paragraphs-bundles.pb-sl-carousel-3d--showcase.hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel > :is(.pb-content__title, .pb-content__lede) :is(.apex-field, .field, p) {
+    text-align: start;
+    margin-inline: 0;
+  }
+
+  .hx-pg-home.node .paragraphs-bundles.pb-sl-carousel-3d--showcase.hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel > .pb-content__title {
+    grid-row: 2;
+  }
+
+  .hx-pg-home.node .paragraphs-bundles.pb-sl-carousel-3d--showcase.hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel > .pb-content__lede {
+    grid-row: 3;
+  }
+
+  .hx-pg-home.node .paragraphs-bundles.pb-sl-carousel-3d--showcase.hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel > .pb-ui-inner {
+    grid-row: 1 / -1;
+    grid-column: 2;
+    width: 100%;
+  }
+
+  .hx-pg-home.node .paragraphs-bundles.pb-sl-carousel-3d--showcase.hx-sc-gallery-carousel-three-d-showcase.pb-3d-carousel .pb-3d-carousel__ring {
+    margin-block: -72px;
+  }
+}
+
+/* The 3D fan: the words stand beside it on desktop. */
+.hx-pg-home.node .hx-sc-features-two-columns-layout .vvj-pattern.vvjf.vvj-pattern--vvjf-board {
+  padding: 0;
+}
+
+/* Plans: three columns, the middle one wider. */
+.hx-pg-home.node .paragraphs-bundles.hx-sc-features-grid-tiers .pb-grid__wrapper[class*="col-"] {
+  grid-template-columns: 1fr 1.12fr 1fr;
+  align-items: center;
+  margin-block-start: 44px;
+  gap: 0;
+}
+
+@media (max-width: 61.9988rem) {
+  .hx-pg-home.node .paragraphs-bundles.hx-sc-features-grid-tiers .pb-grid__wrapper[class*="col-"] {
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 38.75rem) {
+  .hx-pg-home.node .paragraphs-bundles.hx-sc-features-grid-tiers .pb-grid__wrapper[class*="col-"] {
+    grid-template-columns: 1fr;
+    gap: var(--apex-px16);
+  }
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home .paragraphs-bundles.pb-hero.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full {
+    margin-inline: 0;
+    inline-size: auto;
+    max-inline-size: none;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.pb-hero.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-wrapper {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    justify-content: center;
+    inline-size: auto;
+    block-size: auto;
+    padding-inline: 0;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-hero.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
+    grid-template-rows: minmax(0, 1fr);
+    align-content: stretch;
+    padding-inline: var(--apex-region-padding-inline, 40px);
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-hero.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+    padding-inline: 0;
+  }
+}
+
+/* The accordion sits flush in its column. */
+.hx-pg-home.node .hx-sc-features-two-columns-layout .vvj-pattern.vvja.vvj-pattern--vvja-faq {
+  padding: 0;
+}
+
+.hx-pg-home.node .hx-sc-features-two-columns-layout .vvj-pattern.vvja.vvj-pattern--vvja-faq .vvja-button {
+  padding-block: 14px;
+}
+
+.hx-pg-home.node .hx-sc-features-two-columns-layout dl {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  column-gap: 16px;
+}
+
+.hx-pg-home.node .hx-sc-features-two-columns-layout dl > dt,
+.hx-pg-home.node .hx-sc-features-two-columns-layout dl > dd {
+  margin: 0;
+  padding-block: 16px;
+}
+
+/* Outside any layer, because Paragraphs Bundles styles these footer lines outside any layer. */
+.hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel {
+  padding-block: 0;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel .hero-bundle-inner {
+    min-block-size: min(720px, calc(100vh - 122px));
+  }
+}
+
+/* Outside any layer, because Paragraphs Bundles styles these footer lines outside any layer. */
+.hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-facing {
+  padding-block: clamp(32px, 3.4vw, 50px) clamp(40px, 4.4vw, 64px);
+}
+
+.hx-pg-home .hx-sc-features-two-columns-facing .pb-content__full > h2 {
+  margin-block-end: 40px;
+}
+
+.hx-pg-home .hx-sc-features-two-columns-facing .pb-two-columns {
+  overflow: hidden;
+  border-radius: 16px;
+  gap: 0;
+}
+
+.hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-facing .pb-layout-col__content > .paragraphs-bundles {
+  padding: 0;
+}
+
+/* Higher than pb-sl-two-col.css's title size and the --facing list rule. */
+.hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-facing .pb-layout-col__content h3.pb-content__title {
+  margin: 0 0 26px;
+  font-size: clamp(1.8rem, 1.2rem + 2vw, 2.75rem);
+}
+
+.hx-pg-home .hx-sc-features-two-columns-facing .pb-layout-col__content .field--name-pb-content-body ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hx-pg-home .hx-sc-features-two-columns-facing .pb-layout-col__content li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-block-size: 76px;
+  margin: 0;
+  padding: 8px 18px;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 2px var(--r-border);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+@media (max-width: 61.9988rem) {
+  .hx-pg-home .hx-sc-features-two-columns-facing .pb-layout-col__content .field--name-pb-content-body ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Higher than pb-sl-two-col.css's title size and the --facing list rule. */
+.hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-facing > .pb-ui-inner > .pb-content__full,
+.hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-grid-tiers > .pb-ui-inner > .pb-content__full {
+  max-inline-size: 1520px;
+}
+
+.hx-pg-home.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-facing .pb-layout-col__content .pb-ui-inner.pb-simple__inner {
+  padding: 0;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home .paragraphs-bundles.hx-sc-tabs-signal .pb-tabs__panels > .pb-tabs__panel {
+    flex-direction: row;
+    align-items: center;
+    gap: 48px;
+  }
+
+  .hx-pg-home .paragraphs-bundles.hx-sc-tabs-signal .pb-tabs__panels > .pb-tabs__panel > .paragraphs-bundles {
+    flex: 1 1 0;
+    min-inline-size: 0;
+  }
+
+  .hx-pg-home .paragraphs-bundles.hx-sc-tabs-signal .pb-tabs__panels > .pb-tabs__panel > .paragraphs-bundles.pb-image {
+    flex-grow: 1.35;
+  }
+}
+
+/* Higher than pb-sl-two-col.css's title size and the --facing list rule. */
+.hx-pg-home.node .hx-sc-features-two-columns-layout .pb-col-right .paragraphs-bundles.pb-tabs {
+  padding-block: 59px 68px;
+}
+
+.hx-pg-home.node .hx-sc-features-two-columns-layout .pb-col-right .pb-tabs__tab {
+  padding-block: 12px;
+}
+
+.hx-pg-home.node .hx-sc-features-two-columns-layout .pb-col-right .pb-tabs__panels > .pb-tabs__panel {
+  padding-block: 32px;
+}
+
+.hx-pg-home.node .hx-sc-features-two-columns-layout .pb-col-right .pb-tabs__panel pre {
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  line-height: 28px;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-signal,
+.hx-pg-home.node .hx-sc-features-two-columns-layout .pb-col-right .paragraphs-bundles.pb-tabs {
+  --apex-text-xs: 0.875rem;
+  --apex-text-base: clamp(0.875rem, 0.838rem + 0.1852vw, 1rem);
+  --apex-text-lg: clamp(0.96rem, 0.8741rem + 0.4296vw, 1.25rem);
+  --apex-text-xl: clamp(1.152rem, 1.0304rem + 0.6081vw, 1.5625rem);
+  --apex-text-2xl: clamp(1.3824rem, 1.2133rem + 0.8455vw, 1.9531rem);
+  --apex-text-3xl: clamp(1.6589rem, 1.427rem + 1.1593vw, 2.4414rem);
+  --apex-text-4xl: clamp(1.9907rem, 1.6763rem + 1.572vw, 3.0518rem);
+}
+
+/* PB's tabs text rule is more specific than the panel and tab padding above, so they are restated one step higher. */
+.hx-pg-home.hx-pg-home.node .hx-sc-features-two-columns-layout .pb-col-right .pb-sl .pb-tabs__panels > .pb-tabs__panel {
+  position: relative;
+  padding: 32px;
+}
+
+.hx-pg-home.hx-pg-home.node .hx-sc-features-two-columns-layout .pb-col-right .pb-sl .pb-tabs__tablist .pb-tabs__tab {
+  padding-block: 12px;
+}
+
+.hx-pg-home.hx-pg-home.node .hx-sc-features-two-columns-layout .pb-col-right .pb-tabs__panel .apex-saas-code-copy {
+  position: absolute;
+  inset-block-start: 4px;
+  inset-inline-end: 4px;
+  margin: 0;
+}
+/* An empty label field prints an empty pill. */
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3) {
+    padding-block-end: 3.5rem;
+  }
+}
+
+/* Buttons. */
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .field--name-pb-content-link a,
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .field--name-pb-content-link a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5em 1.45em;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 650;
+  min-block-size: 52px;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .field--name-pb-content-link a {
+  inline-size: 100%;
+}
+
+/* One request: ruled rows on the left, the code on a dark card. */
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.pb-tabs) dl > div {
+  padding-block: 16px;
+  border-block-start: 1px solid;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.pb-tabs) .pb-col-right .pb-tabs {
+  padding: 48px 24px;
+  border-radius: 16px;
+}
+
+/* Your code stays: two facing panels with a slanted join. */
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-two-columns.pb-two-columns {
+  overflow: hidden;
+  gap: 0;
+  border-radius: 16px;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-simple {
+  block-size: 100%;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-layout-col__content .pb-simple__inner.pb-simple__inner {
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: 100%;
+  margin: 0;
+  padding: clamp(32px, 4.4vw, 64px);
+  border: 0;
+  border-radius: 0;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing li {
+  min-block-size: 76px;
+  padding: 8px 18px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+@media (min-width: 48rem) {
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-col-left .pb-layout-col__content .pb-simple__inner.pb-simple__inner {
+    padding-inline-end: 84px;
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-col-right {
+    inline-size: calc(100% + 85px);
+    margin-inline-start: -85px;
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-col-right .pb-layout-col__content .pb-simple__inner.pb-simple__inner {
+    padding-inline-start: calc(clamp(32px, 4.4vw, 64px) + 84px);
+    clip-path: polygon(84px 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+/* Six kinds of teams: words on the left, the cards fill the rest. */
+@media (min-width: 62rem) {
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-gallery-carousel-three-d-showcase.hx-sc-gallery-carousel-three-d-showcase {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 9fr);
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-gallery-carousel-three-d-showcase.hx-sc-gallery-carousel-three-d-showcase > .pb-3d-carousel__inner.pb-content__full {
+    justify-self: center;
+    margin-inline: auto;
+  }
+}
+
+/* Plans: one card of three with the middle one raised. */
+@media (min-width: 48rem) {
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .pb-grid__wrapper > :first-child,
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .pb-grid__wrapper > :first-child > .pb-ui-inner {
+    border-start-start-radius: 16px;
+    border-end-start-radius: 16px;
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .pb-grid__wrapper > :nth-child(2),
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .pb-grid__wrapper > :nth-child(2) > .pb-ui-inner {
+    border-radius: 16px;
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .pb-grid__wrapper > :last-child,
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .pb-grid__wrapper > :last-child > .pb-ui-inner {
+    border-start-end-radius: 16px;
+    border-end-end-radius: 16px;
+  }
+}
+
+/* Closing band buttons. */
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .field--name-pb-content-body a {
+  border-radius: 10px;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard {
+    inline-size: calc(100% - 80px);
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.pb-tabs) dl > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.pb-tabs) pre,
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.pb-tabs) pre code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-image__desc {
+    display: block;
+    opacity: 1;
+  }
+}
+
+/* Phones: the toolkit cards keep their sentence, and the hero its width. */
+@media (max-width: 61.99rem) {
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full {
+    margin-inline: 0;
+  }
+}
+
+/* Tablets: the pattern lays the words over the drawing; here they stack, words first. */
+@media (min-width: 48rem) and (max-width: 61.99rem) {
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
+    display: flex;
+    flex-direction: column;
+    block-size: auto;
+  }
+
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full {
+    order: 2;
+    min-block-size: 0;
+    block-size: 600px;
+  }
+
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-wrapper {
+    position: static;
+    flex-shrink: 0;
+    inline-size: auto;
+    block-size: auto;
+  }
+
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+    position: static;
+    inset: auto;
+    margin: 0;
+    transform: none;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: auto;
+    max-block-size: none;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .hero-bundle-inner {
+    display: flex;
+    flex-direction: column;
+  }
+
+  body.hx-pg-home .apex-main .node__content .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-u-image-full {
+    order: 2;
+  }
+}

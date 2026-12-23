@@ -1,0 +1,159 @@
+/**
+ * @file
+ * APEX Saas: Listing pages: a list of records.
+ */
+
+/* Customers team cards: the 4/5 scene uses min-height, because the per-paragraph id rule fixes the height at 320px. */
+@media (min-width: 62rem) {
+  .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box > .pb-ui-inner > .pb-content__full {
+    container-type: inline-size;
+  }
+
+  .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__scene.pb-3d-flip-box__scene {
+    min-height: 125cqw;
+  }
+
+  .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__front .pb-image__wrapper.pb-image__wrapper.pb-image__wrapper {
+    block-size: calc(100% - 50px);
+  }
+
+  .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__front :is(.pb-svg, .pb-svg svg) {
+    height: 100%;
+  }
+
+  .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__back.pb-3d-flip-box--flip-y {
+    display: grid;
+    align-content: center;
+  }
+
+  .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__back :is(p, a) {
+    font-size: 1.25rem;
+    line-height: 1.5;
+  }
+
+  .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__front .pb-content__title {
+    font-size: 1.2rem;
+    padding-block: 0.75rem;
+  }
+
+  .hx-pg-listing-customers .pb-sl.pb-sl.pb-sl.hx-sc-features-grid-flip-boxes,
+  .hx-pg-listing-customers .pb-sl.pb-sl.pb-sl.hx-sc-rows-views-latest {
+    padding-block: 5.94rem;
+  }
+
+  .hx-pg-listing-customers .pb-sl.hx-sc-features-grid-flip-boxes .pb-grid__wrapper,
+  .hx-pg-listing-customers .pb-sl.hx-sc-rows-views-latest .view-content {
+    gap: 1rem;
+  }
+
+  .hx-pg-listing-customers .pb-sl.hx-sc-features-grid-flip-boxes .pb-content__title:is(h2),
+  .hx-pg-listing-customers .pb-sl.hx-sc-rows-views-latest .pb-content__title:is(h2) {
+    margin-block-end: 2.16rem;
+  }
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box > .pb-ui-inner > .pb-content__full {
+    container-type: inline-size;
+  }
+
+  .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__scene.pb-3d-flip-box__scene {
+    min-height: 125cqw;
+  }
+
+  .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__front .pb-image__wrapper.pb-image__wrapper.pb-image__wrapper {
+    block-size: calc(100% - 50px);
+  }
+
+  .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__front :is(.pb-svg, .pb-svg svg) {
+    height: 100%;
+  }
+
+  .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__back.pb-3d-flip-box--flip-y {
+    display: grid;
+    align-content: center;
+  }
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+.apex-page .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail {
+  padding-block-end: 1rem;
+}
+
+.apex-page .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail {
+  padding-block-start: 2rem;
+}
+
+.apex-page .hx-pg-listing-changelog .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog {
+  padding-block-start: 4.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+  .apex-page .hx-pg-listing-changelog .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline {
+    padding-block-end: 1.5rem;
+  }
+
+  .apex-page .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail {
+    padding-block-end: 2rem;
+  }
+
+  .apex-page .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row {
+    padding-block-start: 3rem;
+  }
+
+  .apex-page .hx-pg-listing-changelog .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog {
+    padding-block-start: 8rem;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail {
+    padding-inline: clamp(16px, 2.8vw, 40px);
+  }
+
+  .apex-page .apex-main .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail > .pb-ui-inner,
+  .apex-page .apex-main .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail > .pb-ui-inner > .pb-content__full {
+    padding-inline: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row {
+    padding: 64px 40px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-two-columns {
+    column-gap: 72px;
+  }
+}
+
+/* Integrations: ruled facts beside the drawing. */
+.apex-page .apex-main .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .field--name-pb-content-body > p:nth-of-type(2) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-block: 20px 28px;
+}
+
+.apex-page .apex-main .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .field--name-pb-content-body > p:nth-of-type(2) > a {
+  padding: 10px 24px;
+  text-decoration: none;
+  border: 2px solid;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.apex-page .apex-main .hx-pg-listing-integrations .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .field--name-pb-content-body > h3 {
+  padding-block-start: 20px;
+  border-block-start: 1px solid;
+}
+
+/* Changelog: the kind of change is a small chip. */
+.apex-page .apex-main .hx-pg-listing-changelog .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog .views-row > .views-field-apex-category > .field-content {
+  inline-size: fit-content;
+  padding: 2px 12px;
+  border-radius: 99px;
+}
+
+/* Site map: the title has no frame and starts on the page margin. */
+body .apex-page .apex-main .hx-pg-listing-customers .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__scene.pb-3d-flip-box__scene {
+  max-block-size: 125cqw;
+}

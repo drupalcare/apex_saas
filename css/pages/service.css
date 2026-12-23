@@ -1,0 +1,49 @@
+/**
+ * @file
+ * APEX Saas: Service and programme pages.
+ */
+
+/* An empty label field prints an empty pill. */
+.apex-page :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
+  padding-block-start: 10rem;
+}
+/* Pricing: the questions card at the left, the questions beside it. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-inner.pb-hero__text-inner {
+    padding-inline: 0;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
+    padding-block-start: 0;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__action > .pb-hero__button {
+    padding: 12px 24px;
+    border-radius: 8px;
+  }
+}
+
+/* Service opening: the drawing runs to the right edge of the screen. */
+.apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
+  padding: 0;
+}
+
+.apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-wrapper {
+  padding-inline: clamp(16px, 2.8vw, 40px);
+}
+
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
+    margin-inline: -16px;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full {
+    inline-size: 100%;
+    aspect-ratio: 5 / 3;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-workflows, .hx-pg-service-audit-logs, .hx-pg-service-concurrency-limits, .hx-pg-service-dead-letter-queue, .hx-pg-service-durable-queues, .hx-pg-service-idempotency-keys, .hx-pg-service-schedules) .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full .pb-svg > svg {
+    inline-size: 100%;
+    block-size: 100%;
+  }
+}

@@ -1,0 +1,61 @@
+/**
+ * @file
+ * APEX Saas: Guides and how-to pages.
+ */
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps {
+  padding-block-start: 9rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps,
+  .apex-page .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+    padding-block-start: 10rem;
+  }
+
+  body.hx-pg-guide-quickstart .apex-page .apex-main .pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked {
+    padding: 24px 40px 96px;
+  }
+}
+
+/* Four tools: the drawing fills the card above its name. */
+body.hx-pg-guide-quickstart .apex-page .apex-main .pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked .pb-col-left .pb-content__title.pb-content__title {
+  font-size: 1.125rem;
+}
+
+.apex-page .apex-main .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
+  padding-block: 96px 0;
+}
+
+.apex-page .apex-main .hx-pg-guide-quickstart :is(.paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps, .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links) {
+  padding-block: 36px 96px;
+}
+
+.apex-page .apex-main .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
+  padding-block: 36px 96px;
+}
+
+.apex-page .apex-main .hx-pg-guide-quickstart .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+  padding-inline: clamp(16px, 2.8vw, 40px);
+}
+/* Ruled openings on a narrow screen: the drawing shows under the words. */
+@media (max-width: 61.99rem) {
+  body.hx-pg-guide-quickstart .apex-page .apex-main .pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked {
+    padding-block: 24px 64px;
+  }
+
+  body.hx-pg-guide-quickstart .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
+    padding-block-start: 56px;
+  }
+
+  body.hx-pg-guide-quickstart .apex-page .apex-main .pb-sl.pb-sl.pb-sl.paragraphs-bundles.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked.hx-sc-features-two-columns-docked {
+    padding-block-end: 56px;
+  }
+
+  body.hx-pg-guide-quickstart .apex-page .apex-main .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps,
+  body.hx-pg-guide-quickstart .apex-page .apex-main .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  body.hx-pg-guide-quickstart .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
+    padding-block: 20px 56px;
+  }
+}

@@ -8,6 +8,16 @@ global:
       css/pb/highlight-alert.css: {}
       css/pb/patterns.css: {}
       css/pb/sections.css: {}
+      css/pages/contact.css: {}
+      css/pages/error.css: {}
+      css/pages/guide.css: {}
+      css/pages/home.css: {}
+      css/pages/landing.css: {}
+      css/pages/listing.css: {}
+      css/pages/page.css: {}
+      css/pages/project.css: {}
+      css/pages/search.css: {}
+      css/pages/service.css: {}
       css/pb/page-title.css: {}
       css/regions/footer.css: {}
       css/regions/breadcrumb.css: {}

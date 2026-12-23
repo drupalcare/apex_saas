@@ -1,0 +1,432 @@
+/**
+ * @file
+ * APEX Saas: Landing pages: one topic, sector or campaign each.
+ */
+
+/* Customers team cards: the 4/5 scene uses min-height, because the per-paragraph id rule fixes the height at 320px. */
+.hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead {
+  --r-background: #3449de;
+  --r-text: #fff;
+  --r-heading: #fff;
+  --r-border: #8180db;
+  --r-link: #fff;
+  --r-link-hover: #fff;
+  --r-button-background: #fff;
+  --r-button-text: #3449de;
+
+  color: #fff;
+  background-color: #3449de;
+}
+
+.hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead .hero-bundle-inner {
+  display: block;
+  background: none;
+  padding-inline: 2.5rem;
+}
+
+.hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead .pb-u-image-full.pb-ui-row {
+  width: 100%;
+  aspect-ratio: 3 / 1;
+}
+
+.hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead .pb-hero__text-wrapper {
+  padding-inline: 0;
+}
+
+.hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead .pb-hero__text-inner {
+  padding: 1.5rem 0 3rem;
+}
+
+.hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead .pb-hero__text-inner h1.pb-content__title {
+  color: #fff;
+  font-size: clamp(2.35rem, 5vw, 4.6rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead .pb-hero__text-inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+
+  .hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead .pb-hero__text-inner > .pb-content__title {
+    grid-column: 1 / -1;
+  }
+
+  .hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead .pb-hero__action {
+    margin-block: 0;
+  }
+}
+
+/* Customers team cards: the 4/5 scene uses min-height, because the per-paragraph id rule fixes the height at 320px. */
+.hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead .pb-hero__text-wrapper.pb-content__full.pb-content__full {
+  padding-inline: 0;
+}
+
+.hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead .pb-hero__text-inner p:not(.pb-hero__action) {
+  font-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+}
+
+.hx-pg-landing-platform .paragraphs-bundles.pb-hero.hx-sc-hero-masthead a.button.pb-hero__button {
+  min-height: 3.25rem;
+  padding: 0.5em 1.45em;
+  text-decoration: none;
+  color: #3449de;
+  border-radius: 0.625rem;
+  background: #fff;
+  font-size: 1.125rem;
+  font-weight: 650;
+}
+
+.hx-pg-landing-platform .paragraphs-bundles.hx-sc-band-slideshow-ledger .pb-slideshow__wrap-inner.pb-slideshow__wrap-inner {
+  padding-inline: 2.5rem;
+}
+
+.hx-pg-landing-platform .paragraphs-bundles.hx-sc-band-slideshow-ledger .pb-content__full.pb-content__full {
+  padding-inline: 0;
+}
+
+.hx-pg-landing-platform .paragraphs-bundles.hx-sc-band-slideshow-ledger .pb-slideshow__stage.pb-slideshow__stage {
+  margin-inline: 0;
+  max-width: none;
+  inline-size: 100%;
+}
+
+.hx-pg-landing-platform .hx-sc-rows-vvjt-contents {
+  --r-background: #121517;
+  --r-text: #e4e6f2;
+  --r-heading: #fff;
+  --r-border: #3d4150;
+  --r-link: #a9b0ff;
+
+  color: #e4e6f2;
+  background-color: #121517;
+}
+
+.hx-pg-landing-platform .hx-sc-rows-vvjt-contents .pb-content__title:is(h2) {
+  color: #fff;
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+  padding-block-start: 1rem;
+}
+
+.apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
+.apex-page .hx-pg-landing-security .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
+  padding-block-start: 5rem;
+}
+
+.apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
+  padding-block-start: 5.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-landing-platform .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+    padding-block-start: 0;
+  }
+
+  .apex-page .hx-pg-landing-developers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
+  .apex-page .hx-pg-landing-security .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
+    padding-block-start: 8.5rem;
+  }
+}
+
+/* The module clamps this title to two lines; the step text must show in full. */
+.apex-page .hx-pg-landing-security.hx-pg-landing-security .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-ui-bar.pb-tabs__tablist > .pb-ui-btn.pb-tabs__tab > span {
+  font-size: clamp(1.125rem, 1.0971rem + 0.114vw, 1.2rem);
+}
+/* Pricing: the questions card at the left, the questions beside it. */
+@media (min-width: 62rem) {
+  body.hx-pg-landing-pricing .apex-page .apex-main .node__content.node__content {
+    display: grid;
+    grid-template-columns: minmax(0, 458px) minmax(0, 1fr);
+  }
+
+  body.hx-pg-landing-pricing .apex-page .apex-main .node__content.node__content > * {
+    grid-column: 1 / -1;
+    min-inline-size: 0;
+  }
+
+  body.hx-pg-landing-pricing .apex-page .apex-main .node__content.node__content > :nth-child(9) {
+    grid-row: 6 / span 3;
+    margin: 0;
+    padding-block: 96px;
+    padding-inline: 500px 40px;
+  }
+
+  body.hx-pg-landing-pricing .apex-page .apex-main .node__content.node__content > :is(:nth-child(6), :nth-child(7), :nth-child(8)) {
+    position: relative;
+    z-index: 1;
+    grid-column: 1;
+    margin: 0;
+    margin-inline-start: 40px;
+    padding-inline: 0;
+  }
+
+  body.hx-pg-landing-pricing .apex-page .apex-main .node__content.node__content > :nth-child(6) {
+    grid-row: 6;
+    margin-block-start: 96px;
+    padding-block: 32px 24px;
+    border-radius: 16px 16px 0 0;
+  }
+
+  body.hx-pg-landing-pricing .apex-page .apex-main .node__content.node__content > :nth-child(7) {
+    grid-row: 7;
+  }
+
+  body.hx-pg-landing-pricing .apex-page .apex-main .node__content.node__content > :nth-child(7) .pb-content__full {
+    padding-inline: 0;
+  }
+
+  body.hx-pg-landing-pricing .apex-page .apex-main .node__content.node__content > :nth-child(8) {
+    grid-row: 8;
+    align-self: start;
+    margin-block-end: 96px;
+    padding-block: 24px 40px;
+    border-radius: 0 0 16px 16px;
+  }
+
+  body.hx-pg-landing-pricing .apex-page .apex-main .node__content.node__content > :nth-child(6) {
+    padding-block-start: 0;
+  }
+
+  body.hx-pg-landing-pricing .apex-page .apex-main .node__content.node__content > :nth-child(8) a {
+    display: inline-block;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+  }
+}
+
+/* Pricing: the questions card at the left, the questions beside it. */
+.apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+  padding-block: 0 24px;
+  padding-inline: 0;
+}
+
+.apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead .hero-bundle-inner {
+  display: block;
+  padding-inline: clamp(16px, 2.8vw, 40px);
+}
+
+.apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full.pb-ui-row {
+  inline-size: 100%;
+  aspect-ratio: 3 / 1;
+}
+
+.apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-wrapper.pb-content__full {
+  padding-inline: 0;
+}
+
+.apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner {
+  padding: 24px 0 0;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner > .pb-content__title {
+    grid-column: 1 / -1;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__action {
+    margin-block: 0;
+  }
+
+  /* Questions: a colored card at the left, the list at the right. */
+  body:is(.hx-pg-landing-developers, .hx-pg-landing-security) .apex-page .apex-main .node__content.node__content {
+    display: grid;
+    grid-template-columns: 458px minmax(0, 1fr);
+  }
+
+  body:is(.hx-pg-landing-developers, .hx-pg-landing-security) .apex-page .apex-main .node__content.node__content > * {
+    grid-column: 1 / -1;
+    min-inline-size: 0;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) {
+    grid-column: 1;
+    margin-block: 96px;
+    margin-inline: 40px 0;
+    padding: 40px;
+    border-radius: 16px;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) .pb-content__full {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding-inline: 0;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) .field--name-pb-content-body {
+    margin-block: auto 0;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) .field--name-pb-content-link {
+    margin-block-start: 20px;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) .field--name-pb-content-link > a {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 24px;
+    text-decoration: none;
+    border-radius: 10px;
+    min-block-size: 48px;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) :is(.paragraphs-bundles.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq, .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq) {
+    grid-column: 2;
+    padding-block: 96px;
+    padding-inline: 72px 40px;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) :is(.paragraphs-bundles.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq, .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq) .pb-content__full {
+    inline-size: 100%;
+    max-inline-size: none;
+    padding-inline: 0;
+  }
+}
+
+/* Plans: the stack of jobs on top, then the price and its terms. */
+body.hx-pg-landing-pricing .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvjf-plans.hx-sc-rows-vvjf-plans.hx-sc-rows-vvjf-plans.hx-sc-rows-vvjf-plans {
+  padding-block-end: 96px;
+}
+
+body.hx-pg-landing-pricing .apex-page .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-plans .flipbox-item.flipbox-item {
+  transform: none;
+}
+
+body.hx-pg-landing-pricing .apex-page .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-plans .flipbox-item .flipbox-front.flipbox-front {
+  padding: 204px 28px 32px;
+}
+
+body.hx-pg-landing-pricing .apex-page .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-plans .flipbox-front .vvj-group {
+  display: flex;
+  flex-direction: column;
+  block-size: 100%;
+}
+
+body.hx-pg-landing-pricing .apex-page .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-plans .flipbox-front .plan-terms {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  font-size: 1.125rem;
+}
+
+body.hx-pg-landing-pricing .apex-page .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-plans .flipbox-front .plan-terms p {
+  margin: 10px 8px 0;
+}
+
+body.hx-pg-landing-pricing .apex-page .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-plans .flipbox-front .plan-terms p:nth-child(2) {
+  margin-block-start: auto;
+  padding-block-start: 24px;
+  border-block-start: 1px solid;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+body.hx-pg-landing-pricing .apex-page .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-plans .flipbox-front .plan-terms p:nth-child(3) {
+  min-block-size: 3.2em;
+}
+
+/* Four tools: the drawing fills the card above its name. */
+body.hx-pg-landing-platform .apex-page .apex-main .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__front .pb-image__inner.pb-image__inner {
+  block-size: 100%;
+}
+
+body.hx-pg-landing-platform .apex-page .apex-main .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__front .pb-image__wrapper {
+  position: relative;
+  overflow: hidden;
+  flex: 1 1 0;
+  block-size: auto;
+  min-block-size: 0;
+}
+
+body.hx-pg-landing-platform .apex-page .apex-main .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__front .pb-content__title {
+  z-index: 1;
+}
+
+body.hx-pg-landing-platform .apex-page .apex-main .pb-sl-grid--flip.pb-grid .pb-3d-flip-box__front .pb-image__wrapper .pb-svg > svg {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 50%;
+  inline-size: auto;
+  max-inline-size: none;
+  block-size: 100%;
+  translate: -50% 0;
+}
+/* Ruled openings on a narrow screen: the drawing shows under the words. */
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) {
+    margin: 40px 16px 24px;
+    padding: 28px;
+    border-radius: 16px;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) .pb-content__full {
+    padding-inline: 0;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-landing-developers, .hx-pg-landing-security) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:not(.hx-sc-prose-simple-action-band) .field--name-pb-content-link > a {
+    display: inline-flex;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 10px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-pricing :is(.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-image), .paragraphs-bundles.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image, .hx-sc-band-image + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple) {
+    margin-inline: 16px;
+    padding: 24px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-pricing :is(.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-image), .paragraphs-bundles.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image, .hx-sc-band-image + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple) .field--name-pb-content-link > a {
+    display: inline-flex;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 10px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image {
+    padding: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-pricing .paragraphs-bundles.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image .pb-ui-inner {
+    inline-size: 100%;
+    max-inline-size: none;
+    padding: 0;
+  }
+}
+
+/* Service opening: the drawing runs to the right edge of the screen. */
+@media (max-width: 47.99rem) {
+  .apex-page .apex-main :is(.hx-pg-landing-platform, .hx-pg-landing-security) .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table thead {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .apex-page .apex-main :is(.hx-pg-landing-platform, .hx-pg-landing-security) .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table td::before {
+    display: block;
+    font-weight: 700;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-platform .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table td:nth-of-type(1)::before {
+    content: "Before";
+  }
+
+  .apex-page .apex-main .hx-pg-landing-security .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table td:nth-of-type(1)::before {
+    content: "What we do";
+  }
+}
