@@ -42,7 +42,6 @@ visibility:
       /developers
       /developers/retries-and-backoff
       /integrations
-      /not-found
       /platform
       /platform/audit-logs
       /platform/concurrency-limits

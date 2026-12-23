@@ -783,6 +783,11 @@
   line-height: 1.75;
 }
 
+/* The code starts under the copy button's row, never beneath it (buttons never on text). */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-body:has(> .apex-copy) {
+  padding-block-start: var(--apex-px24);
+}
+
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-link > a {
   font-weight: 650;

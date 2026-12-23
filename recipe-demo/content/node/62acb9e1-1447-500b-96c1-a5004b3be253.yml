@@ -38,7 +38,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"How the APEX SaaS demo is designed: the folded ribbon, the colors, the typefaces and the Drupal parts that draw each section."}'
+      value: '{"description":"How the APEX SaaS demo is designed: the folded ribbon, the colors, the typefaces and the Drupal parts that draw each section.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -55,9 +55,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Background jobs are hard to picture, so this design draws them. Each job is a small dark capsule, and the ribbon from the logo carries it from one end of the page to the other.</p><p>Amber has one job: it says look here. It marks the job that failed, the key that matches and the step that comes next.</p>'
@@ -97,9 +94,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -116,9 +110,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_saas:saas-about-ribbon-900be4'
@@ -147,9 +138,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Every picture here is a drawing made for this site, in the colors of the logo.</p><p>Indigo and blue carry the pages. A pale tint separates one section from the next, and near-black holds the code and the footer.</p><p>The drawings are SVG files, so they stay sharp on any screen.</p>'
@@ -238,9 +226,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_display_css_classes:
             -
               value: 'pb-sl-widget pb-sl-widget--spec hx-sc-facts-widget-spec'
@@ -278,9 +263,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Look around the demo, starting with the platform.</p>'

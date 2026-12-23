@@ -23,7 +23,7 @@
   background-color: var(--r-button-background-hover);
 }
 
-.apex-header .hx-sc-menu-call .apex-menu__url-title {
+.apex-header .hx-sc-menu-call :is(.apex-menu__url-title, .apex-menu__icon) {
   color: inherit;
 }
 

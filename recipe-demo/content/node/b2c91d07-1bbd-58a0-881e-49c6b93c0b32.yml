@@ -40,7 +40,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX SaaS runs the background jobs behind your app: queues, retries, schedules and workflows, with a history for every run."}'
+      value: '{"description":"APEX SaaS runs the background jobs behind your app: queues, retries, schedules and workflows, with a history for every run.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -57,9 +57,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>APEX SaaS runs the work behind your app: queues, retries, schedules and workflows. Every run keeps its own history.</p><p><a href="/start-free">Start free</a> <a href="/quickstart">Quickstart</a></p>'
@@ -103,9 +100,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -122,9 +116,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A receipt, a ledger, a photo in five sizes. It has to happen, and nobody should have to wait for it. Choose a row to see how that job runs.</p><ul><li><a href="/platform/durable-queues">Durable queues </a></li><li><a href="/platform/workflows">Multi-step workflows </a></li><li><a href="/platform/schedules">Schedules </a></li><li><a href="/platform/concurrency-limits">Concurrency limits </a></li><li><a href="/platform/dead-letter-queue">Dead-letter queue </a></li></ul>'
@@ -157,9 +148,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_views:
                     -
                       target_id: fw_facts_vvjf_board
@@ -234,9 +222,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -253,9 +238,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<dl><dt>Task</dt><dd>The name of the function your worker will run.</dd><dt>Queue</dt><dd>The line it waits in, with its own limit.</dd><dt>Payload</dt><dd>The data the job needs, kept for every retry.</dd><dt>Idempotency key</dt><dd>Send it twice within 24 hours and the job still runs once.</dd></dl>'
@@ -294,9 +276,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_section:
                     -
                       entity:
@@ -313,9 +292,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_tab_body:
                             -
                               entity:
@@ -332,9 +308,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: |-
@@ -374,9 +347,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_tab_body:
                             -
                               entity:
@@ -393,9 +363,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: |-
@@ -437,9 +404,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_tab_body:
                             -
                               entity:
@@ -456,9 +420,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: |-
@@ -567,9 +528,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -586,9 +544,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -605,9 +560,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Your app sends a task and a payload. The platform writes the job down before it accepts it, so a crash one second later loses nothing.</p>'
@@ -642,9 +594,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_saas:saas-job-saved-0c14c6'
@@ -678,9 +627,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -697,9 +643,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>It runs on your own server. You decide how many run at once for each queue, customer or API key.</p>'
@@ -734,9 +677,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_saas:saas-job-run-f5e2de'
@@ -770,9 +710,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -789,9 +726,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>When a step fails, the wait before the next try grows. You set the number of tries, the backoff and the jitter for each task.</p>'
@@ -826,9 +760,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_saas:saas-job-retried-4b05a2'
@@ -862,9 +793,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -881,9 +809,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>A job that runs out of tries moves to the dead-letter queue with its payload. Replay one run or a filtered set.</p>'
@@ -918,9 +843,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_saas:saas-job-replayed-8ce197'
@@ -981,9 +903,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_carousel_body:
             -
               entity:
@@ -1000,9 +919,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Chain steps in ordinary code. A failed job resumes at the step that broke.</p>'
@@ -1043,9 +959,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Run on a clock or an interval, in your time zone, even when clocks change.</p>'
@@ -1086,9 +999,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Cap how many runs go at once for a queue, a customer or an API key.</p>'
@@ -1129,9 +1039,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Find any run by status, task or queue.</p>'
@@ -1172,9 +1079,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Hear about failure spikes and growing queues in chat, on call or by webhook.</p>'
@@ -1215,9 +1119,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>See who replayed a run or changed a queue, and when they did it.</p>'
@@ -1303,9 +1204,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -1322,9 +1220,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li>Your code</li><li>Your servers</li><li>Your databases</li><li>Your containers</li></ul>'
@@ -1357,9 +1252,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li>The queue</li><li>The state of each step</li><li>The run history</li><li>The failed jobs</li></ul>'
@@ -1445,9 +1337,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_3dcar_lheight:
             -
               value: '500'
@@ -1470,9 +1359,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Receipts go out after checkout.</p>'
@@ -1513,9 +1399,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A failed nightly run waits for you.</p>'
@@ -1556,9 +1439,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>One retry policy, not nine loops.</p>'
@@ -1599,9 +1479,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>The stalled branch shows at a glance.</p>'
@@ -1642,9 +1519,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>One upload, a picture in every size.</p>'
@@ -1685,9 +1559,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A rush of orders waits its turn.</p>'
@@ -1759,9 +1630,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -1778,9 +1646,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>The guides cover workflows, retries and the dead-letter queue in full.</p>'
@@ -1819,9 +1684,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_views:
                     -
                       target_id: fw_faq_main_home
@@ -1896,9 +1758,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1915,9 +1774,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><b>100,000</b> runs a month</p><ul><li>3-day run history</li><li>Community support</li></ul>'
@@ -1955,9 +1811,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><b>5 million</b> runs a month</p><ul><li>30-day run history</li><li>Email support</li></ul>'
@@ -1995,9 +1848,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><b>Custom</b> run limits</p><ul><li>Single-tenant option</li><li>Named account manager</li></ul>'
@@ -2056,9 +1906,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Move one job first. Keep the rest where they are until you are ready.</p>'
