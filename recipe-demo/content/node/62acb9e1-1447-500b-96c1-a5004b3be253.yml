@@ -38,7 +38,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"How the APEX SaaS demo is designed: the folded ribbon, the colors, the typefaces and the Drupal parts that draw each section.","robots":"index, follow"}'
+      value: '{"description":"How the APEX SaaS demo is designed: the folded ribbon, the colors, the typefaces and the Drupal parts that draw each section."}'
   pb_content_type_body:
     -
       entity:

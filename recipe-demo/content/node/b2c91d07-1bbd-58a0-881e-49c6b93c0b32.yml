@@ -40,7 +40,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX SaaS runs the background jobs behind your app: queues, retries, schedules and workflows, with a history for every run.","robots":"index, follow"}'
+      value: '{"description":"APEX SaaS runs the background jobs behind your app: queues, retries, schedules and workflows, with a history for every run."}'
   pb_content_type_body:
     -
       entity:
