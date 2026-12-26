@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 5c54f89a-9b3a-4f06-8155-5a967600d6f0
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_signup/drafts
+  alias:
+    -
+      value: /form/fw-signup/drafts
+  status:
+    -
+      value: true

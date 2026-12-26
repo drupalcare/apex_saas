@@ -38,9 +38,6 @@ default:
   fw_row_figure:
     -
       value: Seconds
-  fw_row_kicker:
-    -
-      value: Seconds
   fw_row_list:
     -
       entity: 7d761eba-eb9e-5ce1-b80a-7261183cbc79

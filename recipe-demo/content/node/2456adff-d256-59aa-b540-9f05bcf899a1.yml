@@ -20,10 +20,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'A research lab'
+      value: 'A research lab (Sample)'
   created:
     -
-      value: 1797226031
+      value: 1798177402
   promote:
     -
       value: false
@@ -63,9 +63,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>A sample story: a research lab moved its long tasks a few at a time and checked each result. The lab and its results are invented.</p>'
@@ -118,9 +115,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Sample results from an invented team. Turn a card for the detail.</p><p>What changed for the team, 3 cards to turn</p>'
@@ -152,9 +146,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_cards_three_sample_results_2
@@ -181,9 +172,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -200,9 +188,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -219,9 +204,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_saas:saas-team-research-9694fd'
@@ -249,9 +231,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>One experiment could run for 14 hours across dozens of tasks. If one failed near the end, the whole thing started over.</p><p>Finding the task that broke meant reading five log files on three machines.</p><p>Researchers stayed late to watch progress bars.</p>'
@@ -292,9 +271,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -311,9 +287,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_saas:saas-tool-workflows-590c5f'
@@ -341,9 +314,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>The lab listed every task and sorted them into groups that could move together.</p><p>Each group became a workflow with saved steps. Two people compared its results with the old ones before moving on.</p><p>A concurrency limit kept a big experiment from taking every machine.</p>'
@@ -384,9 +354,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -403,9 +370,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_saas:saas-job-replayed-8ce197'
@@ -433,9 +397,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>A failed step no longer costs hours. The run resumes there and keeps everything before it.</p><p>Anyone in the lab can open run history and see which branch has stalled.</p><p>People go home, and the alerts wake whoever is on duty.</p>'
@@ -503,9 +464,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_slideshow_section:
             -
               entity:
@@ -522,9 +480,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -541,9 +496,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>1. List. Write down all 340 tasks and what each one needs.</p>'
@@ -575,9 +527,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -594,9 +543,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>2. Group. Put together the tasks that share data and machines.</p>'
@@ -628,9 +574,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -647,9 +590,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>3. Move. Send one group to the new queue each day.</p>'
@@ -681,9 +621,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -700,9 +637,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>4. Check. Match the new results to the old before the next group.</p>'
@@ -764,9 +698,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_card_left:
             -
               entity:
@@ -783,9 +714,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -826,9 +754,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -889,9 +814,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Start on the Free plan and compare the results yourself.</p>'

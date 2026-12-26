@@ -92,6 +92,7 @@ install:
   - metatag
   - metatag_open_graph
   - metatag_twitter_cards
+  - metatag_views
   - search_api_db
   - paragraph_bundle_3d_carousel
   - paragraph_bundle_3d_flip_box
@@ -136,6 +137,12 @@ config:
     core.menu.static_menu_link_overrides:
       simpleConfigUpdate:
         definitions:
+          user__logout:
+            menu_name: account
+            parent: ''
+            weight: 10
+            expanded: false
+            enabled: false
           user__page:
             menu_name: account
             parent: ''
@@ -146,12 +153,6 @@ config:
             menu_name: main
             parent: ''
             weight: 0
-            expanded: false
-            enabled: false
-          user__logout:
-            menu_name: account
-            parent: ''
-            weight: 10
             expanded: false
             enabled: false
     system.theme:

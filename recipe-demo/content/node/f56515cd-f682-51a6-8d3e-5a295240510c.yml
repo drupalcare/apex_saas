@@ -38,9 +38,6 @@ default:
   fw_row_figure:
     -
       value: '2 to 0'
-  fw_row_kicker:
-    -
-      value: '2 to 0'
   fw_row_list:
     -
       entity: a5de2ca4-8ab3-50da-a52d-748f28529995

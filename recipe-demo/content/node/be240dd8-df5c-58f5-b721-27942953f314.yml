@@ -38,9 +38,6 @@ default:
   fw_row_figure:
     -
       value: '24 hours'
-  fw_row_kicker:
-    -
-      value: '24 hours'
   fw_row_list:
     -
       entity: f1caa7a8-1c1c-58e8-857c-4e69bcccf0b8

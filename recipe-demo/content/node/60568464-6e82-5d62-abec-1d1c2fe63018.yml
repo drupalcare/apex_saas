@@ -20,10 +20,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'A payments team'
+      value: 'A payments team (Sample)'
   created:
     -
-      value: 1797226031
+      value: 1798177402
   promote:
     -
       value: false
@@ -63,9 +63,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>A sample story: a payments team gave its ledger job a schedule, saved steps and an alert. The team and its results are invented.</p>'
@@ -118,9 +115,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Sample results from an invented team. Turn a card for the detail.</p><p>What changed for the team, 3 cards to turn</p>'
@@ -152,9 +146,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_cards_three_sample_results
@@ -181,9 +172,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -200,9 +188,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -219,9 +204,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_saas:saas-team-payments-ff5994'
@@ -249,9 +231,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Every night at 2:00 a.m., one script added up the day. When it failed, it left a half-finished ledger and no message.</p><p>The finance team found out at nine, when the totals looked wrong. Someone then ran the whole script again and hoped.</p><p>It lived on one server that nobody wanted to restart.</p>'
@@ -292,9 +271,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -311,9 +287,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_saas:saas-tool-schedules-33c38e'
@@ -341,9 +314,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>The team cut the script into six steps and saved the result of each one.</p><p>A schedule now starts it at 2:00 a.m. in US Central time, and an alert goes to the on-call phone when a step runs out of tries.</p><p>Idempotency keys stop a step from posting the same entry twice.</p>'
@@ -384,9 +354,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -403,9 +370,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_saas:saas-tool-alerts-2f0ec8'
@@ -433,9 +397,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>A failed night now begins with a message, not a surprise. The run waits with its data and its error.</p><p>An engineer fixes the cause and resumes from the step that broke. The ledger is ready before finance logs in.</p><p>The old server has been switched off.</p>'
@@ -503,9 +464,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_slideshow_section:
             -
               entity:
@@ -522,9 +480,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -541,9 +496,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>1. Split. Cut one long script into six steps that can be saved.</p>'
@@ -575,9 +527,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -594,9 +543,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>2. Compare. Run old and new side by side, and check the totals each day.</p>'
@@ -628,9 +574,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -647,9 +590,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>3. Switch. Let the new run post the ledger and keep the old one ready.</p>'
@@ -681,9 +621,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -700,9 +637,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>4. Test. Break a step on purpose, then resume from it.</p>'
@@ -764,9 +698,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_card_left:
             -
               entity:
@@ -783,9 +714,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -826,9 +754,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -889,9 +814,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Start on the Free plan and keep your old timer ready.</p>'

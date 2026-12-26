@@ -38,9 +38,6 @@ default:
   fw_row_figure:
     -
       value: API
-  fw_row_kicker:
-    -
-      value: API
   fw_row_list:
     -
       entity: 8595a602-9225-5891-94e4-05ae474e1e1a

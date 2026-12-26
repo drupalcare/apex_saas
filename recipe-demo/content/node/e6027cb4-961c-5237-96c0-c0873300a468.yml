@@ -38,9 +38,6 @@ default:
   fw_row_figure:
     -
       value: 'March 1'
-  fw_row_kicker:
-    -
-      value: 'March 1'
   fw_row_list:
     -
       entity: 0872eaff-af01-568f-8e1a-6e39d726fee3

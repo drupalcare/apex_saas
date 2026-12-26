@@ -1,7 +1,7 @@
 _meta:
   version: '1.0'
   entity_type: path_alias
-  uuid: cfc8984d-994b-4ec2-9993-772fbf9f9e6d
+  uuid: 7e0243aa-96b0-4a34-bb61-a8275c2596ff
   default_langcode: en
 default:
   path:
