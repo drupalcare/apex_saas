@@ -374,15 +374,15 @@ body.hx-pg-landing-pricing .apex-main .vvj-pattern--vvjf-plans .vvj-back-text a 
 }
 
 body.hx-pg-landing-pricing .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-plans .flipbox-item .flipbox-front.flipbox-front {
-  background: var(--r-background) url("images/saas-plan-free.svg") top/100% 180px no-repeat;
+  background: var(--r-background) url("../../images/plans/plan-free.svg") top/100% 180px no-repeat;
 }
 
 body.hx-pg-landing-pricing .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-plans .flipbox-item:nth-child(2) .flipbox-front.flipbox-front {
-  background-image: url("images/saas-plan-team.svg");
+  background-image: url("../../images/plans/plan-team.svg");
 }
 
 body.hx-pg-landing-pricing .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-plans .flipbox-item:nth-child(3) .flipbox-front.flipbox-front {
-  background-image: url("images/saas-plan-enterprise.svg");
+  background-image: url("../../images/plans/plan-enterprise.svg");
 }
 
 @media (min-width: 46rem) and (max-width: 61.99rem) {
