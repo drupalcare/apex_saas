@@ -153,7 +153,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>Flash Web Center, LLC builds Drupal websites. It also makes APEX Theme, the modules that draw each section, and this demo.</p><p>The company is a Texas limited liability company, Texas SOS file no. 0802334914.</p><p>The site shows what one theme can hold: a product tour, prices, customer stories and guides for developers.</p>'
+                      value: '<p>Flash Web Center, LLC builds Drupal websites. It also makes APEX Theme, the modules that draw each section, and this demo.</p><p>The company is a Texas limited liability company.</p><p>The site shows what one theme can hold: a product tour, prices, customer stories and guides for developers.</p>'
                       format: fw_basic
                   pb_content_link:
                     -

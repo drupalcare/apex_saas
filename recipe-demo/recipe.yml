@@ -31,6 +31,74 @@ install:
 config:
   strict: true
   actions:
+    block.block.apex_saas_page_title:
+      setProperties:
+        visibility:
+          request_path:
+            id: request_path
+            negate: true
+            pages: |-
+              <front>
+              /about
+              /about-this-design
+              /changelog
+              /changelog/audit-log-streaming
+              /changelog/bulk-runs
+              /changelog/max-retries-removed
+              /changelog/schedule-clock-fix
+              /changelog/sdk-v3-end
+              /contact
+              /customers
+              /customers/parcels
+              /customers/payments
+              /customers/research-lab
+              /developers
+              /developers/retries-and-backoff
+              /integrations
+              /platform
+              /platform/audit-logs
+              /platform/concurrency-limits
+              /platform/dead-letter-queue
+              /platform/durable-queues
+              /platform/idempotency-keys
+              /platform/schedules
+              /platform/workflows
+              /pricing
+              /quickstart
+              /search
+              /security
+              /sitemap
+              /start-free
+              /status
+              /user/login
+    metatag.metatag_defaults.front:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.title: 'Drupal SaaS Theme Demo | APEX SaaS'
+    metatag.metatag_defaults.global:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.description: 'APEX SaaS: an introduction to the site, its pages and how to get in touch.'
+        tags.og_image: '[site:url]themes/contrib/apex_saas/images/social-card.png'
+        tags.twitter_cards_image: '[site:url]themes/contrib/apex_saas/images/social-card.png'
+    simple_sitemap.bundle_settings.default.node.apex_announcement:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_case_study:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_faq:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_landing_page:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_service:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.pb_content:
+      simpleConfigUpdate:
+        index: false
     views.view.apex_vl_announcement:
       setProperties:
         display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Announcement (card layout) on the APEX SaaS site: browse the full list and open any entry to read it in full.'

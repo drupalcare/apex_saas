@@ -38,7 +38,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<h2>Theme demo by <a href="https://flashwebcenter.com/">Flash Web Center</a></h2><p>Flash Web Center, LLC, a Texas limited liability company (Texas SOS file no. 0802334914).</p>'
+              value: '<h2>Theme demo by <a href="https://flashwebcenter.com/" rel="nofollow">Flash Web Center</a></h2><p>Flash Web Center, LLC, a Texas limited liability company.</p>'
               format: fw_basic
           pb_display_bg_opacity:
             -

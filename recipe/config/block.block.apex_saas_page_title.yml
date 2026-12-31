@@ -20,41 +20,4 @@ settings:
   label: 'Page title'
   label_display: '0'
   provider: core
-visibility:
-  request_path:
-    id: request_path
-    negate: true
-    pages: |-
-      <front>
-      /about
-      /about-this-design
-      /changelog
-      /changelog/audit-log-streaming
-      /changelog/bulk-runs
-      /changelog/max-retries-removed
-      /changelog/schedule-clock-fix
-      /changelog/sdk-v3-end
-      /contact
-      /customers
-      /customers/parcels
-      /customers/payments
-      /customers/research-lab
-      /developers
-      /developers/retries-and-backoff
-      /integrations
-      /platform
-      /platform/audit-logs
-      /platform/concurrency-limits
-      /platform/dead-letter-queue
-      /platform/durable-queues
-      /platform/idempotency-keys
-      /platform/schedules
-      /platform/workflows
-      /pricing
-      /quickstart
-      /search
-      /security
-      /sitemap
-      /start-free
-      /status
-      /user/login
+visibility: {  }
